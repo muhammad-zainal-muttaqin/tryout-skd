@@ -1,0 +1,23 @@
+Anda bertugas di pos layanan bergerak. Kendaraan harus pindah sesuai jadwal dan tersedia meja mitra resmi yang berwenang menerima kelanjutan berkas.
++ Tiga warga sudah menjalani verifikasi awal, tetapi hujan menutup akses ke mobil layanan. | Dua warga membawa bukti janji temu, tetapi petugas pemeriksa harus dipindahkan mendadak. | Sebagian warga telah mengantre sejak pagi dan pos harus dialihkan karena perbaikan jalan.
+Berikan bukti, serahkan kasus secara resmi ke mitra, dan konfirmasi jadwal pengganti. | Warga tetap dapat melanjutkan proses tanpa memulai lagi serta mengetahui tanggung jawab petugas berikutnya.
+Arahkan warga ke meja mitra dan pastikan meja tersebut masih menerima berkas. | Rujukan berfungsi, tetapi warga belum memiliki bukti tahap yang sudah berjalan.
+Simpan daftar warga agar bisa dihubungi setelah pos pindah. | Kontak terjaga tetapi kelanjutan layanan belum diberikan.
+Minta warga menggunakan pos berikutnya setelah menjelaskan jadwal kendaraan. | Memberi opsi, tetapi membebankan perjalanan yang semestinya dapat dihindari.
+Selesaikan seluruh proses secara informal dengan alat pribadi di tepi jalan. | Mengabaikan keamanan dokumen dan batas proses layanan.
+
+Terjadi gangguan pembayaran retribusi resmi. Warga membutuhkan layanan hari itu dan SOP menyediakan bukti verifikasi sementara selama tidak ada penagihan ganda.
++ Aplikasi bank menunjukkan debit, tetapi sistem loket belum mengonfirmasi. | Warga mendapat bukti transaksi dari kanal pembayaran, tetapi kode tagihan belum tertutup. | Portal mencatat pembayaran tertahan setelah jaringan kembali aktif.
+Verifikasi transaksi, gunakan bukti sementara sesuai SOP, dan pantau rekonsiliasi. | Menghindari pembayaran ganda, membantu layanan berlanjut, dan memastikan selisih ditelusuri.
+Hubungi petugas rekonsiliasi sambil menjelaskan kemungkinan penerbitan bukti sementara. | Pemeriksaan dimulai tetapi layanan warga masih bergantung pada tindak lanjut yang belum pasti.
+Jelaskan prosedur keberatan bank dan buat catatan komplain. | Memberi jalur pengaduan, tetapi mekanisme layanan sementara tidak dipakai.
+Minta warga kembali saat saldo dan status aplikasi cocok. | Mengurangi risiko administrasi, namun mengabaikan bukti dan kebijakan sementara.
+Tawarkan pembayaran kedua agar permohonan segera diproses. | Menambah beban warga dan meningkatkan risiko tagihan ganda.
+
+Tim Anda membuka konsultasi gratis dengan waktu terbatas. Sebagian pendaftar tidak mendapat tempat, dan penyelenggara memiliki materi awal serta daftar rujukan yang boleh dibagikan.
++ Pemohon terlewat karena pengumuman awal tidak ramah pembaca layar. | Sejumlah warga baru tahu jadwal setelah sesi tatap muka penuh. | Keterlambatan surat undangan membuat calon pengguna tidak sempat memilih sesi.
+Berikan materi awal, rujuk kasus mendesak, dan perbaiki kanal pemberitahuan. | Bantuan awal dan jalur lanjutan menjawab kebutuhan sekaligus memperbaiki penyebab keterlambatan informasi.
+Berikan materi dan jadwalkan sesi alternatif bagi yang masih menunggu. | Ada akses tambahan, tetapi prioritas kebutuhan mendesak dan perbaikan kanal belum jelas.
+Kirim daftar rujukan dan minta pemohon menghubungi layanan yang dipilih. | Menyediakan pilihan, tetapi pemohon masih harus mencari kecocokan sendiri.
+Hanya umumkan bahwa kuota sudah penuh dan kapan pendaftaran dibuka kembali. | Transparan tentang kuota, namun tidak memberi bantuan yang sudah tersedia.
+Hapus permohonan yang terlambat agar laporan kegiatan terlihat tertib. | Menghilangkan informasi kebutuhan warga dan menghambat perbaikan layanan.

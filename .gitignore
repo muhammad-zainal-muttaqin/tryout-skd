@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+_site/
+
+# Simpan data mentah dan catatan Paket 39 di Mac.
+/part39/*
+!/part39/index.html
+!/part39/images/
+/part39/images/*
+!/part39/images/*.png

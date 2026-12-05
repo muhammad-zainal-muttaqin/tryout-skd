@@ -1,0 +1,2080 @@
+[
+  {
+    "no": 1,
+    "bagian": "TWK",
+    "topik": "Integritas",
+    "soal": "Dua petugas menemukan metode mempercepat layanan dengan melewati uji yang sebenarnya masih diwajibkan. Data awal tampak bagus. Apa pilihan yang akuntabel?",
+    "opsi": {
+      "A": "Hentikan uji jika semua petugas sepakat secara lisan.",
+      "B": "Terapkan metode baru dan laporkan bila ada kejadian buruk.",
+      "C": "Jalankan pemeriksaan dan ajukan perubahan melalui evaluasi risiko serta persetujuan yang berwenang.",
+      "D": "Lewati uji hanya pada kondisi antrean panjang.",
+      "E": "Beri tanda uji selesai selama layanan tampak normal."
+    },
+    "kunci": "C",
+    "pembahasan": "Kecepatan dapat dievaluasi tanpa mengaburkan status pemeriksaan. Kesepakatan lisan tidak menggantikan verifikasi risiko maupun perubahan prosedur resmi."
+  },
+  {
+    "no": 2,
+    "bagian": "TWK",
+    "topik": "Bahasa Indonesia",
+    "soal": "Pemilik bus mengatakan biaya turun setelah rute diperpendek, tetapi waktu tempuh rata-rata penumpang meningkat karena harus berganti kendaraan. Judul yang paling tepat apa?",
+    "opsi": {
+      "A": "Perubahan Rute Menghemat Biaya bagi Semua Penumpang",
+      "B": "Penumpang Menolak Pengurangan Semua Jalur Bus",
+      "C": "Bus Kini Menempuh Perjalanan Lebih Lama akibat Kemacetan",
+      "D": "Rute Lebih Pendek Menurunkan Biaya Operator, tetapi Menambah Waktu Penumpang",
+      "E": "Perusahaan Bus Mengurangi Tarif Setelah Rute Berubah"
+    },
+    "kunci": "D",
+    "pembahasan": "Judul tepat menampilkan dua dampak pada pihak yang berbeda. Penghematan operator bukan bukti biaya penumpang turun."
+  },
+  {
+    "no": 3,
+    "bagian": "TWK",
+    "topik": "Bela Negara",
+    "soal": "Bantuan makanan datang dalam kemasan yang tidak menunjukkan kandungan alergen. Posko mempunyai data kebutuhan sebagian penerima. Apa yang paling tepat?",
+    "opsi": {
+      "A": "Bagikan semua secara acak agar adil.",
+      "B": "Anjurkan penerima mencoba sedikit untuk menilai reaksinya.",
+      "C": "Bagikan kepada anak lebih dahulu karena kebutuhan makan mereka tinggi.",
+      "D": "Minta penerima menebak kandungan dari warna kemasan.",
+      "E": "Pisahkan kemasan tak jelas, konfirmasi kandungan, dan utamakan opsi terverifikasi bagi penerima berisiko."
+    },
+    "kunci": "E",
+    "pembahasan": "Verifikasi dan pemisahan mencegah bahaya pada penerima yang rentan sambil memungkinkan distribusi. Pembagian acak tidak mengendalikan risiko kandungan."
+  },
+  {
+    "no": 4,
+    "bagian": "TWK",
+    "topik": "Bahasa Indonesia",
+    "soal": "Dalam pengumuman tertulis, Pendaftar yang tidak membawa foto dan salinan kartu akan ditolak. Pengelola bermaksud menolak orang yang kurang salah satu dokumen. Revisi mana yang paling jelas?",
+    "opsi": {
+      "A": "Pendaftar boleh membawa foto atau salinan kartu untuk menghindari penolakan.",
+      "B": "Pendaftar yang ditolak dapat memilih untuk membawa satu dokumen.",
+      "C": "Pendaftar membawa foto dan jika mungkin membawa salinan kartu.",
+      "D": "Pendaftar wajib membawa foto dan salinan kartu. Jika salah satunya tidak dibawa, pendaftaran ditolak.",
+      "E": "Pendaftar ditolak jika tidak membawa foto dan tidak membawa salinan kartu."
+    },
+    "kunci": "D",
+    "pembahasan": "Revisi menjelaskan dua dokumen wajib dan akibat kekurangan salah satunya. Pengulangan tidak pada kedua unsur menyatakan syarat yang dapat dipahami sebagai kedua dokumen absen."
+  },
+  {
+    "no": 5,
+    "bagian": "TWK",
+    "topik": "Bahasa Indonesia",
+    "soal": "Pintu rusak sejak Selasa. Petugas datang pada Rabu, tetapi suku cadang baru tersedia Jumat. Kalimat ringkasan mana yang paling tepat?",
+    "opsi": {
+      "A": "Suku cadang rusak pada Jumat karena petugas tidak hadir.",
+      "B": "Perbaikan tertunda karena suku cadang belum tersedia saat petugas datang.",
+      "C": "Petugas terlambat datang sehingga pintu tidak dapat diperbaiki Rabu.",
+      "D": "Kerusakan pintu baru diketahui setelah suku cadang tersedia.",
+      "E": "Pintu sudah dapat dipakai kembali Selasa sebelum petugas datang."
+    },
+    "kunci": "B",
+    "pembahasan": "Urutan peristiwa menunjukkan kendala ketersediaan komponen. Menyalahkan kedatangan petugas tidak sesuai karena ia hadir sebelum suku cadang tersedia."
+  },
+  {
+    "no": 6,
+    "bagian": "TWK",
+    "topik": "Bela Negara",
+    "soal": "Di jalur evakuasi, petugas mendapati sepeda motor terparkir menghalangi akses ambulans. Pengemudi belum ditemukan. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Minta ambulans menunggu hingga pengemudi kembali sendiri.",
+      "B": "Kirim foto pemilik yang diduga ke grup publik.",
+      "C": "Bongkar komponen motor agar mudah disingkirkan.",
+      "D": "Beri tahu koordinator, amankan aliran kendaraan, dan pindahkan hambatan sesuai prosedur yang berlaku.",
+      "E": "Arahkan ambulans ke jalan setapak tanpa memeriksa kelayakannya."
+    },
+    "kunci": "D",
+    "pembahasan": "Koordinasi dan pemindahan yang teratur memulihkan akses tanpa risiko tambahan. Menunggu pemilik menunda lintasan gawat yang harus segera dibuka."
+  },
+  {
+    "no": 7,
+    "bagian": "TWK",
+    "topik": "Nasionalisme",
+    "soal": "Perusahaan rintisan nasional ingin menarik teknisi Indonesia yang bekerja di luar negeri untuk berbagi keahlian. Bagaimana program itu menunjukkan nasionalisme inklusif?",
+    "opsi": {
+      "A": "Gunakan cerita mereka hanya sebagai materi kampanye kebanggaan.",
+      "B": "Buka kontribusi jarak jauh dan kemitraan konkret dengan tim dalam negeri tanpa mensyaratkan kepulangan.",
+      "C": "Undang hanya yang memiliki riwayat bekerja di perusahaan yang sama.",
+      "D": "Minta semua teknisi pulang sebelum bisa menyumbang pengetahuan.",
+      "E": "Berikan prioritas semata berdasarkan negara tempat kerja teknisi."
+    },
+    "kunci": "B",
+    "pembahasan": "Kesempatan berbagi memungkinkan kontribusi nyata tanpa menjadikan domisili ukuran kepedulian. Kampanye simbolis belum memindahkan keahlian."
+  },
+  {
+    "no": 8,
+    "bagian": "TWK",
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Festival umum menyediakan ruang latihan untuk semua kelompok. Kelompok kecil meminta waktu latihan tambahan setelah jam awalnya terganggu pembangunan. Apa keputusan yang mencerminkan Bhinneka Tunggal Ika dan keadilan Pancasila?",
+    "opsi": {
+      "A": "Berikan waktu tambahan yang sama kepada semua kelompok tanpa melihat gangguan.",
+      "B": "Pulihkan waktu yang hilang berdasarkan gangguan aktual dengan aturan yang berlaku bagi setiap kelompok.",
+      "C": "Berikan jadwal tambahan hanya jika kelompok kecil menambah kuota penampil.",
+      "D": "Pindahkan kelompok kecil ke luar festival demi menghindari sengketa waktu.",
+      "E": "Tolak karena jadwal awal dibuat sama untuk semua peserta."
+    },
+    "kunci": "B",
+    "pembahasan": "Pemulihan berbasis gangguan memberi kesempatan nyata tanpa mengutamakan identitas. Menambah waktu sama bagi semua tidak memulihkan ketimpangan yang telah terjadi."
+  },
+  {
+    "no": 9,
+    "bagian": "TWK",
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Kereta antarkabupaten beroperasi dengan dua sistem tiket dan penumpang sering membayar ulang ketika berganti kereta. Pengaturan mana yang paling sejalan dengan prinsip NKRI?",
+    "opsi": {
+      "A": "Hapus seluruh peran daerah dan operasikan satu rute pendek dari pusat.",
+      "B": "Pertahankan dua sistem tetapi bagikan daftar harga masing-masing.",
+      "C": "Serahkan penetapan tiket sambungan hanya kepada kota dengan penumpang terbanyak.",
+      "D": "Izinkan warga lokal memakai tarif sambungan dan kenakan tiket baru bagi pengunjung.",
+      "E": "Bangun standar interoperabilitas dan pembagian biaya dengan penyelenggara tiap daerah."
+    },
+    "kunci": "E",
+    "pembahasan": "Interoperabilitas mengatasi hambatan lintas wilayah sekaligus menjaga tanggung jawab penyelenggara. Publikasi daftar harga membuat biaya jelas tetapi tidak mengurangi pembayaran ulang."
+  },
+  {
+    "no": 10,
+    "bagian": "TWK",
+    "topik": "Bela Negara",
+    "soal": "Sebuah komunitas menyimpan alat pompa darurat di bangunan yang sering lebih dulu tergenang. Apa pengaturan baru yang paling meningkatkan kesiapan?",
+    "opsi": {
+      "A": "Pindahkan pompa ke lokasi yang aman dan periksa akses, pemeliharaan, serta kunci bagi petugas.",
+      "B": "Beli pompa kedua dan simpan di samping pompa lama.",
+      "C": "Ganti pompa dengan model lebih besar tanpa mengubah lokasi.",
+      "D": "Kunci pompa dengan lebih banyak gembok agar aman.",
+      "E": "Simpan pompa di tempat lama tetapi beri cat penanda lebih terang."
+    },
+    "kunci": "A",
+    "pembahasan": "Peralatan cadangan harus tetap dapat dijangkau saat darurat. Pompa kedua di lokasi berisiko sama masih bisa terputus akses pada saat bersamaan."
+  },
+  {
+    "no": 11,
+    "bagian": "TWK",
+    "topik": "Bahasa Indonesia",
+    "soal": "Dua warga meminta halte dipindah karena bising. Empat warga lain belum dimintai pendapat. Kalimat mana yang layak sebagai laporan keadaan?",
+    "opsi": {
+      "A": "Seluruh warga menolak keberadaan halte karena bising.",
+      "B": "Dua warga mengusulkan pemindahan halte karena kebisingan. Pendapat empat warga lainnya belum dihimpun.",
+      "C": "Keluhan dua warga membuktikan lokasi halte melanggar aturan.",
+      "D": "Pemindahan halte telah disepakati oleh sebagian besar warga.",
+      "E": "Empat warga mendukung halte karena belum bersama-sama mengajukan protes."
+    },
+    "kunci": "B",
+    "pembahasan": "Laporan membedakan fakta yang diketahui dari pendapat yang belum diperoleh. Ketiadaan protes dari empat warga tidak membuktikan dukungan."
+  },
+  {
+    "no": 12,
+    "bagian": "TWK",
+    "topik": "Bela Negara",
+    "soal": "Transportasi reguler ke sebuah desa putus sepekan. Klinik desa masih bisa dihubungi, tetapi stok obat dan kebutuhan rujukan tidak diketahui. Tindakan koordinasi pertama yang paling tepat apa?",
+    "opsi": {
+      "A": "Petakan kondisi stok dan urgensi rujukan bersama klinik sebelum menentukan jenis angkutan dan muatan.",
+      "B": "Tunggu permintaan tertulis lengkap melalui jalur yang putus.",
+      "C": "Kirim kendaraan pertama dengan muatan yang tersedia tanpa menghubungi klinik.",
+      "D": "Bagi obat sama rata ke semua desa di sekitar lokasi.",
+      "E": "Siapkan angkutan khusus untuk barang tanpa mengecek kebutuhan pasien."
+    },
+    "kunci": "A",
+    "pembahasan": "Pemetaan kebutuhan mengarahkan angkutan terbatas ke kebutuhan segera. Mengirim barang yang tersedia berisiko menghabiskan kapasitas tanpa menjawab kebutuhan utama."
+  },
+  {
+    "no": 13,
+    "bagian": "TWK",
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Warga sering memprotes perubahan jam angkut sampah karena pengurus mengumumkannya setelah keputusan diambil. Apa perbaikan paling sejalan dengan prinsip permusyawaratan?",
+    "opsi": {
+      "A": "Bahas alternatif, kendala armada, dan dampak bagi warga sebelum memilih jam melalui mekanisme yang disepakati.",
+      "B": "Umumkan jadwal dengan tulisan yang lebih mudah dibaca.",
+      "C": "Serahkan pilihan jam kepada kelompok yang paling aktif di media sosial.",
+      "D": "Minta warga memilih setuju atau tidak setelah kontrak telah ditandatangani.",
+      "E": "Pertahankan jadwal lama agar tidak ada pihak yang merasa kalah."
+    },
+    "kunci": "A",
+    "pembahasan": "Pembahasan sebelum memilih memberi peluang memengaruhi keputusan berdasarkan kendala nyata. Pemberitahuan yang jelas saja belum memberi ruang pertimbangan bersama."
+  },
+  {
+    "no": 14,
+    "bagian": "TWK",
+    "topik": "Integritas",
+    "soal": "Staf memperoleh draf daftar pemenang sebelum diumumkan. Saudara yang ikut seleksi meminta tahu agar dapat memesan tiket. Respons mana yang menjaga integritas?",
+    "opsi": {
+      "A": "Bagikan informasi hanya kepada peserta yang akan bepergian.",
+      "B": "Konfirmasi hasil secara lisan dengan permintaan agar dirahasiakan.",
+      "C": "Jaga kerahasiaan hasil dan arahkan saudara mengikuti jadwal pengumuman resmi.",
+      "D": "Beri tahu peringkat perkiraan tanpa mengirim draf.",
+      "E": "Minta saudara menebak hasil, lalu koreksi bila keliru."
+    },
+    "kunci": "C",
+    "pembahasan": "Pengumuman serentak memberi akses informasi yang setara. Konfirmasi lisan tetap membocorkan hasil meski draf tidak dikirim."
+  },
+  {
+    "no": 15,
+    "bagian": "TWK",
+    "topik": "Nasionalisme",
+    "soal": "Peserta dari beberapa provinsi menawarkan aturan upacara berbeda untuk acara pertukaran pelajar. Cara mana yang paling mencerminkan rasa memiliki terhadap acara nasional?",
+    "opsi": {
+      "A": "Batasi sambutan pada rombongan terbesar agar acara efisien.",
+      "B": "Hapus aturan bersama agar setiap rombongan dapat berupacara sendiri.",
+      "C": "Bergilir mengganti seluruh tata acara mengikuti daerah tiap tahun.",
+      "D": "Tentukan tata acara yang berlaku dan beri ruang bagi sambutan khas daerah yang disepakati.",
+      "E": "Gunakan seluruh tata cara tuan rumah sebagai satu-satunya bentuk penghormatan."
+    },
+    "kunci": "D",
+    "pembahasan": "Komponen bersama memberi rujukan acara nasional, sedangkan sambutan daerah memberi peran pada keragaman. Pergantian total mengurangi kesinambungan tata acara."
+  },
+  {
+    "no": 16,
+    "bagian": "TWK",
+    "topik": "Nasionalisme",
+    "soal": "Dua komunitas memperebutkan pengakuan nasional atas pola anyaman yang mempunyai sejarah pertukaran. Apa desain pameran yang paling tepat?",
+    "opsi": {
+      "A": "Putuskan pemilik berdasarkan jumlah perajin yang masih aktif.",
+      "B": "Uraikan bukti perkembangan di kedua komunitas dan tunjukkan jejak perjumpaan di antara keduanya.",
+      "C": "Sebut pola itu milik bangsa dan hilangkan semua riwayat lokal.",
+      "D": "Tunda pameran sampai salah satu komunitas menarik klaim.",
+      "E": "Sejajarkan klaim tanpa menilai sumber atau sejarah kontak."
+    },
+    "kunci": "B",
+    "pembahasan": "Penjelasan berbasis bukti mengakui kontribusi dan sejarah bersama. Menghilangkan riwayat lokal tidak menyelesaikan pertanyaan tentang asal budaya."
+  },
+  {
+    "no": 17,
+    "bagian": "TWK",
+    "topik": "Integritas",
+    "soal": "Pegawai meminta izin pribadi tetapi memilih kategori perjalanan dinas agar tunjangannya utuh. Rekan diminta menyetujui karena pekerjaan telah selesai. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Setujui karena tidak ada pekerjaan tertunda.",
+      "B": "Koreksi kategori setelah tunjangan sudah dibayar.",
+      "C": "Tolak kategori yang keliru dan arahkan pengajuan izin dengan alasan yang sebenarnya.",
+      "D": "Kurangi durasi perjalanan dinas untuk menyeimbangkan biaya.",
+      "E": "Minta pegawai bertukar jadwal dengan staf lain agar formulir tidak perlu diperiksa."
+    },
+    "kunci": "C",
+    "pembahasan": "Persetujuan harus sesuai tujuan izin. Pekerjaan yang selesai tidak memberikan dasar untuk menerima tunjangan dengan kategori berbeda."
+  },
+  {
+    "no": 18,
+    "bagian": "TWK",
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Kantor publik menolak memperlihatkan prosedur pengajuan kepada seorang pemohon karena ia sering mengkritik layanan. Prinsip konstitusional yang paling relevan apa?",
+    "opsi": {
+      "A": "Hak untuk memilih pekerjaan sesuai minat.",
+      "B": "Kewenangan kantor menetapkan jam kerja pegawai.",
+      "C": "Hak mendirikan badan usaha tanpa syarat.",
+      "D": "Kewajiban warga menghormati simbol negara.",
+      "E": "Akses informasi publik dan perlakuan setara dalam layanan sesuai ketentuan."
+    },
+    "kunci": "E",
+    "pembahasan": "Prosedur untuk masyarakat perlu dapat diakses secara setara. Jam kerja dapat menentukan kapan permintaan dilayani, tetapi tidak membenarkan penolakan karena kritik."
+  },
+  {
+    "no": 19,
+    "bagian": "TWK",
+    "topik": "Integritas",
+    "soal": "Tim pemantau tertarik menghapus indikator sulit agar penilaian tahun ini lebih baik. Tahun sebelumnya indikator itu penting bagi warga. Apa yang tepat?",
+    "opsi": {
+      "A": "Pertahankan indikator atau jelaskan perubahan beserta dampaknya pada perbandingan antarperiode.",
+      "B": "Pertahankan nama indikator sambil mengubah diam-diam definisi keberhasilan.",
+      "C": "Hapus indikator untuk tahun ini dan masukkan kembali setelah hasil membaik.",
+      "D": "Pindahkan indikator ke lampiran tanpa menyatakan perubahan penilaian.",
+      "E": "Rata-ratakan semua indikator dengan bobot baru yang tidak diumumkan."
+    },
+    "kunci": "A",
+    "pembahasan": "Transparansi definisi dan perubahan menjaga pembaca memahami perbandingan. Mencantumkan indikator di lampiran tidak mengatasi perubahan ukuran yang tidak dijelaskan."
+  },
+  {
+    "no": 20,
+    "bagian": "TWK",
+    "topik": "Bela Negara",
+    "soal": "Di satu kelurahan, sirene hanya diuji ketika seluruh petugas berjaga. Insiden dapat terjadi saat malam dengan petugas sedikit. Apa desain latihan yang lebih baik?",
+    "opsi": {
+      "A": "Pindahkan semua latihan ke jam kerja untuk menghemat biaya.",
+      "B": "Buat laporan jumlah peserta sebagai satu-satunya skor kesiapan.",
+      "C": "Uji bunyi sirene tanpa menguji siapa yang mengaktifkannya.",
+      "D": "Sertakan skenario petugas minimum dan uji rantai pemberitahuan hingga warga menerima pesan.",
+      "E": "Tambah jumlah pengamat latihan saat petugas lengkap."
+    },
+    "kunci": "D",
+    "pembahasan": "Latihan dengan kondisi minimum menguji rantai keputusan yang dipakai saat kapasitas rendah. Uji bunyi saja mengabaikan langkah aktivasi dan penerimaan pesan."
+  },
+  {
+    "no": 21,
+    "bagian": "TWK",
+    "topik": "Nasionalisme",
+    "soal": "Seorang pengajar ingin membuat lomba pengetahuan antardaerah. Soal saat ini memberi nilai lebih besar pada hafalan budaya daerah tempat sekolah berada. Desain mana yang paling kuat?",
+    "opsi": {
+      "A": "Lebihkan nilai pada penyebutan nama daerah secara lengkap.",
+      "B": "Tentukan satu kebudayaan daerah lain sebagai target hafalan tambahan.",
+      "C": "Minta kelompok menghubungkan tradisi dari beberapa daerah dengan masalah yang dihadapi bersama.",
+      "D": "Tambah jumlah soal budaya lokal agar peserta memahami akar daerah.",
+      "E": "Beri skor bonus berdasarkan asal kelompok peserta."
+    },
+    "kunci": "C",
+    "pembahasan": "Menghubungkan tradisi dan persoalan bersama membangun pemahaman lintas daerah. Satu target hafalan tambahan tidak menguji keterkaitan dan kontribusi."
+  },
+  {
+    "no": 22,
+    "bagian": "TWK",
+    "topik": "Bahasa Indonesia",
+    "soal": "Artikel menyebut taman menanam pohon yang berbunga pada musim berbeda sehingga serangga mendapat pakan lebih lama. Kalimat pendukung terkuat apa?",
+    "opsi": {
+      "A": "Sebagian pohon menghasilkan buah yang dapat dipanen.",
+      "B": "Warna bunga berbeda karena kebun memakai beberapa jenis pohon.",
+      "C": "Jumlah pengunjung meningkat saat satu pohon berbunga.",
+      "D": "Petugas membeli benih dari beberapa kota.",
+      "E": "Catatan bulanan menunjukkan selalu ada setidaknya satu jenis pohon berbunga selama periode pengamatan."
+    },
+    "kunci": "E",
+    "pembahasan": "Catatan bulanan membuktikan kesinambungan bunga yang menjadi dasar klaim. Perbedaan warna menunjukkan varietas, tidak menunjukkan waktu ketersediaannya."
+  },
+  {
+    "no": 23,
+    "bagian": "TWK",
+    "topik": "Nasionalisme",
+    "soal": "Petugas angkutan menyaksikan penumpang memprotes penempatan papan destinasi dalam bahasa Indonesia karena bahasa daerah lebih akrab. Langkah mana yang mempertahankan akses lintas daerah?",
+    "opsi": {
+      "A": "Tuliskan nama destinasi dengan singkatan yang dipahami pengemudi saja.",
+      "B": "Ganti seluruh papan dengan bahasa daerah setempat.",
+      "C": "Gunakan bahasa Indonesia dan tambahkan bahasa daerah di lokasi yang membutuhkannya.",
+      "D": "Gunakan bahasa Indonesia hanya di terminal asal dan bukan di tujuan.",
+      "E": "Gunakan bahasa asing agar papan tampak universal."
+    },
+    "kunci": "C",
+    "pembahasan": "Bahasa Indonesia membantu penumpang lintas daerah dan tambahan lokal menjaga akses setempat. Penggantian total membuat penumpang dari luar lebih sulit memahami rute."
+  },
+  {
+    "no": 24,
+    "bagian": "TWK",
+    "topik": "Integritas",
+    "soal": "Kejuaraan sekolah dibiayai donatur dengan janji sponsor disebut di spanduk. Donatur kemudian meminta anaknya diberi tempat cadangan. Apa keputusan tepat?",
+    "opsi": {
+      "A": "Pilih anak sponsor jika kemampuan mendekati ambang kelulusan.",
+      "B": "Tunda keputusan sampai sponsor memberikan bantuan tambahan.",
+      "C": "Batalkan penyebutan sponsor meski ia bersedia menarik permintaan.",
+      "D": "Buat tempat khusus sponsor setelah semua peserta lain dipilih tanpa mengumumkannya.",
+      "E": "Penuhi pengakuan sponsorship yang disepakati dan jalankan seleksi peserta sesuai kriteria awal."
+    },
+    "kunci": "E",
+    "pembahasan": "Pengakuan sponsor dapat dipenuhi sesuai kesepakatan tanpa mencampuri seleksi. Tempat khusus yang dirahasiakan mengganti syarat peserta setelah proses berjalan."
+  },
+  {
+    "no": 25,
+    "bagian": "TWK",
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Panitia perumahan hendak memasarkan hunian hanya kepada profesi bergaji tetap. Tujuan awal program ialah menolong keluarga yang sulit memperoleh rumah. Kriteria mana yang mendekati keadilan sosial?",
+    "opsi": {
+      "A": "Berikan hak pertama kepada pendaftar yang datang paling cepat.",
+      "B": "Tetapkan satu nominal tabungan tanpa memperhatikan beban rumah tangga.",
+      "C": "Buat kuota berdasarkan profesi yang paling banyak melamar.",
+      "D": "Ukur kebutuhan dan kemampuan memenuhi kewajiban dengan bukti penghasilan yang sesuai tiap jenis pekerjaan.",
+      "E": "Gunakan status pegawai tetap karena berkasnya mudah diverifikasi."
+    },
+    "kunci": "D",
+    "pembahasan": "Kriteria relevan menghubungkan seleksi dengan tujuan bantuan dan kemampuan. Status pekerjaan tetap menyederhanakan verifikasi tetapi menyingkirkan pemohon yang mungkin memenuhi syarat substantif."
+  },
+  {
+    "no": 26,
+    "bagian": "TWK",
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Forum sekolah hendak menerapkan slogan Bhinneka Tunggal Ika dalam kerja tim. Peserta cenderung berkumpul hanya menurut asal organisasi. Desain tugas mana yang sesuai?",
+    "opsi": {
+      "A": "Bentuk tim campuran dan tetapkan tugas yang memerlukan kontribusi berbeda dari setiap anggota.",
+      "B": "Buat tim campuran tetapi serahkan semua keputusan kepada ketua satu organisasi.",
+      "C": "Hilangkan nama seluruh organisasi sepanjang kegiatan tanpa mekanisme interaksi.",
+      "D": "Minta setiap kelompok menyusun tujuan kerja yang berbeda.",
+      "E": "Pertahankan kelompok awal dan beri kesempatan berfoto bersama."
+    },
+    "kunci": "A",
+    "pembahasan": "Kerja substantif membuat keragaman berperan pada tujuan bersama. Foto secara gabungan menampilkan pertemuan tanpa mengubah pola kerja yang terpisah."
+  },
+  {
+    "no": 27,
+    "bagian": "TWK",
+    "topik": "Bahasa Indonesia",
+    "soal": "Kalimat berbunyi, Pelatihan memperkenalkan cara mencuci alat, penyimpanan bahan, dan bagaimana petugas memeriksa suhu. Revisi sejajar mana yang mempertahankan makna?",
+    "opsi": {
+      "A": "Pelatihan memperkenalkan pencucian alat, menyimpan bahan, dan suhu diperiksa petugas.",
+      "B": "Pelatihan memperkenalkan cara mencuci alat dan bahan untuk memeriksa suhu.",
+      "C": "Pelatihan memperkenalkan alat cuci, bahan simpan, dan suhu petugas.",
+      "D": "Pelatihan memperkenalkan cara memeriksa suhu alat serta bahan yang disimpan.",
+      "E": "Pelatihan memperkenalkan cara mencuci alat, menyimpan bahan, dan memeriksa suhu."
+    },
+    "kunci": "E",
+    "pembahasan": "Tiga verba sejajar mengikuti kata cara dan mempertahankan tiga keterampilan. Pilihan dengan nomina pencucian yang diikuti verba tidak sejajar."
+  },
+  {
+    "no": 28,
+    "bagian": "TWK",
+    "topik": "Nasionalisme",
+    "soal": "Sebuah kanal wisata menyebut kawasan pelosok sebagai wilayah yang tertinggal sehingga tidak menyumbang pada kehidupan nasional. Tanggapan mana yang paling konstruktif?",
+    "opsi": {
+      "A": "Sampaikan bahwa semua kawasan pasti punya tingkat layanan yang sama.",
+      "B": "Tunjukkan data tentang akses dan karya warga setempat, lalu ajak redaksi memperbaiki gambaran wilayah.",
+      "C": "Minta kunjungan wisata dihentikan tanpa menanggapi isi tayangan.",
+      "D": "Balas dengan menyebut kawasan redaksi tidak mempunyai budaya.",
+      "E": "Buat tayangan yang hanya menonjolkan keadaan ideal kawasan."
+    },
+    "kunci": "B",
+    "pembahasan": "Data akses dan kontribusi menunjukkan masalah pembangunan tanpa menghapus peran warga. Gambaran serba ideal hanya mengganti satu penyederhanaan dengan penyederhanaan lain."
+  },
+  {
+    "no": 29,
+    "bagian": "TWK",
+    "topik": "Bela Negara",
+    "soal": "Di posko, unggahan foto antrean memperlihatkan wajah dan nama anak terpisah dari orang tua. Apa komunikasi publik yang tepat?",
+    "opsi": {
+      "A": "Gunakan kanal penelusuran resmi dan batasi informasi identitas pada yang benar-benar diperlukan.",
+      "B": "Tambahkan alamat terakhir anak pada foto untuk mempercepat pencarian.",
+      "C": "Hapus semua catatan anak dan minta keluarga datang langsung.",
+      "D": "Simpan informasi hanya pada relawan yang sedang berjaga tanpa prosedur serah terima.",
+      "E": "Sebarkan foto lengkap agar semua orang dapat ikut mencari."
+    },
+    "kunci": "A",
+    "pembahasan": "Kanal resmi memungkinkan reunifikasi dengan pengamanan informasi. Penyebaran lengkap dapat membahayakan anak karena data diakses siapa saja."
+  },
+  {
+    "no": 30,
+    "bagian": "TWK",
+    "topik": "Integritas",
+    "soal": "Operator memasukkan waktu kerja tambahan untuk rekan yang datang menolong, tetapi jam masuknya tidak tercatat. Apa langkah yang paling berintegritas?",
+    "opsi": {
+      "A": "Biarkan tanpa catatan dan bantu dengan pembayaran dari kas unit.",
+      "B": "Isikan durasi tertinggi sebagai penghargaan atas kesediaannya membantu.",
+      "C": "Verifikasi jam dengan bukti yang tersedia dan gunakan prosedur perbaikan absensi.",
+      "D": "Salin jadwal staf lain yang melakukan tugas serupa.",
+      "E": "Laporkan kerja tambahan dengan durasi tebakan lalu ubah jika diprotes."
+    },
+    "kunci": "C",
+    "pembahasan": "Verifikasi memungkinkan kontribusi diakui berdasarkan fakta. Menyalin durasi staf lain memberi angka yang terlihat rapi tanpa bukti jam kerja sebenarnya."
+  },
+  {
+    "no": 31,
+    "bagian": "TIU",
+    "soal": "Dalam audit pangan, laporan memakai kata entri untuk satu objek yang sedang dinilai. Setiap entri yang boleh diedarkan ke ritel juga memiliki sertifikat mutu. Ada entri yang boleh diedarkan ke ritel dan masuk daftar penelusuran. Simpulan mana yang pasti benar?",
+    "pembahasan": "Gunakan entri berwujud nyata dari premis kedua, yang “boleh diedarkan ke ritel” dan “masuk daftar penelusuran”. Premis pertama menjamin bahwa entri itu juga “memiliki sertifikat mutu”. Jadi ada entri yang sekaligus memiliki dua sifat yang disebut dalam jawaban.",
+    "topik": "Silogisme",
+    "opsi": {
+      "A": "Setiap entri yang boleh diedarkan ke ritel juga masuk daftar penelusuran.",
+      "B": "Setiap entri yang masuk daftar penelusuran juga memiliki sertifikat mutu.",
+      "C": "Ada entri yang memiliki sertifikat mutu dan masuk daftar penelusuran.",
+      "D": "Setiap entri yang memiliki sertifikat mutu juga boleh diedarkan ke ritel.",
+      "E": "Tidak ada entri yang sekaligus masuk daftar penelusuran dan tidak boleh diedarkan ke ritel."
+    },
+    "kunci": "C"
+  },
+  {
+    "no": 32,
+    "bagian": "TIU",
+    "soal": "Dalam pengiriman benih, laporan memakai kata entri untuk satu objek yang sedang dinilai. Setiap entri yang boleh dikirim lintas zona juga memiliki bukti pemeriksaan hama. Ada entri yang tersimpan di rak bawah dan tidak memiliki bukti pemeriksaan hama. Simpulan mana yang pasti benar?",
+    "pembahasan": "Premis pertama menjadikan kondisi “memiliki bukti pemeriksaan hama” syarat bagi entri yang “boleh dikirim lintas zona”. Entitas yang “tersimpan di rak bawah” pada premis kedua tidak memenuhi syarat itu. Karena premis menyatakan ada entri seperti itu, kita memperoleh satu contoh yang mendukung simpulan.",
+    "topik": "Silogisme",
+    "opsi": {
+      "A": "Setiap entri yang memiliki bukti pemeriksaan hama juga boleh dikirim lintas zona.",
+      "B": "Tidak ada entri yang sekaligus boleh dikirim lintas zona dan tersimpan di rak bawah.",
+      "C": "Ada entri yang boleh dikirim lintas zona dan tersimpan di rak bawah.",
+      "D": "Ada entri yang tersimpan di rak bawah dan tidak boleh dikirim lintas zona.",
+      "E": "Setiap entri yang tersimpan di rak bawah tidak boleh dikirim lintas zona."
+    },
+    "kunci": "D"
+  },
+  {
+    "no": 33,
+    "bagian": "TIU",
+    "soal": "Dalam pemantauan banjir, laporan memakai kata entri untuk satu objek yang sedang dinilai. Setiap entri yang boleh menjadi laporan resmi juga memiliki data waktu pengukuran. Ada entri yang berasal dari pos hulu dan tidak memiliki data waktu pengukuran. Simpulan mana yang pasti benar?",
+    "pembahasan": "Premis pertama menjadikan kondisi “memiliki data waktu pengukuran” syarat bagi entri yang “boleh menjadi laporan resmi”. Entitas yang “berasal dari pos hulu” pada premis kedua tidak memenuhi syarat itu. Karena premis menyatakan ada entri seperti itu, kita memperoleh satu contoh yang mendukung simpulan.",
+    "topik": "Silogisme",
+    "opsi": {
+      "A": "Setiap entri yang berasal dari pos hulu tidak boleh menjadi laporan resmi.",
+      "B": "Setiap entri yang memiliki data waktu pengukuran juga boleh menjadi laporan resmi.",
+      "C": "Ada entri yang berasal dari pos hulu dan tidak boleh menjadi laporan resmi.",
+      "D": "Tidak ada entri yang sekaligus boleh menjadi laporan resmi dan berasal dari pos hulu.",
+      "E": "Ada entri yang boleh menjadi laporan resmi dan berasal dari pos hulu."
+    },
+    "kunci": "C"
+  },
+  {
+    "no": 34,
+    "bagian": "TIU",
+    "soal": "Anak-anak yang mendapat waktu bebas membaca memilih bacaan lebih panjang pada dua pertemuan. Pada pertemuan ketiga persediaan bacaan panjang habis. Simpulan mana yang paling didukung bukti tersebut?",
+    "pembahasan": "Ketersediaan bahan dapat membatasi apakah pilihan bacaan yang lebih panjang teramati. Jawaban mengaitkan pola hasil dengan perbedaan kondisi yang disebut dalam catatan. Catatan mendukung dugaan itu tanpa membuktikan sebab tunggal atau menjamin hasil yang sama di semua kondisi. Kesimpulan “Anak kehilangan minat baca panjang pada pertemuan ketiga” melampaui atau bertentangan dengan pengamatan.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Perbandingan itu belum memberi alasan untuk memilih hipotesis mana pun.",
+      "B": "Ketersediaan buku pasti tidak berpengaruh pada pilihan.",
+      "C": "Ketersediaan bahan dapat membatasi apakah pilihan bacaan yang lebih panjang teramati.",
+      "D": "Anak kehilangan minat baca panjang pada pertemuan ketiga.",
+      "E": "Waktu bebas membaca selalu membuat anak memilih bacaan lebih panjang."
+    },
+    "kunci": "C"
+  },
+  {
+    "no": 35,
+    "bagian": "TIU",
+    "soal": "Konsumen lebih sering memilih produk dengan keterangan ukuran jelas. Ketika posisi produk dipertukarkan, preferensi tetap mengikuti keterangan ukuran. Apa penilaian yang paling dapat dipertahankan dari catatan ini?",
+    "pembahasan": "Keterangan ukuran menjelaskan pola pilihan lebih baik daripada posisi rak pada percobaan itu. Jawaban mengaitkan pola hasil dengan perbedaan kondisi yang disebut dalam catatan. Catatan mendukung dugaan itu tanpa membuktikan sebab tunggal atau menjamin hasil yang sama di semua kondisi. Kesimpulan “Posisi rak tetap menjelaskan pola meskipun preferensi berpindah mengikuti label” melampaui atau bertentangan dengan pengamatan.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Cukup ulangi pengamatan pada kelompok pertama untuk menyatakan hasilnya berlaku pada semua kelompok.",
+      "B": "Keterangan ukuran menjelaskan pola pilihan lebih baik daripada posisi rak pada percobaan itu.",
+      "C": "Perpindahan posisi rak membuktikan konsumen tidak melihat informasi ukuran.",
+      "D": "Posisi rak tetap menjelaskan pola meskipun preferensi berpindah mengikuti label.",
+      "E": "Label ukuran selalu menentukan pilihan di seluruh kategori produk."
+    },
+    "kunci": "B"
+  },
+  {
+    "no": 36,
+    "bagian": "TIU",
+    "soal": "Paket bantuan lebih jarang salah alamat seusai nomor rumah divalidasi. Pada wilayah tanpa penomoran resmi, validasi yang sama belum dapat dijalankan. Jika hasil itu disampaikan tanpa melampaui data, apa pernyataan yang tepat?",
+    "pembahasan": "Perlu cara alternatif untuk menguji manfaat verifikasi alamat di wilayah tanpa nomor rumah. Jawaban mempertahankan batas pembanding dalam catatan. Perubahan yang terjadi bersamaan atau kelompok yang belum terwakili tidak boleh dianggap sudah dikendalikan. Kesimpulan “Validasi nomor rumah menjamin paket selalu tiba di penerima” melampaui atau bertentangan dengan pengamatan.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Validasi nomor rumah menjamin paket selalu tiba di penerima.",
+      "B": "Perlu cara alternatif untuk menguji manfaat verifikasi alamat di wilayah tanpa nomor rumah.",
+      "C": "Perbedaan hasil dapat diabaikan karena jumlah pengamatan belum disebutkan lengkap.",
+      "D": "Metode yang sama sudah teruji pada rumah yang tidak memiliki nomor.",
+      "E": "Wilayah tanpa penomoran pasti menerima lebih sedikit paket karena verifikasi."
+    },
+    "kunci": "B"
+  },
+  {
+    "no": 37,
+    "bagian": "TIU",
+    "soal": "Tiga kecamatan melaporkan pelanggaran parkir lebih banyak sesudah kanal aduan daring aktif. Di salah satu kecamatan, observasi jalan yang dilakukan dengan metode sama mencatat jumlah pelanggaran stabil. Dugaan apa yang paling masuk akal untuk diuji berikutnya?",
+    "pembahasan": "Di satu lokasi jumlah laporan naik sementara pengamatan stabil. Ini mendukung kemungkinan perubahan peluang melapor, tanpa menentukan jumlah pelanggaran di semua kecamatan.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Kanal daring terbukti membuat pengendara lebih tertib.",
+      "B": "Jumlah laporan pasti tidak berubah.",
+      "C": "Kenaikan laporan bisa mencerminkan pelaporan yang lebih mudah, sehingga jumlah laporan perlu dibedakan dari kejadian.",
+      "D": "Pelanggaran pasti naik di semua kecamatan.",
+      "E": "Observasi langsung harus dibuang karena berbeda dengan jumlah laporan."
+    },
+    "kunci": "C"
+  },
+  {
+    "no": 38,
+    "bagian": "TIU",
+    "soal": "Empat petugas di tim pemulihan saluran masing-masing mengisi satu peran berbeda: pengiriman, pemeriksaan, pengadaan, komunikasi. Wira hanya dapat mengisi pengiriman atau pemeriksaan; Vina hanya pemeriksaan atau pengadaan; Sari hanya pengiriman atau komunikasi; Bagas hanya pengadaan atau komunikasi. Pada giliran ini Sari dilarang mengisi pengiriman. Siapa bertugas pada pengadaan?",
+    "pembahasan": "Jika Sari tidak mengisi pengiriman, ia mengisi komunikasi, sehingga Bagas harus mengisi pengadaan.",
+    "topik": "Analitis",
+    "opsi": {
+      "A": "Wira",
+      "B": "Sari",
+      "C": "Vina",
+      "D": "Belum bisa dipastikan",
+      "E": "Bagas"
+    },
+    "kunci": "C"
+  },
+  {
+    "no": 39,
+    "bagian": "TIU",
+    "soal": "Unit restorasi arsip memilih tim beranggotakan 3 orang dari Eka, Gina, Ayu, Citra, Laras, Jamil. Jika Eka dipilih, Gina juga dipilih. Ayu dan Citra masuk bersama atau sama-sama tidak masuk. Laras dan Gina tidak boleh satu tim. Jamil tidak boleh ikut. Berapa susunan anggota yang memenuhi syarat?",
+    "pembahasan": "Uji dua cabang, Ayu dan Citra masuk bersama atau keduanya absen. Tim sah: Ayu, Citra, Laras; Ayu, Citra, Gina. Totalnya 2 tim.",
+    "topik": "Analitis",
+    "opsi": {
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "0",
+      "E": "1"
+    },
+    "kunci": "B"
+  },
+  {
+    "no": 40,
+    "bagian": "TIU",
+    "soal": "Di studio penerjemahan, 7 modul (Faktur, Bahan, Nota, Eksperimen, Arsip, Meter, Laporan) dijadwalkan pada slot 1–7, satu modul per slot. Modul Bahan berada di slot 5, tepat 2 slot sesudah Faktur. Modul Eksperimen berada di slot 7, dan Nota harus mendahului Bahan. Berapa slot berbeda yang mungkin ditempati Nota dalam seluruh jadwal yang sah?",
+    "pembahasan": "Faktur berada di slot 5 − 2 = 3. Slot 5 dan 7 juga sudah terisi. Sebelum slot 5, posisi yang masih tersedia untuk Nota ialah 1, 2, 4. Modul lain dapat mengisi slot tersisa. Jumlahnya 3.",
+    "topik": "Analitis",
+    "opsi": {
+      "A": "3",
+      "B": "4",
+      "C": "1",
+      "D": "2",
+      "E": "5"
+    },
+    "kunci": "A"
+  },
+  {
+    "no": 41,
+    "bagian": "TIU",
+    "soal": "Setelah 4/8 dari suatu bilangan dikurangi dari bilangan itu, hasilnya 56. Berapa bilangan semula?",
+    "pembahasan": "Bagian tersisa ialah 4/8. Satu bagian dari 8 bernilai 56 ÷ 4 = 14. Bilangan semula 112.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "112",
+      "B": "113",
+      "C": "56",
+      "D": "60",
+      "E": "109"
+    },
+    "kunci": "A"
+  },
+  {
+    "no": 42,
+    "bagian": "TIU",
+    "soal": "Diketahui x = 26 × 11 dan y = 26 × 14. Hitung 2y − 2x.",
+    "pembahasan": "Faktorkan pengali bersama: 2 × 26 × (14 − 11) = 156. Tanda selisih mengikuti urutan y dikurangi x.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "442",
+      "B": "156",
+      "C": "153",
+      "D": "1300",
+      "E": "157"
+    },
+    "kunci": "B"
+  },
+  {
+    "no": 43,
+    "bagian": "TIU",
+    "soal": "Berapakah hasil 30² − 25²? Gunakan tanda hasil yang tepat.",
+    "pembahasan": "Selisih kuadrat = (30 − 25)(30 + 25) = (5) × 55 = 275.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "25",
+      "B": "275",
+      "C": "1525",
+      "D": "3025",
+      "E": "-275"
+    },
+    "kunci": "B"
+  },
+  {
+    "no": 44,
+    "bagian": "TIU",
+    "soal": "Tentukan nilai (1 − 1/10) × 130 + (1 − 1/6) × 78.",
+    "pembahasan": "130 ÷ 10 dan 78 ÷ 6 sama-sama 13. Kurangi masing-masing hasil kali dengan 13, sehingga totalnya 130 + 78 − 26 = 182.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "182",
+      "B": "186",
+      "C": "195",
+      "D": "178",
+      "E": "179"
+    },
+    "kunci": "A"
+  },
+  {
+    "no": 45,
+    "bagian": "TIU",
+    "soal": "Suku ketiga dan seterusnya mengikuti aturan tetap yang memakai dua suku sebelumnya. Tentukan suku berikutnya: 12, 15, 24, 36, 57, 90, …",
+    "pembahasan": "Jumlah dua suku sebelumnya selalu dikurangi 3, misalnya 12 + 15 − 3 = 24. Suku berikutnya 57 + 90 − 3 = 144.",
+    "topik": "Deret Angka",
+    "opsi": {
+      "A": "145",
+      "B": "142",
+      "C": "126",
+      "D": "180",
+      "E": "144"
+    },
+    "kunci": "E"
+  },
+  {
+    "no": 46,
+    "bagian": "TIU",
+    "soal": "Deret berikut memiliki pola tanda dan nilai mutlak yang teratur. Tentukan suku berikutnya: 12, -19, 26, -33, 40, -47, …",
+    "pembahasan": "Tanda berganti setiap langkah. Nilai mutlaknya bertambah 7 dari 47 menjadi 54. Setelah -47, tanda harus berlawanan, jadi 54.",
+    "topik": "Deret Angka",
+    "opsi": {
+      "A": "40",
+      "B": "61",
+      "C": "54",
+      "D": "-54",
+      "E": "47"
+    },
+    "kunci": "C"
+  },
+  {
+    "no": 47,
+    "bagian": "TIU",
+    "soal": "Pada deret dengan kenaikan antarsuku yang berubah teratur, tentukan bilangan yang kosong: 37, 44, 57, 76, …, 132, 169.",
+    "pembahasan": "Selisihnya 7, 13, 19, … dan naik 6 setiap langkah. Sesudah 76 tambahkan 25 sehingga diperoleh 101. Langkah berikutnya memberi 132, cocok dengan data.",
+    "topik": "Deret Angka",
+    "opsi": {
+      "A": "99",
+      "B": "103",
+      "C": "83",
+      "D": "105",
+      "E": "101"
+    },
+    "kunci": "E"
+  },
+  {
+    "no": 48,
+    "bagian": "TIU",
+    "soal": "Tim P menghasilkan 210 unit dalam 21 menit. Tim Q menghasilkan 250 unit dalam 25 menit. Bandingkan laju produksi rata-rata per menit.",
+    "pembahasan": "P menghasilkan 10 unit per menit. Pada waktu 25 menit, laju itu memberi 250 unit. Q menghasilkan 250 pada waktu yang sama. Jadi p dan q sama.",
+    "topik": "Perbandingan Kuantitatif",
+    "opsi": {
+      "A": "P dan Q sama",
+      "B": "Tidak bisa ditentukan tanpa data per menit",
+      "C": "P lebih besar",
+      "D": "Q lebih besar",
+      "E": "Keduanya kurang dari satu unit per menit"
+    },
+    "kunci": "A"
+  },
+  {
+    "no": 49,
+    "bagian": "TIU",
+    "soal": "Panjang dan lebar persegi panjang P adalah 19 m dan 17 m. Persegi panjang Q lebih panjang 3 m dan lebih sempit 3 m. Berapa selisih luas P di atas Q, dalam m²?",
+    "pembahasan": "Luas P = 323 m² dan luas Q = 22 × 14 = 308 m². Walaupun jumlah panjang dan lebar tetap, luas berkurang 323 − 308 = 15 m².",
+    "topik": "Perbandingan Kuantitatif",
+    "opsi": {
+      "A": "17",
+      "B": "9",
+      "C": "11",
+      "D": "13",
+      "E": "15"
+    },
+    "kunci": "E"
+  },
+  {
+    "no": 50,
+    "bagian": "TIU",
+    "soal": "Rencana A mengurangi anggaran 16400 sebesar 40%. Rencana B mengurangi anggaran sebesar 25%, lalu mengurangi saldo hasilnya sebesar 15%. Berapa selisih saldo B di atas saldo A?",
+    "pembahasan": "Pemotongan tahap kedua B lebih kecil karena dihitung dari saldo yang telah menyusut. Selisihnya 25% × 15% × 16400 = 615.",
+    "topik": "Perbandingan Kuantitatif",
+    "opsi": {
+      "A": "4100",
+      "B": "614",
+      "C": "618",
+      "D": "613",
+      "E": "615"
+    },
+    "kunci": "E"
+  },
+  {
+    "no": 51,
+    "bagian": "TIU",
+    "soal": "Unit distribusi menjadwalkan penanganan 309 paket. Selama 3 jam pertama lajunya hanya 3 paket per jam. Pada jam-jam berikutnya sistem kembali normal dan laju naik menjadi 25 paket per jam. Berapa jam waktu total yang diperlukan?",
+    "pembahasan": "Tahap awal menyelesaikan 9 paket. Sisa 300 paket dibagi laju 25 paket/jam, perlu 12 jam. Tambahkan 3 jam awal menjadi 15 jam.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "19",
+      "B": "18",
+      "C": "12",
+      "D": "15",
+      "E": "11"
+    },
+    "kunci": "D"
+  },
+  {
+    "no": 52,
+    "bagian": "TIU",
+    "soal": "Pada pusat pelatihan kerja, 38 paket terdiri dari paket kecil berisi 14 unit dan paket besar berisi 16 unit. Total semua isinya 538 unit. Berapa paket besar?",
+    "pembahasan": "Andaikan semua kecil, totalnya 532. Selisih 6 unit berasal dari paket besar, yang masing-masing menambah 2 unit. Maka ada 6 ÷ 2 = 3 paket besar.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "2",
+      "B": "3",
+      "C": "33",
+      "D": "1",
+      "E": "7"
+    },
+    "kunci": "B"
+  },
+  {
+    "no": 53,
+    "bagian": "TIU",
+    "soal": "Di layanan konsultasi kelurahan, pemantauan P dimulai pada menit 0 dan diulang tiap 4 menit. Pemantauan Q dimulai pada menit 3 dan diulang tiap 5 menit. Kapan pertama kali keduanya berjalan bersama setelah menit 0?",
+    "pembahasan": "Periksa kelipatan 4 mulai dari 4. Yang pertama berselisih kelipatan 5 dari 3 adalah 8, karena 8 − 3 = 5 = 5 × 1.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "8",
+      "B": "11",
+      "C": "13",
+      "D": "5",
+      "E": "12"
+    },
+    "kunci": "A"
+  },
+  {
+    "no": 54,
+    "bagian": "TIU",
+    "soal": "Persediaan pusat konservasi pesisir terdiri atas 308 kotak perekat, 202 buah segel, 101 meter selang. Setiap kit seragam memerlukan 2 kotak perekat, 4 buah segel, 3 meter selang. Berapa kit lengkap paling banyak dapat dibuat?",
+    "pembahasan": "Bagi stok tiap bahan dengan kebutuhan per kit dan bulatkan ke bawah. Batas per bahan ialah 154, 50, 33 kit. Bahan pembatas ialah meter selang, jadi maksimal 33 kit.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "50",
+      "B": "154",
+      "C": "31",
+      "D": "32",
+      "E": "33"
+    },
+    "kunci": "E"
+  },
+  {
+    "no": 55,
+    "bagian": "TIU",
+    "soal": "Amati urutan panel. Lingkaran hitam bergerak dengan langkah tetap di tepi. Lingkaran kosong mengulang lintasannya sendiri. Panel mana yang berikutnya?",
+    "pembahasan": "Lingkaran hitam maju 1 petak berlawanan arah jarum jam di tepi, sehingga berada di baris 2, kolom 3. Siklus lingkaran kosong ialah baris 2, kolom 2, baris 3, kolom 2, sehingga posisi berikutnya baris 2, kolom 2.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "000120000",
+        "000000120",
+        "000020010",
+        "000000021"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "000001200",
+      "B": "000201000",
+      "C": "002001000",
+      "D": "000020100",
+      "E": "000021000"
+    },
+    "kunci": "E"
+  },
+  {
+    "no": 56,
+    "bagian": "TIU",
+    "soal": "Lingkaran hitam bertambah satu pada setiap panel tanpa menghapus yang lama. Lintasannya mengikuti urutan (baris, kolom): (1,3) → (1,2) → (2,2) → (3,2) → (3,1) → (2,1) → (1,1) → (3,3). Lingkaran kosong tetap. Panel mana yang berikutnya?",
+    "pembahasan": "Urutan sudah terisi sampai baris 3, kolom 1. Tambahkan satu lingkaran hitam pada baris 2, kolom 1; lingkaran hitam sebelumnya dan lingkaran kosong tidak berubah.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "011002000",
+        "011012000",
+        "011012010",
+        "011012110"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "111012010",
+      "B": "011012011",
+      "C": "011012111",
+      "D": "011012110",
+      "E": "011112110"
+    },
+    "kunci": "E"
+  },
+  {
+    "no": 57,
+    "bagian": "TIU",
+    "soal": "Dua jenis pencerminan berulang bergantian pada panel berikut. Pada setiap langkah genap lingkaran hitam dan kosong saling bertukar. Langkah pertama mengubah panel 1 ke panel 2. Pilih panel keenam.",
+    "pembahasan": "Langkah ganjil memakai cermin atas–bawah dan langkah genap memakai cermin pada diagonal kanan atas–kiri bawah dengan pertukaran jenis. Perpindahan panel 5 ke panel 6 adalah langkah 5, jadi gunakan cermin atas–bawah dan biarkan jenisnya.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "101010021",
+        "021010101",
+        "202021200",
+        "200021202",
+        "120010101"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "101010120",
+      "B": "101210001",
+      "C": "002120202",
+      "D": "202020012",
+      "E": "101012100"
+    },
+    "kunci": "A"
+  },
+  {
+    "no": 58,
+    "bagian": "TIU",
+    "soal": "Setiap langkah menggeser semua lingkaran satu petak secara diagonal. Lingkaran yang keluar di satu tepi masuk lewat tepi seberangnya. Setiap langkah genap, jenis kedua lingkaran juga bertukar. Dari panel 1 ke panel 2 adalah langkah pertama. Pilih panel kelima.",
+    "pembahasan": "Setiap posisi digeser satu baris ke atas dan satu kolom ke kanan. Perpindahan panel 4 ke 5 adalah langkah genap, jadi posisi bergeser dan jenis lingkaran bertukar.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "100122200",
+        "212020010",
+        "001002112",
+        "200211100"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "200100122",
+      "B": "020010212",
+      "C": "122200100",
+      "D": "212020010",
+      "E": "001221002"
+    },
+    "kunci": "D"
+  },
+  {
+    "no": 59,
+    "bagian": "TIU",
+    "soal": "Lingkaran hitam dan lingkaran kosong menjalani dua perubahan posisi berbeda. Tidak ada tanda baru atau posisi yang bertumpuk. Dari panel 1 ke 2, kenali kedua perubahan, kemudian terapkan keduanya pada panel 3.",
+    "pembahasan": "Untuk lingkaran hitam, gunakan aturan putar 90° searah jarum jam. Untuk lingkaran kosong, gunakan aturan cermin atas–bawah. Jejak tiap jenis harus tetap mengikuti perubahannya sendiri.",
+    "figural": {
+      "layout": "analogy",
+      "panels": [
+        "201102200",
+        "210002201",
+        "200110102"
+      ]
+    },
+    "topik": "Analogi Figural",
+    "opsi": {
+      "A": "200010112",
+      "B": "112010200",
+      "C": "002011201",
+      "D": "002010211",
+      "E": "211010002"
+    },
+    "kunci": "B"
+  },
+  {
+    "no": 60,
+    "bagian": "TIU",
+    "soal": "Dari panel pertama ke panel kedua, hanya satu jenis lingkaran pada satu baris yang berubah menjadi jenis lain. Gunakan aturan yang sama pada panel ketiga. Mana hasilnya?",
+    "pembahasan": "Hanya lingkaran hitam pada baris 2 yang menjadi lingkaran kosong. Posisi dan tanda lain tetap.",
+    "figural": {
+      "layout": "analogy",
+      "panels": [
+        "012210000",
+        "012220000",
+        "001120012"
+      ]
+    },
+    "topik": "Analogi Figural",
+    "opsi": {
+      "A": "000120012",
+      "B": "001120012",
+      "C": "001220012",
+      "D": "001120002",
+      "E": "001120022"
+    },
+    "kunci": "C"
+  },
+  {
+    "no": 61,
+    "bagian": "TIU",
+    "soal": "Panel pertama berubah menjadi panel kedua. Pilih hasil ketika perubahan yang sama diterapkan pada panel ketiga.",
+    "pembahasan": "Aturan posisi: putar 90° searah jarum jam. Setelah itu, lingkaran hitam dan kosong saling bertukar jenis.",
+    "figural": {
+      "layout": "analogy",
+      "panels": [
+        "010021021",
+        "000112220",
+        "101210000"
+      ]
+    },
+    "topik": "Analogi Figural",
+    "opsi": {
+      "A": "021010001",
+      "B": "101210000",
+      "C": "000210101",
+      "D": "012020002",
+      "E": "000021202"
+    },
+    "kunci": "D"
+  },
+  {
+    "no": 62,
+    "bagian": "TIU",
+    "soal": "Lengkapi matriks dengan aturan per petak yang konsisten. Dua panel pertama pada setiap baris atau kolom menentukan panel ketiganya. Pilih panel untuk posisi kanan bawah.",
+    "pembahasan": "Aturan berlaku per kolom: isi jika petak pertama kosong dan petak kedua terisi. Terapkan pada kolom ketiga. Isi petak: baris 1, kolom 1, baris 1, kolom 2, baris 2, kolom 1.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "001011010",
+        "000001110",
+        "001001100",
+        "011110111",
+        "011000101",
+        "110100100",
+        "010100101",
+        "011000001"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "111101000",
+      "B": "110000000",
+      "C": "000000100",
+      "D": "110100000",
+      "E": "100100000"
+    },
+    "kunci": "D"
+  },
+  {
+    "no": 63,
+    "bagian": "TIU",
+    "soal": "Cari perubahan yang sama dari satu panel ke panel berikutnya pada setiap baris atau setiap kolom. Perubahan bisa berupa pemindahan posisi petak dan pertukaran petak isi dengan petak kosong. Pilih panel kanan bawah.",
+    "pembahasan": "Pola konsisten terdapat pada setiap kolom. Terapkan putar 90° berlawanan arah jarum jam dan pertahankan status petak pada panel kedua di kolom ketiga.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "000110100",
+        "110001100",
+        "000001100",
+        "000010011",
+        "010100101",
+        "010000001",
+        "001011000",
+        "001100011"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "111011110",
+      "B": "011111101",
+      "C": "100001000",
+      "D": "001100000",
+      "E": "011110111"
+    },
+    "kunci": "D"
+  },
+  {
+    "no": 64,
+    "bagian": "TIU",
+    "soal": "Lengkapi matriks dengan aturan per petak yang konsisten. Dua panel pertama pada setiap baris atau kolom menentukan panel ketiganya. Pilih panel untuk posisi kanan bawah.",
+    "pembahasan": "Aturan berlaku per kolom: isi jika petak pertama terisi dan petak kedua kosong. Terapkan pada kolom ketiga. Isi petak: baris 3, kolom 2.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "101000111",
+        "111011011",
+        "010000010",
+        "101100111",
+        "000000011",
+        "110100100",
+        "000000000",
+        "111011000"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "000000010",
+      "B": "000100010",
+      "C": "100000010",
+      "D": "000000000",
+      "E": "110100110"
+    },
+    "kunci": "A"
+  },
+  {
+    "no": 65,
+    "bagian": "TIU",
+    "soal": "Cari perubahan yang sama dari satu panel ke panel berikutnya pada setiap baris atau setiap kolom. Perubahan bisa berupa pemindahan posisi petak dan pertukaran petak isi dengan petak kosong. Pilih panel kanan bawah.",
+    "pembahasan": "Pola konsisten terdapat pada setiap baris. Terapkan putar 90° berlawanan arah jarum jam lalu tukarkan petak terisi dengan petak kosong pada panel kedua di baris ketiga.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "010101000",
+        "101011101",
+        "000101010",
+        "111010000",
+        "011001011",
+        "000010111",
+        "010000110",
+        "111010110"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "000101100",
+      "B": "110000010",
+      "C": "010000011",
+      "D": "011000010",
+      "E": "011010111"
+    },
+    "kunci": "D"
+  },
+  {
+    "no": 66,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Dalam kegiatan antarlembaga, mitra membutuhkan akses ke aset kerja Anda agar jadwal tidak tertunda. Kesepakatan hanya mengizinkan akses terbatas dengan pencatatan. Mitra perlu memeriksa sampel dokumentasi. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Berikan akses luas sekarang agar hubungan dengan mitra tetap baik.",
+      "B": "Tolak akses berdasarkan kebiasaan kerja unit tanpa mengecek kesepakatan.",
+      "C": "Sepakati akses minimum dengan pemilik dan bagikan data lewat kanal tercatat berbatas waktu. Pastikan ukuran dan kategori sampel tercakup.",
+      "D": "Berikan hasil yang diperlukan melalui petugas Anda tanpa membuka akses mitra ke aset asli.",
+      "E": "Mintalah penjelasan tertulis sambil menunda permintaan sampai diperiksa."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Kebutuhan mitra dipenuhi dalam batas kesepakatan dan akses dapat diaudit. Fokus kasus ini adalah ukuran dan kategori sampel.\nD (4 poin). Risiko akses rendah dan pekerjaan terbantu, meski ketergantungan pada petugas tetap ada.\nE (3 poin). Melindungi aset, tetapi belum menggagas cara memenuhi kebutuhan yang sah dengan cepat.\nB (2 poin). Menghindari pengungkapan, tetapi melewatkan kerja sama yang diizinkan.\nA (1 poin). Membuka materi di luar kebutuhan tanpa jejak dan pembatasan memadai.",
+    "skor": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    }
+  },
+  {
+    "no": 67,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Anda menerima keluhan bahwa seseorang “radikal”. Informasi awal hanya menunjukkan perbedaan pendapat atau praktik yang sah dan belum menyebut ancaman atau pemaksaan. Aduan hanya menyebut kelompok pertemanan warga. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Minta bukti perilaku, bedakan pendapat damai dari ancaman, dan jelaskan jalur pelaporan. Pastikan tidak adanya tindakan spesifik dalam aduan pertemanan tercakup.",
+      "B": "Teruskan tuduhan beserta nama untuk kewaspadaan rutin tanpa verifikasi.",
+      "C": "Jelaskan bahwa tuduhan belum didukung perilaku dan hindari meneruskan identitas.",
+      "D": "Catat keluhan tanpa nama dan tutup sementara karena tidak ada ancaman konkret.",
+      "E": "Batasi orang tersebut mengikuti kegiatan sampai ia membuktikan dirinya aman."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Menjaga hak individu sambil membuka tindak lanjut atas fakta keselamatan yang relevan. Fokus kasus ini adalah tidak adanya tindakan spesifik dalam aduan pertemanan.\nC (4 poin). Stigma berkurang, tetapi pelapor belum diarahkan tentang bukti atau jalur yang relevan.\nD (3 poin). Privasi dijaga, tetapi dasar keputusan dan kriteria laporan lanjutan belum dijelaskan.\nB (2 poin). Tuduhan tanpa perilaku spesifik dapat memicu perlakuan tidak adil.\nE (1 poin). Sanksi berdasar dugaan dan identitas merugikan hak tanpa bukti ancaman.",
+    "skor": {
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    }
+  },
+  {
+    "no": 68,
+    "bagian": "TKP",
+    "topik": "Profesionalisme",
+    "soal": "Atasan memberi permintaan mendadak yang berbenturan dengan komitmen yang sudah disepakati. Anda punya data waktu pengerjaan dan konsekuensi penundaan. Tugas awal sudah dijanjikan untuk rapat siang. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Jelaskan benturan, usulkan pembagian, pastikan prioritas, dan kabari pihak terkait. Pastikan kewajiban menyediakan bahan rapat siang tercakup.",
+      "B": "Terima tugas baru dan geser pekerjaan lama dengan pemberitahuan setelahnya.",
+      "C": "Kerjakan bagian yang bisa diselesaikan dulu dan beri tahu atasan jika jadwal meleset.",
+      "D": "Minta prioritas tertulis dan lanjutkan tugas lama sampai ada keputusan.",
+      "E": "Setujui kedua tenggat tanpa memeriksa kemungkinan pelaksanaannya."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Perubahan prioritas diputuskan dengan informasi cukup dan komitmen disesuaikan secara transparan. Fokus kasus ini adalah kewajiban menyediakan bahan rapat siang.\nD (4 poin). Mandat terjaga, tetapi pertimbangan pilihan dan dampak belum dibantu.\nC (3 poin). Waktu dimanfaatkan, tetapi risiko keterlambatan penting terlambat disampaikan.\nB (2 poin). Permintaan terbaru ditangani, tetapi pihak yang menunggu kehilangan peluang menyesuaikan jadwal.\nE (1 poin). Komitmen menjadi tidak realistis tanpa kesempatan memilih prioritas.",
+    "skor": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 1
+    }
+  },
+  {
+    "no": 69,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Sebuah jejaring perguruan tinggi berbagi alat uji. Salah satu kampus dapat menyediakan waktu tambahan, tetapi ingin mengetahui tata kelola biaya dan tanggung jawab kerusakan. Salah satu unit belum bisa membayar sebelum akhir periode anggaran. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Mulai dengan jadwal terbatas yang disepakati informal sebelum membahas tanggung jawab. Pertimbangkan juga jadwal pembayaran yang sah menurut kedua lembaga.",
+      "B": "Susun daftar kebutuhan kedua pihak dan agendakan rapat dengan penanggung jawab.",
+      "C": "Gunakan alat sewaktu tersedia dan tangguhkan semua kesepakatan sampai terjadi kendala.",
+      "D": "Sepakati jadwal, pendamping, biaya, dan tanggung jawab kerusakan secara tertulis.",
+      "E": "Minta mitra menyiapkan ketentuan lengkap tanpa mengirim kebutuhan kampus sendiri."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Kemitraan mengatur beban dan risiko secara terbuka serta menyediakan jalan evaluasi. Fokus kasus ini adalah jadwal pembayaran yang sah menurut kedua lembaga.\nB (4 poin). Masalah dipetakan, tetapi belum ada tanggung jawab operasional yang disepakati.\nA (3 poin). Ada kemajuan layanan, namun risiko sengketa tetap terbuka.\nE (2 poin). Memberi kesempatan mitra berbicara, tetapi pembagian informasi belum timbal balik.\nC (1 poin). Memperbesar risiko konflik dan tidak menghargai sumber daya mitra.",
+    "skor": {
+      "A": 3,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    }
+  },
+  {
+    "no": 70,
+    "bagian": "TKP",
+    "topik": "Adaptasi TIK",
+    "soal": "Anda meninjau dokumen di ruang kolaborasi daring dan menemukan pengaturan bagikan yang melebihi ruang lingkup tugas. Anda berwenang mengatur tautan yang Anda buat. Rekan yang pindah unit masih bisa menyunting. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Biarkan pengaturan karena tautan hanya diketahui penerima pertama.",
+      "B": "Minimalkan akses, simpan jejak perubahan, dan laporkan kemungkinan pengungkapan lewat jalur resmi. Pastikan pencabutan penyunting yang pindah tercakup.",
+      "C": "Hubungi pemilik data meminta arahan sambil tidak membagikan tautan lebih lanjut.",
+      "D": "Hapus dokumen dari folder kerja tanpa menyimpan catatan.",
+      "E": "Batasi akses lalu pastikan pemegang peran yang sah masih dapat bekerja."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Menekan paparan lanjutan dan menyediakan dasar untuk menilai akses sebelumnya. Fokus kasus ini adalah pencabutan penyunting yang pindah.\nE (4 poin). Mengelola hak dengan tepat, tetapi potensi paparan sebelumnya belum ditinjau.\nC (3 poin). Memberi kesempatan kaji, tetapi izin yang berlebih tetap aktif.\nD (2 poin). Membatasi sebagian risiko sambil menghilangkan akses sah dan konteks.\nA (1 poin). Cakupan izin memungkinkan akses yang melampaui penerima awal.",
+    "skor": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 4
+    }
+  },
+  {
+    "no": 71,
+    "bagian": "TKP",
+    "topik": "Sosial Budaya",
+    "soal": "Kegiatan publik harus dijadwalkan ulang. Panitia memperoleh masukan tentang kebiasaan komunitas, kewajiban pribadi, dan akses yang beragam. Jam usulan beririsan dengan angkutan terakhir menuju wilayah pinggir. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Batasi undangan pada kelompok yang paling mudah menyesuaikan jadwal.",
+      "B": "Tetapkan waktu paling mudah untuk panitia dan sampaikan jauh hari.",
+      "C": "Tawarkan dua pilihan lalu tentukan lewat suara terbanyak.",
+      "D": "Pilih jadwal setelah berkonsultasi dengan perwakilan dan umumkan alasannya.",
+      "E": "Petakan batas dengan perwakilan, pilih jadwal transparan, dan siapkan opsi pengganti. Pastikan ketersediaan angkutan pulang tercakup."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Keputusan dapat dimengerti bersama dan partisipasi tidak semata bergantung pada hadir pada jam yang sama. Fokus kasus ini adalah ketersediaan angkutan pulang.\nD (4 poin). Proses lebih adil, tetapi warga yang tetap terhalang belum punya cara berpartisipasi.\nC (3 poin). Pilihan terbuka, tetapi hambatan kelompok kecil dapat kalah oleh jumlah suara.\nB (2 poin). Kepastian waktu ada, tetapi kendala yang telah diketahui tetap membatasi warga.\nA (1 poin). Mengurangi keterwakilan berdasarkan kemudahan penyelenggara.",
+    "skor": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    }
+  },
+  {
+    "no": 72,
+    "bagian": "TKP",
+    "topik": "Profesionalisme",
+    "soal": "Pimpinan meminta layanan selesai hari ini. Sejumlah tugas dapat didelegasikan, sedangkan satu keputusan memerlukan otorisasi yang Anda miliki. Sebagian persiapan bisa ditangani cabang, tetapi persetujuan akhir tetap pada unit Anda. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Tetapkan prioritas dan minta tim membantu persiapan rutin.",
+      "B": "Tangani semua permohonan sendiri untuk memastikan hasilnya akurat. Pertimbangkan juga otorisasi akhir yang tetap menjadi tugas unit.",
+      "C": "Prioritaskan keputusan berisiko, delegasikan sesuai mandat, dan tetapkan target serta penanggung jawab.",
+      "D": "Minta pimpinan menangani semua keputusan yang tertunda.",
+      "E": "Beri petugas cadangan wewenang persetujuan tanpa dasar resmi."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Keputusan kritis tetap sah dan pekerjaan paralel berjalan dengan tanggung jawab yang jelas. Fokus kasus ini adalah otorisasi akhir yang tetap menjadi tugas unit.\nA (4 poin). Prioritas dan bantuan tepat, namun kejelasan tenggat dan pemeriksaan pembagian peran belum lengkap.\nB (3 poin). Kontrol ada, tetapi kapasitas tim tidak dipakai sehingga tenggat lebih berisiko.\nD (2 poin). Akuntabilitas tetap mungkin, tetapi mandat Anda sendiri tidak dimanfaatkan.\nE (1 poin). Ketepatan waktu didahulukan dengan mengabaikan batas keputusan.",
+    "skor": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    }
+  },
+  {
+    "no": 73,
+    "bagian": "TKP",
+    "topik": "Sosial Budaya",
+    "soal": "Seorang kolega melontarkan komentar yang merendahkan kelompok tertentu saat persiapan layanan. Anda mendengar langsung dan ada cara resmi membahas perilaku berulang. Cara berpakaian pemohon dijadikan alasan menebak motivasinya. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Hentikan komentar, kembalikan diskusi pada fakta, dan rujuk pembinaan bila berulang. Pastikan perilaku relevan di luar asumsi dari pakaian tercakup.",
+      "B": "Biarkan agar suasana tim tetap akrab.",
+      "C": "Alihkan pembicaraan ke kriteria layanan.",
+      "D": "Laporkan komentar secara informal kepada teman yang tidak terlibat.",
+      "E": "Bicarakan komentar secara pribadi segera setelah tugas dan sebutkan dampaknya."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Dampak langsung dikurangi dan ada cara menangani pola tanpa menstigma siapa pun. Fokus kasus ini adalah perilaku relevan di luar asumsi dari pakaian.\nE (4 poin). Koreksi spesifik dapat membangun pemahaman, tetapi pihak yang mendengar belum mendapat penegasan langsung.\nC (3 poin). Membatasi dampak keputusan saat itu, tetapi perilaku merendahkan belum dibahas.\nD (2 poin). Dapat memperoleh dukungan, tetapi isu berisiko meluas tanpa jalur penanganan.\nB (1 poin). Membiarkan stereotip mengurangi rasa aman dan memengaruhi layanan.",
+    "skor": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 4
+    }
+  },
+  {
+    "no": 74,
+    "bagian": "TKP",
+    "topik": "Adaptasi TIK",
+    "soal": "Sistem reservasi yang baru memakai pemberitahuan otomatis. Setelah satu hari uji, ada keluhan pengguna tidak memperoleh informasi yang sama dari setiap kanal. Pesan terkirim dua kali ketika status berubah dan kembali seperti semula. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Aktifkan fitur sekaligus di semua cabang untuk memperoleh lebih banyak contoh.",
+      "B": "Teruskan desain uji dengan pesan agar warga memeriksa sendiri perbedaan informasi.",
+      "C": "Perbaiki parameter yang diketahui dan pasang keterangan sementara.",
+      "D": "Hubungi vendor dan minta perkiraan waktu perbaikan. Pertimbangkan juga pencegahan pengiriman ulang saat status kembali.",
+      "E": "Batasi fitur bermasalah, uji koreksinya terhadap kanal resmi, dan kabari pengguna."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Pengguna mendapat kepastian sekarang dan masalah diperbaiki sebelum jangkauan sistem ditambah. Fokus kasus ini adalah pencegahan pengiriman ulang saat status kembali.\nC (4 poin). Tindakan cepat mengurangi kebingungan, tetapi hasil belum diuji dari sisi pengguna.\nD (3 poin). Akar masalah dapat diselidiki, tetapi pengguna belum menerima kepastian layanan.\nB (2 poin). Masih memberi informasi, namun beban verifikasi dialihkan kepada warga.\nA (1 poin). Memperluas dampak gangguan tanpa kontrol risiko atau mekanisme koreksi.",
+    "skor": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    }
+  },
+  {
+    "no": 75,
+    "bagian": "TKP",
+    "topik": "Adaptasi TIK",
+    "soal": "Alur kerja elektronik baru diuji di satu bagian. Tim mencatat satu kelompok masih cenderung kembali ke pencatatan lama. Staf bergiliran dan jarang berlatih bersama. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Biarkan pencatatan lama berjalan bersamaan tanpa batas transisi.",
+      "B": "Wajibkan seluruh tim memakai sistem baru sebelum mencoba bersama.",
+      "C": "Amati kegagalan, uji panduan dengan pengguna, dan laporkan hasil terukur. Pastikan latihan yang bisa diikuti tiap sif tercakup.",
+      "D": "Sebarkan ulang panduan resmi dan tawarkan waktu konsultasi.",
+      "E": "Sediakan pendampingan dengan contoh tugas yang sering dilakukan lalu minta tanggapan."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Adopsi dibangun dari hambatan nyata dan hasil perbaikan bisa dinilai. Fokus kasus ini adalah latihan yang bisa diikuti tiap sif.\nE (4 poin). Membantu staf mencoba, tetapi pemeriksaan hambatan dan indikator hasil belum lengkap.\nD (3 poin). Sumber bantuan tersedia, tetapi panduan mungkin tidak menjawab hambatan spesifik.\nA (2 poin). Kelancaran sementara tercapai dengan risiko data ganda.\nB (1 poin). Mengurangi kesempatan belajar dan memindahkan risiko langsung ke pekerjaan resmi.",
+    "skor": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    }
+  },
+  {
+    "no": 76,
+    "bagian": "TKP",
+    "topik": "Adaptasi TIK",
+    "soal": "Unit menerapkan tampilan dasbor baru yang membuat ringkasan kerja lebih cepat. Pengguna tertentu ternyata tidak bisa memakai tampilan tersebut bersama teknologi bantu. Diagram terbaru menampilkan perbedaan hanya melalui warna. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Berikan jalur alternatif sambil melaporkan masalah ke pemilik aplikasi.",
+      "B": "Ajarkan langkah manual yang sama tanpa memeriksa apakah langkah itu dapat dilakukan pengguna.",
+      "C": "Tawarkan pendampingan perorangan sampai aplikasi lama dipasang kembali. Pertimbangkan juga padanan bentuk atau label untuk perbedaan berwarna.",
+      "D": "Hapus akses dasbor untuk semua pengguna yang melaporkan kendala.",
+      "E": "Catat hambatan, sediakan akses setara, dan uji perbaikan sebelum perluasan."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Penyelesaian berbukti menjaga pekerjaan tetap berjalan dan memperbaiki akses berkelanjutan. Fokus kasus ini adalah padanan bentuk atau label untuk perbedaan berwarna.\nA (4 poin). Pengguna tetap bekerja, tetapi pemeriksaan keberhasilan perbaikan belum direncanakan.\nC (3 poin). Membantu pengguna saat ini, tetapi hambatan akses sistemik belum ditangani.\nB (2 poin). Menyediakan petunjuk teknis, namun belum memecahkan masalah akses.\nD (1 poin). Aplikasi menjadi kurang inklusif dan tugas pengguna terdampak.",
+    "skor": {
+      "A": 4,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 5
+    }
+  },
+  {
+    "no": 77,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Salah satu mitra menjanjikan masukan sebelum penutupan kegiatan. Anda mengetahui ada hambatan dan bagian lain sebenarnya dapat dikerjakan sambil menunggu. Persetujuan internal mitra menunggu satu tanda tangan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Lanjutkan bagian internal dan tunggu mitra menyelesaikan prosesnya.",
+      "B": "Sepakati tenggat baru yang realistis dan sampaikan dampaknya kepada tim.",
+      "C": "Konfirmasi kiriman awal, catat tenggat dan cadangan, lalu kerjakan tugas yang independen. Pastikan lampiran yang tidak bergantung pada tanda tangan tercakup.",
+      "D": "Kirim satu pengingat mengenai tenggat asli tanpa menanyakan hambatan.",
+      "E": "Ganti kontribusi mitra dengan perkiraan Anda dan perlakukan sebagai data sah."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Keluaran tetap bergerak dengan ketergantungan dan rencana cadangan jelas. Fokus kasus ini adalah lampiran yang tidak bergantung pada tanda tangan.\nB (4 poin). Risiko diketahui bersama, tetapi pekerjaan yang dapat berjalan paralel belum digerakkan.\nA (3 poin). Waktu sebagian dimanfaatkan, tetapi waktu serah terima belum dikendalikan.\nD (2 poin). Menjaga catatan komunikasi tanpa membuka solusi praktis.\nE (1 poin). Menjaga jadwal dengan mengorbankan validitas dan tanggung jawab pemilik data.",
+    "skor": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    }
+  },
+  {
+    "no": 78,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Dalam pelatihan penanganan pengaduan, tim melihat kecenderungan semua perbedaan pendapat masuk kategori ancaman. Namun beberapa laporan memang menunjukkan pemaksaan konkret. Ada aduan tentang pesan yang menyuruh orang lain mengintimidasi. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Pisahkan terlebih dulu laporan yang menyebut ancaman konkret untuk ditinjau petugas berwenang.",
+      "B": "Pisahkan ancaman dari pendapat, nilai bukti dan tingkat bahaya, lalu uji rujukan.",
+      "C": "Minta setiap petugas menandai laporan yang ia anggap perlu dibahas bersama. Pertimbangkan juga isi ajakan mengintimidasi.",
+      "D": "Masukkan semua laporan ke kategori ringan agar perbedaan pendapat tidak distigma.",
+      "E": "Rujuk semua perbedaan pandangan sebagai ancaman untuk menghindari risiko kelalaian."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Tim dapat menangani risiko secara proporsional sambil menghormati perbedaan yang tidak memaksa. Fokus kasus ini adalah isi ajakan mengintimidasi.\nA (4 poin). Mengutamakan keselamatan, tetapi kriteria keseluruhan dan latihan tim belum diselaraskan.\nC (3 poin). Membuka diskusi, tetapi penilaian yang berbeda dapat menghasilkan penanganan tidak konsisten.\nD (2 poin). Niat melindungi hak dapat mengabaikan ancaman yang nyata.\nE (1 poin). Sumber daya teralihkan dan pandangan sah ikut diperlakukan sebagai ancaman.",
+    "skor": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    }
+  },
+  {
+    "no": 79,
+    "bagian": "TKP",
+    "topik": "Profesionalisme",
+    "soal": "Anda menjadi anggota tim penilai dan mengetahui adanya potensi hubungan kepentingan dengan salah satu perkara. Tersedia prosedur pengungkapan dan pengalihan penilaian. Peserta dan Anda baru berakhir menjadi pengurus organisasi yang sama. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Tetap menilai tanpa pengungkapan karena Anda yakin dapat netral.",
+      "B": "Ungkap hubungan, hentikan penilaian pribadi, dan ikuti pengalihan yang didokumentasikan. Pastikan waktu dan peran dalam organisasi yang sama tercakup.",
+      "C": "Nilai dengan pedoman baku lalu ungkap hubungan setelah skor keluar.",
+      "D": "Ungkap hubungan dan minta penilai independen meninjau perkara bersama.",
+      "E": "Sisihkan perkara dari daftar kerja Anda sambil menunggu penugasan baru."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Independensi dan persepsi kewajaran dilindungi melalui proses resmi. Fokus kasus ini adalah waktu dan peran dalam organisasi yang sama.\nD (4 poin). Ada pengawasan, tetapi peran Anda masih perlu diputuskan sesuai prosedur.\nE (3 poin). Menghindari penilaian pribadi, tetapi konflik belum dicatat untuk diputuskan.\nC (2 poin). Kriteria baku membantu, tetapi konflik terlambat dikelola.\nA (1 poin). Keyakinan pribadi tidak menghilangkan risiko atau kebutuhan pengawasan.",
+    "skor": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 3
+    }
+  },
+  {
+    "no": 80,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Panitia merencanakan diskusi kritis tentang sejarah. Ada pesan yang mengajak mengintimidasi kelompok tertentu dan mengeklaim bahwa intimidasi diperlukan untuk menjaga ketertiban. Ajakan muncul setelah potongan isi diskusi disebar tanpa konteks. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Batalkan kehadiran pembicara yang dituju agar keributan tidak terjadi.",
+      "B": "Bagikan klarifikasi topik diskusi tanpa membahas ancaman kepada pihak terkait. Pertimbangkan juga konteks utuh bahan diskusi tanpa meneruskan ajakan intimidasi.",
+      "C": "Minta panitia memperkuat pengawasan dan tegaskan peraturan forum.",
+      "D": "Tolak intimidasi, dukung sasaran, dan minta penilaian risiko oleh pihak berwenang.",
+      "E": "Sebarkan pesan intimidasi ke grup publik agar warga ikut menghadapi pengirimnya."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Menangani keselamatan tanpa mencampuradukkan pembahasan kritis dengan ajakan mengintimidasi. Fokus kasus ini adalah konteks utuh bahan diskusi tanpa meneruskan ajakan intimidasi.\nC (4 poin). Melindungi ketertiban umum, tetapi dukungan bagi sasaran belum spesifik.\nB (3 poin). Membetulkan konteks, namun unsur intimidasi tidak ditangani.\nA (2 poin). Mungkin mengurangi benturan saat acara, tetapi sasaran intimidasi kehilangan akses karena tekanan.\nE (1 poin). Memperbesar eskalasi dan membuka risiko tindakan balasan tanpa prosedur.",
+    "skor": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    }
+  },
+  {
+    "no": 81,
+    "bagian": "TKP",
+    "topik": "Sosial Budaya",
+    "soal": "Panitia akan menerbitkan materi publik yang menggambarkan kehidupan warga. Anda melihat representasi satu kelompok dibuat dari asumsi penyusun. Foto lama dipakai seolah menggambarkan kegiatan saat ini. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Tinjau deskripsi dengan perwakilan, terapkan koreksi, dan verifikasi izin penyebutan identitas. Pastikan kecocokan tanggal dan peristiwa pada foto tercakup.",
+      "B": "Hapus bagian yang paling meragukan dan pakai ilustrasi umum.",
+      "C": "Terbitkan materi sesuai draf agar program tidak terlambat.",
+      "D": "Tambahkan penanda bahwa materi hanya contoh sambil mempertahankan asumsi awal.",
+      "E": "Ubah generalisasi menjadi uraian fakta yang sudah terverifikasi dan hindari identitas pribadi."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Materi lebih akurat dengan ruang koreksi bagi pihak yang digambarkan serta perlindungan bagi individu. Fokus kasus ini adalah kecocokan tanggal dan peristiwa pada foto.\nE (4 poin). Mengurangi stereotip dan risiko privasi, tetapi tinjauan komunitas belum dilakukan.\nB (3 poin). Mengurangi risiko salah representasi, tetapi kontribusi kelompok bisa tetap tidak terlihat.\nD (2 poin). Memberi konteks terbatas dan membiarkan representasi bermasalah.\nC (1 poin). Jadwal diprioritaskan di atas akurasi dan penghormatan pihak terdampak.",
+    "skor": {
+      "A": 5,
+      "B": 3,
+      "C": 1,
+      "D": 2,
+      "E": 4
+    }
+  },
+  {
+    "no": 82,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Seorang peserta mengaku ditekan untuk mendukung kelompok yang membenarkan pemaksaan. Ada orang lain yang bisa membantu lewat jalur dukungan rahasia dan belum ada keadaan darurat. Ia diancam pekerjaannya diganggu jika menolak ikut mengintimidasi. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Dengarkan, periksa keselamatan, dan hubungkan ke bantuan resmi dengan menjaga identitas. Pastikan kemungkinan gangguan pekerjaan tercakup.",
+      "B": "Beri informasi kanal bantuan dan biarkan peserta memutuskan sendiri waktu penggunaannya.",
+      "C": "Hubungi orang yang diduga menekan peserta untuk menuntut penjelasan.",
+      "D": "Tawarkan pendampingan menuju saluran resmi tanpa menyebarkan identitas.",
+      "E": "Anjurkan peserta meninggalkan percakapan tanpa menawarkan bantuan berikutnya."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Dukungan mengurangi tekanan dan menjaga agar penanganan tidak menambah risiko bagi pelapor. Fokus kasus ini adalah kemungkinan gangguan pekerjaan.\nD (4 poin). Pendampingan berguna, tetapi kebutuhan keselamatan spesifik belum diperiksa.\nB (3 poin). Pilihan dihormati, tetapi beban menghubungi bantuan tetap pada peserta.\nE (2 poin). Paparan mungkin berkurang, namun tekanan dan keselamatan masih perlu dinilai.\nC (1 poin). Konfrontasi dapat membuka identitas pelapor dan meningkatkan tekanan.",
+    "skor": {
+      "A": 5,
+      "B": 3,
+      "C": 1,
+      "D": 4,
+      "E": 2
+    }
+  },
+  {
+    "no": 83,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Rapat lintas unit sudah menyepakati tujuan, tetapi tugas antarunit mulai tumpang tindih. Kewenangan resmi tiap unit tetap berlaku. Mitra menerima dua instruksi pengumpulan berbeda. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Ambil alih semua tugas yang belum jelas agar pekerjaan cepat selesai.",
+      "B": "Sepakati mandat, pemilik tugas, dan jalur serah terima dalam catatan bersama. Pastikan satu instruksi dan kontak penerima mitra tercakup.",
+      "C": "Kerjakan bagian yang Anda anggap milik unit sendiri dan sampaikan setelah selesai.",
+      "D": "Susun draf pembagian tugas berbasis mandat dan minta konfirmasi para koordinator.",
+      "E": "Jeda tugas yang tumpang tindih dan minta koordinator menyelesaikan pembagiannya."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Kejelasan tanggung jawab mengurangi duplikasi dan celah tanpa melampaui mandat. Fokus kasus ini adalah satu instruksi dan kontak penerima mitra.\nD (4 poin). Struktur yang masuk akal tersedia, tetapi tugas belum beralih sampai dikonfirmasi.\nE (3 poin). Mencegah pengulangan segera, tetapi belum membantu mengurai tanggung jawab.\nC (2 poin). Unit Anda tetap bergerak, tetapi kemungkinan duplikasi masih ada.\nA (1 poin). Pengambilalihan dapat mengabaikan mandat dan menciptakan bottleneck baru.",
+    "skor": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 3
+    }
+  },
+  {
+    "no": 84,
+    "bagian": "TKP",
+    "topik": "Profesionalisme",
+    "soal": "Anda menjaga mutu dokumen laporan sebelum terbit. Seorang rekan telah bekerja keras, tetapi kesalahan yang ditemukan dapat mengubah interpretasi. Data satu kelompok masuk dua kali karena tabel disalin dari laporan lama. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Lakukan perubahan secara diam-diam tanpa menjelaskan jejaknya.",
+      "B": "Perbaiki kesalahan setelah memeriksa perhitungan bersama rekan.",
+      "C": "Tandai bagian yang belum dapat dipastikan dan lanjutkan tugas lain. Pertimbangkan juga penghapusan entri ganda dari penghitungan.",
+      "D": "Biarkan kesalahan karena rekan yang menyusun dianggap bertanggung jawab sendiri.",
+      "E": "Catat bukti, koordinasikan koreksi terjadwal, dan kabari pengguna versi terdahulu."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Koreksi dijalankan secara bertanggung jawab dan dampak terhadap pengguna dokumen ikut ditangani. Fokus kasus ini adalah penghapusan entri ganda dari penghitungan.\nB (4 poin). Mutu dokumen membaik, tetapi pengguna versi awal bisa tetap memakai angka lama.\nC (3 poin). Memberi peringatan, tetapi belum mengoordinasikan koreksi dan tanggung jawab.\nA (2 poin). Hasil mungkin membaik, namun tidak bisa ditelusuri atau dijelaskan.\nD (1 poin). Mengabaikan mandat pengendalian mutu sebelum terbit.",
+    "skor": {
+      "A": 2,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 5
+    }
+  },
+  {
+    "no": 85,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Sebuah pengaduan mengenai pemaksaan merujuk kejadian beberapa hari lalu. Tidak ada ancaman segera yang diketahui, tetapi terdapat bukti yang dapat ditelaah. Beberapa warga mendengar ultimatum yang sama. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Teruskan pengaduan melalui mekanisme resmi dan beri pelapor nomor rujukan.",
+      "B": "Bagikan nama saksi kepada forum supaya seluruh anggota dapat menilai.",
+      "C": "Pisahkan fakta dan sumber, amankan bukti melalui petugas, dan tanyakan kebutuhan perlindungan.",
+      "D": "Bantu pelapor membuat catatan pribadi dan sarankan percakapan lanjutan. Pertimbangkan juga keterangan warga sebagai sumber terpisah.",
+      "E": "Minta pelapor mempertemukan diri dengan orang yang diadukan agar ada dua versi."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Penelaahan mendapat bukti yang dapat diuji tanpa menambah paparan pelapor. Fokus kasus ini adalah keterangan warga sebagai sumber terpisah.\nA (4 poin). Jalur dan keterlacakan tersedia, tetapi penataan bukti serta perlindungan belum lengkap.\nD (3 poin). Informasi awal terjaga, tetapi pemeriksaan resmi belum dimulai.\nE (2 poin). Pertemuan dapat memperburuk intimidasi dan belum diperlukan untuk pencatatan awal.\nB (1 poin). Membuka identitas dan berisiko mengganggu perlindungan serta proses pemeriksaan.",
+    "skor": {
+      "A": 4,
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    }
+  },
+  {
+    "no": 86,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Di loket, warga memerlukan akomodasi untuk mengikuti proses yang biasanya berbasis tulisan dan dapat dilakukan di meja bantuan resmi. Warga dapat membaca tetapi tidak dapat menulis dengan tangan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Minta orang terdekat warga memutuskan bagian yang sulit.",
+      "B": "Tanyakan akomodasi pilihan warga dan dampingi tanpa mengambil alih keputusannya. Pastikan isian yang dapat ditinjau warga sebelum diserahkan tercakup.",
+      "C": "Arahkan ke meja bantuan dan pastikan petugas tersedia sebelum warga berpindah.",
+      "D": "Tawarkan bantuan pendamping pada waktu pelayanan sepi.",
+      "E": "Sampaikan pilihan akomodasi dan biarkan warga memilih cara melanjutkan sendiri."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Akses dibuka dengan tetap menjaga otonomi dan kerahasiaan warga. Fokus kasus ini adalah isian yang dapat ditinjau warga sebelum diserahkan.\nC (4 poin). Rujukan langsung membantu, tetapi preferensi warga belum digali.\nE (3 poin). Informasi berguna, tetapi hambatan pelaksanaan masih dapat tersisa.\nD (2 poin). Bantuan mungkin efektif, tetapi warga harus menunggu atau datang lagi.\nA (1 poin). Kendali warga atas keputusan diambil alih tanpa alasan yang sah.",
+    "skor": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 2,
+      "E": 3
+    }
+  },
+  {
+    "no": 87,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Anda menghadapi permintaan pengecualian antrean dengan alasan pribadi yang dapat dipahami. Jalur cepat hanya tersedia untuk kondisi yang ditetapkan dan ada opsi penjadwalan ulang. Warga bekerja sif dan hanya membawa waktu istirahat terbatas. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Sisipkan warga di antara dua nomor karena alasannya dapat dipahami.",
+      "B": "Pertahankan urutan sambil meminta warga menunggu sampai dipanggil.",
+      "C": "Periksa kelayakan prioritas lalu sampaikan hasil dan perkiraan waktu tunggu. Pertimbangkan juga slot yang cocok dengan waktu jeda sif.",
+      "D": "Jelaskan aturan antrean dan langsung tawarkan jadwal ulang.",
+      "E": "Dengarkan kebutuhan, cek syarat prioritas, dan tawarkan penjadwalan sah bila syarat belum terpenuhi."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Kebutuhan individu dipertimbangkan dan hak warga lain tetap terjaga. Fokus kasus ini adalah slot yang cocok dengan waktu jeda sif.\nD (4 poin). Alternatif praktis tersedia, tetapi kelayakan prioritas belum diperiksa.\nC (3 poin). Putusan adil, tetapi pilihan bila waktu tetap tidak cukup belum lengkap.\nB (2 poin). Aturan dijaga, tetapi kendala waktu warga tidak ditangani.\nA (1 poin). Keringanan diberikan secara sepihak di luar kriteria yang berlaku.",
+    "skor": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    }
+  },
+  {
+    "no": 88,
+    "bagian": "TKP",
+    "topik": "Adaptasi TIK",
+    "soal": "Satu perubahan pada sistem layanan menghasilkan tanda data bermigrasi tidak sempurna. Anda dapat memeriksa contoh dan melaporkan temuan, sementara akses koreksi massal ada pada pengelola data. Catatan status lama muncul sebagai kosong. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Bandingkan sampel dengan sumber dan laporkan kesalahan kepada pengelola.",
+      "B": "Cek sampel sumber dan dampaknya, lalu laporkan temuan untuk diuji sebelum pemulihan. Pastikan pemetaan status lama tercakup.",
+      "C": "Perbaiki masing-masing tampilan saat Anda menemukan perbedaan.",
+      "D": "Peringatkan tim agar mengecek data lama secara manual sementara.",
+      "E": "Impor ulang data mentah langsung ke sistem aktif."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Bukti cukup untuk menentukan penanganan dan hasil tidak dikoreksi tanpa uji. Fokus kasus ini adalah pemetaan status lama.\nA (4 poin). Verifikasi awal kuat, tetapi dampak dan rincian pengujian belum dilampirkan.\nD (3 poin). Dampak jangka pendek berkurang tetapi perbaikan belum ditugaskan.\nC (2 poin). Mengatasi beberapa keluaran tetapi asal masalah dan catatan perbaikannya tidak jelas.\nE (1 poin). Dapat merusak catatan baru dan menambah perubahan tanpa prosedur.",
+    "skor": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    }
+  },
+  {
+    "no": 89,
+    "bagian": "TKP",
+    "topik": "Sosial Budaya",
+    "soal": "Anda mengelola penggunaan aula untuk kegiatan warga. Kebutuhan kebiasaan tiap kelompok dapat dipenuhi selama jadwal aman dan akses pihak lain tidak tertutup. Pertemuan warga lanjut usia membutuhkan penerangan dan volume suara yang berbeda dari panitia seni. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Dengarkan kedua kelompok, sepakati pengaturan, lalu uji akses masing-masing.",
+      "B": "Minta salah satu kelompok mencari tempat lain agar aula mudah diatur.",
+      "C": "Utamakan kegiatan kelompok paling lama menggunakan aula.",
+      "D": "Rotasi waktu secara merata tanpa membahas perbedaan kebutuhan kegiatan. Pertimbangkan juga waktu terpisah untuk kebutuhan penerangan dan suara.",
+      "E": "Usulkan pembagian waktu yang adil dan minta tanggapan tertulis sebelum menerapkannya."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Akomodasi didasarkan pada kebutuhan yang didengar dan dievaluasi bersama. Fokus kasus ini adalah waktu terpisah untuk kebutuhan penerangan dan suara.\nE (4 poin). Menawarkan ruang masukan, tetapi kebutuhan yang belum diungkap bisa terlewat.\nD (3 poin). Pembagian formal setara, tetapi belum menjawab hambatan khusus.\nB (2 poin). Mengurangi benturan, tetapi memindahkan beban kepada salah satu kelompok.\nC (1 poin). Kebiasaan lama dijadikan alasan mengurangi kesempatan kelompok lain.",
+    "skor": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 4
+    }
+  },
+  {
+    "no": 90,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Terjadi gangguan pembayaran retribusi resmi. Warga membutuhkan layanan hari itu dan SOP menyediakan bukti verifikasi sementara selama tidak ada penagihan ganda. Warga mendapat bukti transaksi dari kanal pembayaran, tetapi kode tagihan belum tertutup. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Hubungi petugas rekonsiliasi sambil menjelaskan kemungkinan penerbitan bukti sementara.",
+      "B": "Tawarkan pembayaran kedua agar permohonan segera diproses.",
+      "C": "Verifikasi transaksi, gunakan bukti sementara sesuai SOP, dan pantau rekonsiliasi.",
+      "D": "Jelaskan prosedur keberatan bank dan buat catatan komplain. Pertimbangkan juga hubungan kode tagihan dengan bukti transaksi.",
+      "E": "Minta warga kembali saat saldo dan status aplikasi cocok."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Menghindari pembayaran ganda, membantu layanan berlanjut, dan memastikan selisih ditelusuri. Fokus kasus ini adalah hubungan kode tagihan dengan bukti transaksi.\nA (4 poin). Pemeriksaan dimulai tetapi layanan warga masih bergantung pada tindak lanjut yang belum pasti.\nD (3 poin). Memberi jalur pengaduan, tetapi mekanisme layanan sementara tidak dipakai.\nE (2 poin). Mengurangi risiko administrasi, namun mengabaikan bukti dan kebijakan sementara.\nB (1 poin). Menambah beban warga dan meningkatkan risiko tagihan ganda.",
+    "skor": {
+      "A": 4,
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    }
+  },
+  {
+    "no": 91,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Anda menangani permohonan yang terhenti karena kesalahan pencatatan kantor. Prosedur membolehkan penerbitan tanda terima saat koreksi berlangsung. Foto bukti penerimaan tercatat pada berkas lain. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Ajukan koreksi dan minta warga mengikuti perkembangan melalui kanal status.",
+      "B": "Cocokkan bukti, berikan tanda terima, dan kawal koreksi hingga warga mendapat kabar. Pastikan jejak unggahan asli tercakup.",
+      "C": "Terangkan penyebab dan minta warga kembali setelah sinkronisasi.",
+      "D": "Terbitkan tanda terima dan bantu warga menghubungi unit koreksi.",
+      "E": "Minta warga mendaftar ulang agar sistem mencatatnya sebagai pengajuan baru."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Warga memperoleh kepastian dan jalur koreksi dapat ditelusuri sampai selesai. Fokus kasus ini adalah jejak unggahan asli.\nD (4 poin). Hak warga terlindungi sementara, tetapi pemantauan koreksi masih dibebankan kepadanya.\nA (3 poin). Koreksi berjalan, tetapi tanda terima yang dapat dipakai warga belum diberikan.\nC (2 poin). Penjelasan membantu, tetapi warga tetap menanggung perjalanan tambahan.\nE (1 poin). Pengajuan lama kehilangan keterlacakan dan tanggal masuk yang semestinya.",
+    "skor": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    }
+  },
+  {
+    "no": 92,
+    "bagian": "TKP",
+    "topik": "Adaptasi TIK",
+    "soal": "Tim Anda hendak memakai analitik digital untuk merancang jadwal loket. Data yang tersedia berasal dari sistem antrean daring dan pencatatan di meja. Jam pada dua meja tidak sinkron sehingga beberapa waktu tunggu tampak negatif. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Gabungkan kedua sumber setelah memeriksa anomali utama dan gunakan untuk usulan awal.",
+      "B": "Gunakan catatan satu cabang yang paling lengkap untuk membuat perkiraan untuk cabang itu saja. Pertimbangkan juga sinkronisasi zona waktu dan durasi tunggu yang tidak sah.",
+      "C": "Unggah data pribadi ke aplikasi bebas agar rekomendasi dapat dibuat lebih cepat.",
+      "D": "Periksa data, samarkan identitas, dan uji jadwal baru secara terbatas serta terukur.",
+      "E": "Hitung rata-rata dari semua catatan yang tersedia tanpa memperbaiki anomali."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Keputusan dapat ditinjau dan kendala data tidak otomatis diteruskan ke kebijakan. Fokus kasus ini adalah sinkronisasi zona waktu dan durasi tunggu yang tidak sah.\nA (4 poin). Data lebih berimbang, tetapi penerapan terukur serta perlindungan identitas belum dinyatakan.\nB (3 poin). Batas inferensinya jujur, tetapi data seluruh layanan belum dimanfaatkan.\nE (2 poin). Cepat, tetapi hasil bisa dipengaruhi ketidaklengkapan dan kesalahan pencatatan.\nC (1 poin). Mengabaikan batas penggunaan data dan risiko kesimpulan yang tidak tervalidasi.",
+    "skor": {
+      "A": 4,
+      "B": 3,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    }
+  },
+  {
+    "no": 93,
+    "bagian": "TKP",
+    "topik": "Sosial Budaya",
+    "soal": "Anda memfasilitasi pelatihan kerja. Sebagian peserta enggan langsung menyampaikan kritik kepada senior, sedangkan fasilitator memakai diskusi terbuka untuk menilai partisipasi. Beberapa peserta menyampaikan gagasan baik lewat catatan yang tidak tercatat dalam penilaian. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Beri waktu berpikir sebelum diskusi terbuka dan tetap nilai berdasarkan keberanian berbicara. Pertimbangkan juga pengakuan catatan tertulis sebagai bukti partisipasi.",
+      "B": "Tambahkan kanal tertulis, lalu gunakan catatan itu sebagai tambahan terhadap penilaian lisan.",
+      "C": "Minta semua peserta mengikuti gaya bicara kelompok yang dominan.",
+      "D": "Sediakan kontribusi lisan atau tertulis berkriteria setara dan cek keterwakilan.",
+      "E": "Izinkan peserta tersebut menyimak walau tidak dinilai berpartisipasi."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Menghargai perbedaan cara komunikasi tanpa menurunkan standar penilaian. Fokus kasus ini adalah pengakuan catatan tertulis sebagai bukti partisipasi.\nB (4 poin). Membuka alternatif, tetapi bobot kontribusi perlu dibuat setara agar kesempatan adil.\nA (3 poin). Persiapan membantu, tetapi kriteria masih mengutamakan satu gaya komunikasi.\nE (2 poin). Menghindari tekanan langsung, tetapi peluang memperoleh penilaian hilang.\nC (1 poin). Menyamakan kesempatan secara formal sambil mengabaikan hambatan nyata.",
+    "skor": {
+      "A": 3,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    }
+  },
+  {
+    "no": 94,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Anda menerima keluhan tentang urutan pelayanan. Sistem mempunyai beberapa jalur yang sah dan informasi individu bersifat rahasia. Papan antrean menampilkan nomor dari dua jenis layanan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Periksa posisi lalu jelaskan aturan jalur kepada warga.",
+      "B": "Jelaskan jalur yang tersedia lalu tunjukkan tempat warga dapat mengecek posisi.",
+      "C": "Tampilkan kembali pedoman antrean tanpa menanggapi nomor yang dikeluhkan.",
+      "D": "Majukan nomor warga satu posisi untuk meredakan keluhan.",
+      "E": "Cek posisi, jelaskan alur tanpa membuka data orang lain, dan beri perkiraan panggilan. Pastikan arti kode pada dua jalur tercakup."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Pemeriksaan menjawab dugaan terlewat, penjelasan menjaga privasi dan perkiraan membantu warga merencanakan waktu. Fokus kasus ini adalah arti kode pada dua jalur.\nA (4 poin). Keluhan pokok dijawab dengan bukti, tetapi kepastian praktis tentang waktu belum diberikan.\nB (3 poin). Membantu memahami alur, tetapi warga sendiri harus memastikan status.\nC (2 poin). Transparansi umum bertambah, tetapi kemungkinan kesalahan tetap ada.\nD (1 poin). Perubahan sepihak merugikan pemohon lain tanpa dasar prosedur.",
+    "skor": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    }
+  },
+  {
+    "no": 95,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Anda menyusun satu keluaran dari beberapa unit. Dua kontributor menggunakan batas lingkup berbeda dan keduanya punya dasar tertulis. Satu unit menghitung permohonan, unit lain menghitung pemohon. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Ikuti definisi unit yang menyerahkan data lebih dahulu.",
+      "B": "Rata-ratakan angka keduanya agar kontribusinya setara.",
+      "C": "Sajikan angka kedua unit dengan catatan lingkup masing-masing.",
+      "D": "Usulkan penyelarasan satu kali dengan dasar yang Anda nilai paling sesuai dan minta kedua unit memeriksa hasil.",
+      "E": "Pertemukan pemilik data, samakan definisi, dan catat selisih beserta penanggung jawab koreksi. Pastikan satuan hitung pemohon versus permohonan tercakup."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Kesepakatan mengatasi akar perbedaan dan dapat digunakan ulang. Fokus kasus ini adalah satuan hitung pemohon versus permohonan.\nD (4 poin). Keluaran dapat diperbaiki, tetapi definisi bersama belum menjadi keputusan.\nC (3 poin). Transparan, tetapi laporan tetap tanpa angka terpadu.\nA (2 poin). Menepati waktu dengan dasar yang kurang relevan.\nB (1 poin). Operasi tersebut menghasilkan angka tanpa definisi yang sah.",
+    "skor": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    }
+  },
+  {
+    "no": 96,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Selepas kegiatan bersama, dua mitra berbeda pendapat soal publikasi hasil. Kesepakatan awal menentukan bahwa data harus ditinjau sebelum dipublikasikan. Dokumentasi lapangan menyertakan warga yang belum mengizinkan publikasi. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Usulkan pesan bahwa laporan sedang ditinjau dengan persetujuan mitra.",
+      "B": "Tahan publikasi sementara dan ajukan bahan ke kedua mitra untuk diperiksa.",
+      "C": "Publikasikan draf sesegera mungkin lalu perbaiki jika ada keluhan.",
+      "D": "Verifikasi ringkasan bersama dan jadwalkan penelaahan bagian yang belum disetujui. Pastikan izin publikasi warga yang terdokumentasi tercakup.",
+      "E": "Minta unit komunikasi suatu mitra memutuskan sendiri bagian yang boleh tayang."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Publik mendapat hasil yang siap disampaikan dan lingkup persetujuan dipatuhi. Fokus kasus ini adalah izin publikasi warga yang terdokumentasi.\nB (4 poin). Prosedur ditaati, tetapi konten yang sudah aman dan target peninjauan belum diidentifikasi.\nA (3 poin). Mengelola ekspektasi tanpa melanggar kesepakatan, tetapi penyelarasan hasil belum bergerak.\nE (2 poin). Mempercepat keputusan tetapi mengurangi kendali bersama yang disepakati.\nC (1 poin). Pengungkapan atau salah informasi awal tidak selalu dapat ditarik.",
+    "skor": {
+      "A": 3,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    }
+  },
+  {
+    "no": 97,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Sebuah pengumuman kantor membuat warga datang membawa persyaratan yang berbeda. Kedua kanal masih terlihat aktif. Situs menerbitkan revisi sebelum poster depan kantor diganti. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Minta warga menanyakan langsung ke unit yang membuat pengumuman.",
+      "B": "Terapkan versi yang paling mudah untuk warga tanpa memeriksa keabsahannya.",
+      "C": "Berikan rujukan resmi terbaru dan catat pengumuman yang membingungkan.",
+      "D": "Verifikasi aturan, bantu warga melalui jalur sah, dan minta pengelola membetulkan pengumuman. Pastikan tanggal berlakunya revisi tercakup.",
+      "E": "Periksa aturan terbaru lalu tangani kebutuhan warga sesuai prosedur."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Warga memperoleh jalan keluar dan kesalahan informasi tidak terus berulang. Fokus kasus ini adalah tanggal berlakunya revisi.\nE (4 poin). Masalah hari ini selesai, tetapi pengumuman bermasalah masih bisa memicu kasus berikutnya.\nC (3 poin). Informasi diperbaiki bagi warga ini, tetapi bantuan praktis dan tindak lanjut kanal belum pasti.\nA (2 poin). Rujukan berpotensi benar, tetapi warga harus menelusuri sendiri kesalahan kantor.\nB (1 poin). Penyimpangan dapat merugikan warga saat berkas diperiksa pada tahap berikutnya.",
+    "skor": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    }
+  },
+  {
+    "no": 98,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Anda koordinator pemulihan taman kota bersama bagian kebersihan, sekolah, dan kelompok warga. Tugas mingguan sudah disepakati. Kelompok warga kehilangan akses ke ruang penyimpanan alat yang sebelumnya dijanjikan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Kurangi target sesuai kapasitas dan umumkan hasil baru. Pertimbangkan juga tempat penyimpanan alternatif yang dapat diakses relawan.",
+      "B": "Hubungi satu pihak untuk menutup kekosongan dan beri tahu pihak lain.",
+      "C": "Tunda pekerjaan pihak yang terkendala tanpa menyesuaikan titik serah terima tim.",
+      "D": "Meminta pihak yang terkendala tetap memenuhi tugas tanpa mendengar perubahan situasi.",
+      "E": "Rundingkan pengganti sementara dengan pihak terkait, catat jadwal, dan evaluasi sesudahnya."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Tujuan bersama tetap berjalan dan beban baru diterima melalui koordinasi, dengan waktu peninjauan jelas. Fokus kasus ini adalah tempat penyimpanan alternatif yang dapat diakses relawan.\nB (4 poin). Menjaga layanan, tetapi mitra lain belum ikut menyepakati penyesuaian.\nA (3 poin). Realistis dalam jangka pendek, tetapi kesempatan saling membantu belum dicoba.\nC (2 poin). Menghormati kendala satu pihak, tetapi berpotensi mengganggu kerja pihak lain.\nD (1 poin). Mengabaikan kendala nyata dan memperburuk kerja sama berikutnya.",
+    "skor": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    }
+  },
+  {
+    "no": 99,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Akun resmi menerima konten yang secara eksplisit menyerukan kekerasan terhadap peserta kegiatan. Belum ada bukti penyerang berada di lokasi dan prosedur menyediakan jalur keamanan untuk penilaian segera. Pesan menyasar warga yang meminta informasi layanan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Sembunyikan pesan dari publik dan tunggu apakah akan muncul pesan lanjutan.",
+      "B": "Laporkan ke penanggung jawab acara dan minta penilaian sebelum membalas.",
+      "C": "Simpan catatan asli sesuai prosedur, hubungi keamanan, dan ikuti langkah perlindungan. Pastikan keamanan pengguna layanan yang disasar tercakup.",
+      "D": "Hubungi keamanan saat itu juga dan jelaskan isi serta konteks ancaman.",
+      "E": "Unggah ulang pesan secara terbuka agar masyarakat bersiaga sendiri."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Risiko terhadap peserta dirujuk cepat kepada pihak berwenang dengan bukti yang terjaga. Fokus kasus ini adalah keamanan pengguna layanan yang disasar.\nD (4 poin). Rujukan cepat tepat, tetapi pengamanan bukti asli belum dilakukan.\nB (3 poin). Tidak memperbesar konflik, tetapi petugas keamanan belum langsung menerima laporan.\nA (2 poin). Paparan berkurang, tetapi ancaman eksplisit tidak segera dinilai.\nE (1 poin). Penyebaran dapat memperluas bahaya, kepanikan, atau paparan sasaran.",
+    "skor": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    }
+  },
+  {
+    "no": 100,
+    "bagian": "TKP",
+    "topik": "Jejaring Kerja",
+    "soal": "Anda menyusun peta jalur kursi roda bersama pengelola transportasi dan dua komunitas. Informasi tiap pihak berguna, tetapi cara penilaiannya berbeda. Peta operator hanya mencatat jalur siang, sementara komunitas memantau hambatan malam. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Sepakati ukuran akses, telusuri rute bersama, dan tunjuk pemelihara data.",
+      "B": "Padukan data yang memiliki ukuran paling seragam dan bagikan hasilnya. Pertimbangkan juga hambatan rute pada jam siang dan malam.",
+      "C": "Undang semua pihak meninjau matriks data yang sudah dikompilasi.",
+      "D": "Gunakan peta pihak yang paling mudah dihubungi dan tunda tanggapan mitra lain.",
+      "E": "Minta setiap pihak menerbitkan peta terpisah dengan tautan silang."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Keterampilan tiap pihak dipakai dan kemitraan memiliki mekanisme keberlanjutan. Fokus kasus ini adalah hambatan rute pada jam siang dan malam.\nC (4 poin). Ada peninjauan bersama, tetapi uji lapangan dan pemilik pembaruan belum disepakati.\nB (3 poin). Menghasilkan peta awal, tetapi melewatkan pengalaman yang sulit diukur.\nE (2 poin). Informasi tetap tersedia, tetapi pengguna harus menyelesaikan perbedaan sendiri.\nD (1 poin). Mempercepat penerbitan tetapi mempertahankan titik buta dan mengikis kontribusi mitra.",
+    "skor": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    }
+  },
+  {
+    "no": 101,
+    "bagian": "TKP",
+    "topik": "Adaptasi TIK",
+    "soal": "Sistem elektronik gagal ketika transaksi sedang diproses. Pedoman memuat mekanisme cadangan dan mewajibkan rekonsiliasi. Sinkronisasi berhenti setelah operator menyimpan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Catat transaksi meragukan, pakai jalur cadangan resmi, dan cocokkan bukti sebelum penutupan. Pastikan status simpan sebelum sinkronisasi gagal tercakup.",
+      "B": "Tunggu sistem pulih sambil menjelaskan gangguan kepada pengguna.",
+      "C": "Proses ulang semua transaksi yang tidak menampilkan konfirmasi.",
+      "D": "Gunakan jalur cadangan dan laporkan transaksi yang belum jelas kepada tim berikutnya.",
+      "E": "Tunda transaksi yang meragukan dan lanjutkan yang jelas tidak terdampak."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Layanan berlanjut dan transaksi hilang atau ganda dapat dicegah. Fokus kasus ini adalah status simpan sebelum sinkronisasi gagal.\nD (4 poin). Menjaga kelangsungan, tetapi rekonsiliasi belum direncanakan lengkap.\nE (3 poin). Menekan risiko pengulangan tetapi manfaat jalur cadangan belum dipakai.\nB (2 poin). Informasi tersedia, tetapi prosedur alternatif yang sah tidak dimanfaatkan.\nC (1 poin). Transaksi yang sudah berhasil bisa tercatat dua kali.",
+    "skor": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    }
+  },
+  {
+    "no": 102,
+    "bagian": "TKP",
+    "topik": "Sosial Budaya",
+    "soal": "Anda memfasilitasi musyawarah warga yang dihadiri kelompok dengan cara berkomunikasi berbeda. Keputusan harus diambil hari ini dan aturan membolehkan masukan tertulis. Sejumlah warga ingin menuliskan pendapat agar tidak terpotong. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Atur giliran bicara dan sediakan cara tertulis bagi yang membutuhkan.",
+      "B": "Minta perwakilan kelompok menyampaikan pandangan yang belum terdengar.",
+      "C": "Bacakan ulang usulan terpopuler sebelum mengadakan pemungutan suara.",
+      "D": "Buka giliran dan masukan tertulis, ringkas dengan jelas, dan periksa kesepahaman. Pastikan masukan tertulis sebelum keputusan tercakup.",
+      "E": "Gunakan pendapat yang paling sering terdengar sebagai persetujuan semua warga."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Akses memberi suara diperluas dan keputusan didasarkan pada makna yang dikonfirmasi. Fokus kasus ini adalah masukan tertulis sebelum keputusan.\nA (4 poin). Menambah kesempatan partisipasi, tetapi tafsir masukan belum dicek bersama.\nB (3 poin). Membantu memperoleh gambaran, tetapi perwakilan mungkin menyaring pandangan anggota.\nC (2 poin). Memperjelas usulan dominan, tetapi kelompok yang terhambat tetap kurang didengar.\nE (1 poin). Keheningan tidak cukup untuk menyimpulkan persetujuan.",
+    "skor": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 5,
+      "E": 1
+    }
+  },
+  {
+    "no": 103,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Tim Anda membuka konsultasi gratis dengan waktu terbatas. Sebagian pendaftar tidak mendapat tempat, dan penyelenggara memiliki materi awal serta daftar rujukan yang boleh dibagikan. Sejumlah warga baru tahu jadwal setelah sesi tatap muka penuh. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Berikan materi awal, rujuk kasus mendesak, dan perbaiki kanal pemberitahuan.",
+      "B": "Kirim daftar rujukan dan minta pemohon menghubungi layanan yang dipilih. Pertimbangkan juga waktu pengumuman dan kebutuhan calon peserta yang belum terlayani.",
+      "C": "Hanya umumkan bahwa kuota sudah penuh dan kapan pendaftaran dibuka kembali.",
+      "D": "Berikan materi dan jadwalkan sesi alternatif bagi yang masih menunggu.",
+      "E": "Hapus permohonan yang terlambat agar laporan kegiatan terlihat tertib."
+    },
+    "kunci": "A",
+    "pembahasan": "A (5 poin). Bantuan awal dan jalur lanjutan menjawab kebutuhan sekaligus memperbaiki penyebab keterlambatan informasi. Fokus kasus ini adalah waktu pengumuman dan kebutuhan calon peserta yang belum terlayani.\nD (4 poin). Ada akses tambahan, tetapi prioritas kebutuhan mendesak dan perbaikan kanal belum jelas.\nB (3 poin). Menyediakan pilihan, tetapi pemohon masih harus mencari kecocokan sendiri.\nC (2 poin). Transparan tentang kuota, namun tidak memberi bantuan yang sudah tersedia.\nE (1 poin). Menghilangkan informasi kebutuhan warga dan menghambat perbaikan layanan.",
+    "skor": {
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    }
+  },
+  {
+    "no": 104,
+    "bagian": "TKP",
+    "topik": "Profesionalisme",
+    "soal": "Anda akan menyerahkan produk kerja yang hampir tuntas. Pemeriksaan terakhir mengungkap satu kesalahan substantif dan penerima masih bisa diberi informasi sebelum memakai hasil. Uji sampel dilakukan pada versi sebelumnya. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Minta pemeriksa lain melihat bagian tersebut sebelum memberi keputusan.",
+      "B": "Serahkan seluruhnya agar sesuai tenggat dan perbaiki diam-diam jika sempat.",
+      "C": "Tahan bagian yang salah dan serahkan bagian yang sudah diverifikasi dengan penanda batas.",
+      "D": "Jelaskan bagian terdampak, verifikasi koreksi, dan kabari penerima sebelum hasil dipakai. Pastikan hasil uji dari versi final tercakup.",
+      "E": "Terangkan adanya kemungkinan keliru tanpa menghentikan pemakaian bagian tersebut."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Kesalahan diperbaiki dan penerima dapat menghindari penggunaan versi keliru. Fokus kasus ini adalah hasil uji dari versi final.\nC (4 poin). Menjaga kualitas dan keterbukaan, tetapi penerima belum pasti mendapat jadwal revisi lengkap.\nA (3 poin). Pemeriksaan tambahan berguna, tetapi penerima belum tahu risiko saat hasil akan dipakai.\nE (2 poin). Peringatan membantu sebagian, tetapi keputusan masih bisa memakai data keliru.\nB (1 poin). Cacat substantif disembunyikan pada saat penerima perlu mengetahuinya.",
+    "skor": {
+      "A": 3,
+      "B": 1,
+      "C": 4,
+      "D": 5,
+      "E": 2
+    }
+  },
+  {
+    "no": 105,
+    "bagian": "TKP",
+    "topik": "Pelayanan Publik",
+    "soal": "Anda bertugas di pos layanan bergerak. Kendaraan harus pindah sesuai jadwal dan tersedia meja mitra resmi yang berwenang menerima kelanjutan berkas. Dua warga membawa bukti janji temu, tetapi petugas pemeriksa harus dipindahkan mendadak. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Arahkan warga ke meja mitra dan pastikan meja tersebut masih menerima berkas.",
+      "B": "Selesaikan seluruh proses secara informal dengan alat pribadi di tepi jalan.",
+      "C": "Berikan bukti, serahkan kasus secara resmi ke mitra, dan konfirmasi jadwal pengganti.",
+      "D": "Minta warga menggunakan pos berikutnya setelah menjelaskan jadwal kendaraan.",
+      "E": "Simpan daftar warga agar bisa dihubungi setelah pos pindah. Pertimbangkan juga daftar janji temu dan status pemeriksaan yang belum selesai."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Warga tetap dapat melanjutkan proses tanpa memulai lagi serta mengetahui tanggung jawab petugas berikutnya. Fokus kasus ini adalah daftar janji temu dan status pemeriksaan yang belum selesai.\nA (4 poin). Rujukan berfungsi, tetapi warga belum memiliki bukti tahap yang sudah berjalan.\nE (3 poin). Kontak terjaga tetapi kelanjutan layanan belum diberikan.\nD (2 poin). Memberi opsi, tetapi membebankan perjalanan yang semestinya dapat dihindari.\nB (1 poin). Mengabaikan keamanan dokumen dan batas proses layanan.",
+    "skor": {
+      "A": 4,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    }
+  },
+  {
+    "no": 106,
+    "bagian": "TKP",
+    "topik": "Profesionalisme",
+    "soal": "Anda telah menyelesaikan pekerjaan yang akan dipakai unit lain. Standar internal mewajibkan informasi keterbatasan dicantumkan agar pemakai tidak salah menafsirkan. Sampel satu wilayah jauh di bawah jumlah yang direncanakan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Tunda laporan untuk memeriksa semuanya tanpa menyampaikan alasan. Pertimbangkan juga batas keterwakilan wilayah dengan sampel kecil.",
+      "B": "Hapus keterangan batas agar laporan terlihat memenuhi seluruh target.",
+      "C": "Nyatakan batas, tunjukkan bagian yang dapat dipakai, dan tentukan cara melengkapi bukti.",
+      "D": "Serahkan keluaran awal dan beri penjelasan hanya bila pemakai meminta.",
+      "E": "Catat keterbatasan dalam lampiran dan kirim hasil ke unit pemakai."
+    },
+    "kunci": "C",
+    "pembahasan": "C (5 poin). Pemakai dapat mengambil keputusan yang sahih sambil mengetahui perbaikan yang dibutuhkan. Fokus kasus ini adalah batas keterwakilan wilayah dengan sampel kecil.\nE (4 poin). Keterbatasan dicatat, tetapi pemakai bisa melewatkan dampak terhadap kesimpulan.\nA (3 poin). Kehati-hatian ada, tetapi unit lain sulit mengatur keputusan yang terpengaruh.\nD (2 poin). Pekerjaan cepat diteruskan, namun risiko salah tafsir dibiarkan.\nB (1 poin). Mengorbankan akurasi dan keterbukaan profesional.",
+    "skor": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    }
+  },
+  {
+    "no": 107,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Sebuah kelompok meminta Anda mengelola program relawan lintas komunitas. Di dalam tim muncul usulan menekan warga agar mau mengikuti pandangan pengurus sebagai syarat mendapatkan bantuan. Salah satu pengurus ingin mengumumkan daftar penerima yang menolak agar mereka merasa dipermalukan. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Tunda bantuan sampai usulan ditarik secara sukarela.",
+      "B": "Terapkan syarat hanya pada warga yang enggan menyampaikan pandangannya.",
+      "C": "Beri penjelasan kepada beberapa warga agar mereka dapat mengajukan keberatan. Pertimbangkan juga perlindungan identitas penerima yang menolak tekanan.",
+      "D": "Tegaskan bantuan tidak boleh bersyarat pandangan dan minta pengurus membahas keluhan.",
+      "E": "Hapus syarat ideologis, pulihkan kriteria bantuan, dan laporkan dugaan pemaksaan."
+    },
+    "kunci": "E",
+    "pembahasan": "E (5 poin). Akses warga dilindungi dan penyimpangan dapat diperiksa tanpa memberi hukuman kolektif. Fokus kasus ini adalah perlindungan identitas penerima yang menolak tekanan.\nD (4 poin). Batas etis jelas, namun koreksi terhadap praktik yang telah berjalan belum terjamin.\nC (3 poin). Warga memperoleh jalur bantuan, tetapi sumber pemaksaan di internal belum dibereskan.\nA (2 poin). Menghentikan pemaksaan sesaat, tetapi membebankan penundaan pada warga.\nB (1 poin). Mempertahankan pemaksaan akses atas dasar keyakinan individu.",
+    "skor": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    }
+  },
+  {
+    "no": 108,
+    "bagian": "TKP",
+    "topik": "Profesionalisme",
+    "soal": "Anda memperoleh tawaran manfaat pribadi dari pihak yang sedang dilayani. Ketentuan unit menyediakan penolakan serta pencatatan dan tidak menghalangi layanan yang sah. Pemohon mengirim paket ke alamat kantor. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Terima sementara agar pemberi tidak tersinggung, lalu putuskan setelah layanan selesai.",
+      "B": "Tolak, laporkan sesuai prosedur, dan terus layani dengan kriteria biasa.",
+      "C": "Tolak tawaran dan teruskan layanan sesuai aturan.",
+      "D": "Terima karena hasil layanan belum berubah dan tawaran datang sukarela.",
+      "E": "Simak penjelasan pemberi lalu tanyakan ke penanggung jawab sebelum memutuskan. Pertimbangkan juga penanganan paket yang sudah sampai di kantor."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Konflik dicegah, jejak tersedia, dan pemohon tetap mendapat layanan wajar. Fokus kasus ini adalah penanganan paket yang sudah sampai di kantor.\nC (4 poin). Batas pribadi terjaga, tetapi pencatatan yang diwajibkan belum dipenuhi.\nE (3 poin). Membantu menilai keadaan, tetapi batas terhadap tawaran belum segera disampaikan.\nA (2 poin). Penerimaan menimbulkan kewajiban dan risiko meski keputusan ditunda.\nD (1 poin). Sukarela atau hasil yang sama tidak menghapus benturan kepentingan.",
+    "skor": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    }
+  },
+  {
+    "no": 109,
+    "bagian": "TKP",
+    "topik": "Sosial Budaya",
+    "soal": "Relawan dari beberapa latar sudah bekerja bersama tetapi salah paham soal maksud penyampaian. Perselisihan belum mengganggu keselamatan dan ada waktu untuk klarifikasi. Ungkapan persetujuan sopan dipahami sebagai janji pasti. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Pisahkan mereka pada tugas hari ini agar pekerjaan lancar.",
+      "B": "Putuskan bahwa cara bicara kelompok yang paling banyak anggotanya menjadi patokan.",
+      "C": "Minta setiap pihak menulis versinya untuk dibaca koordinator.",
+      "D": "Dengarkan maksud dan dampaknya, lalu sepakati cara mengonfirmasi pesan penting. Pastikan perbedaan kesopanan dan janji tercakup.",
+      "E": "Undang pihak terkait menyampaikan ulang maksud secara bergantian."
+    },
+    "kunci": "D",
+    "pembahasan": "D (5 poin). Memperbaiki hubungan sekaligus mencegah salah pengertian terulang. Fokus kasus ini adalah perbedaan kesopanan dan janji.\nE (4 poin). Klarifikasi langsung membantu, tetapi standar komunikasi berikutnya belum dibentuk.\nC (3 poin). Membantu memahami fakta, tetapi komunikasi dua arah belum pulih.\nA (2 poin). Ketegangan dapat turun sementara, tetapi tafsir salah tetap ada.\nB (1 poin). Memaksakan gaya berdasarkan jumlah anggota menghambat kerja sama setara.",
+    "skor": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    }
+  },
+  {
+    "no": 110,
+    "bagian": "TKP",
+    "topik": "Anti Radikalisme",
+    "soal": "Anda membina peserta kegiatan dialog. Seorang peserta menolak pandangan kelompok lain tetapi kemudian muncul ajakan memaksa peserta meninggalkan ruangan. Ajakan itu diteruskan tanpa konteks oleh orang yang bukan panitia. Apa tindakan Anda?",
+    "opsi": {
+      "A": "Ingatkan semua peserta tentang aturan dan mintalah penulis menghapus ajakan. Pertimbangkan juga konteks asli pesan yang diteruskan dan pihak pengirimnya.",
+      "B": "Bedakan pendapat dan pemaksaan, lindungi sasaran, lalu gunakan kanal resmi.",
+      "C": "Tunda satu sesi dialog sambil menunggu situasi reda sendiri.",
+      "D": "Larangi semua anggota kelompok terkait hadir tanpa menilai peran masing-masing.",
+      "E": "Hentikan perdebatan dan informasikan kepada penanggung jawab keamanan kegiatan untuk penilaian."
+    },
+    "kunci": "B",
+    "pembahasan": "B (5 poin). Perbedaan pendapat tetap bisa disampaikan dan ajakan pemaksaan ditangani secara proporsional. Fokus kasus ini adalah konteks asli pesan yang diteruskan dan pihak pengirimnya.\nE (4 poin). Mengurangi eskalasi, tetapi kebutuhan perlindungan pihak yang dituju belum ditangani secara langsung.\nA (3 poin). Menegaskan batas, tetapi evaluasi risiko dan bantuan kepada sasaran belum lengkap.\nC (2 poin). Mengurangi kontak sesaat tanpa menanggapi ajakan pemaksaan.\nD (1 poin). Menyamakan tanggung jawab semua orang dan bisa menimbulkan pengucilan yang tidak berdasar.",
+    "skor": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    }
+  }
+]

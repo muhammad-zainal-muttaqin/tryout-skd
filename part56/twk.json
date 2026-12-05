@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Terminal bus memberi rabat kerja sama hanya kepada operator dari satu provinsi, padahal jaringan baru menghubungkan pekerja di tiga provinsi. Kebijakan berjiwa nasionalisme ialah ...",
+    "opsi": {
+      "A": "Hapus seluruh rabat agar tidak perlu membandingkan manfaat.",
+      "B": "Gunakan syarat rabat terbuka berdasarkan perluasan layanan dan manfaat bagi penumpang lintas daerah.",
+      "C": "Bagi rabat sama rata ke semua operator meski sebagian tidak menambah layanan.",
+      "D": "Pertahankan syarat asal sambil menambah kuota operator terbesar.",
+      "E": "Alihkan rabat kepada operator dengan rute terpanjang tanpa menghitung kebutuhan."
+    },
+    "kunci": "B",
+    "pembahasan": "Manfaat lintas daerah menjadi dasar kerja sama, bukan asal perusahaan. Pembagian rata belum mengarahkan subsidi pada perluasan layanan."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Stasiun memasang pameran sejarah yang menceritakan migrasi pekerja hanya sebagai lonjakan antrean. Perubahan yang membangun kebangsaan ialah ...",
+    "opsi": {
+      "A": "Tampilkan dampak layanan dan sumbangan pekerja terhadap perkembangan kota dari sumber yang diperiksa.",
+      "B": "Ganti kisah dengan profil stasiun yang paling baru.",
+      "C": "Hapus sejarah migrasi supaya tidak menimbulkan perdebatan.",
+      "D": "Bagi pameran menurut provinsi dan tutup akses silang antarruang.",
+      "E": "Tetap ceritakan antrean dan tambahkan foto lembar statistik."
+    },
+    "kunci": "A",
+    "pembahasan": "Cerita yang utuh mengakui pekerja sebagai bagian masyarakat pembangun kota. Menambah foto statistik saja belum memberi konteks kontribusi."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Penumpang tanpa ponsel pintar sulit membeli tiket setelah loket ditutup. Agar angkutan tetap dirasakan sebagai milik bersama, operator perlu ...",
+    "opsi": {
+      "A": "Sediakan informasi aplikasi dalam beberapa bahasa tanpa alternatif transaksi.",
+      "B": "Buka pemesanan berbantuan yang terhubung dengan tarif dan ketersediaan kursi yang sama.",
+      "C": "Gunakan tiket manual dengan tarif lebih mahal sebagai syarat tetap.",
+      "D": "Sediakan loket hanya di stasiun yang paling maju.",
+      "E": "Ganti semua tiket digital dengan sistem lama tanpa evaluasi."
+    },
+    "kunci": "B",
+    "pembahasan": "Pilihan berbantuan mengurangi eksklusi tanpa merusak integrasi layanan. Informasi multibahasa masih tidak membantu penumpang yang tak memiliki perangkat."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Dua kota merancang peta angkutan. Kota kecil ingin memasukkan halte desa penghubung yang tidak terkenal. Nasionalisme paling terlihat pada ...",
+    "opsi": {
+      "A": "Menghapus semua nama halte agar terasa milik semua daerah.",
+      "B": "Mengutamakan tampilan kota besar karena pencetak peta berada di sana.",
+      "C": "Mencantumkan hanya halte yang membayar promosi.",
+      "D": "Memberi ukuran simbol identik walaupun fungsi koneksinya berbeda.",
+      "E": "Mencantumkan simpul yang penting bagi jejaring perjalanan berdasarkan fungsi, termasuk halte desa."
+    },
+    "kunci": "E",
+    "pembahasan": "Peta membantu warga melihat keterhubungan lintas kota dan desa. Ukuran identik saja belum mengakui fungsi simpul perjalanan yang penting."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Warga kota memprotes program magang sopir dari kabupaten lain. Peserta memenuhi standar dan diminta membantu rute yang kekurangan tenaga. Sikap yang membangun kebangsaan ialah ...",
+    "opsi": {
+      "A": "Khususkan pekerjaan mengemudi bagi warga kelahiran kota.",
+      "B": "Batasi peserta luar ke rute sepi meski kekurangan berada di rute lain.",
+      "C": "Gunakan standar kompetensi yang sama, terangkan kebutuhan layanan, dan libatkan pekerja setempat dalam pendampingan.",
+      "D": "Beri magang per rute secara undian tanpa melihat izin dan kebutuhan.",
+      "E": "Serahkan semua rute kepada peserta luar tanpa koordinasi."
+    },
+    "kunci": "C",
+    "pembahasan": "Kompetensi dan kebutuhan mempertemukan potensi lintas daerah. Pembatasan rute berdasar asal mengabaikan alasan program."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Program “Bangga Angkutan Nasional” meminta memasang label lokal pada komponen pengganti yang dirakit di Indonesia dengan unsur impor. Sikap yang menjaga kebanggaan ialah ...",
+    "opsi": {
+      "A": "Gunakan bendera sebagai pengganti informasi asal.",
+      "B": "Tuliskan seluruh komponen dibuat lokal karena perakitan terakhir di Indonesia.",
+      "C": "Jelaskan bagian yang dirakit dan dikembangkan di dalam negeri serta sumber unsur lainnya.",
+      "D": "Hilangkan seluruh klaim lokal walau ada rekayasa setempat.",
+      "E": "Urutkan asal berdasarkan daya tarik iklan."
+    },
+    "kunci": "C",
+    "pembahasan": "Sumbangan nasional dapat diakui sesuai proses nyata. Tempat perakitan akhir saja belum mendukung klaim seluruh unsur lokal."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pratinjau laporan ketepatan bus mengecualikan perjalanan kapasitas kecil setelah operator menyadari perjalanan itu sering terlambat. Tindakan berintegritas ialah ...",
+    "opsi": {
+      "A": "Hapus perjalanan kecil karena pengaruhnya terhadap banyak orang rendah.",
+      "B": "Pakai cakupan yang sudah ditetapkan dan jelaskan pengecualian yang benar-benar diperlukan.",
+      "C": "Ganti perjalanan kecil dengan data rute lain yang serupa.",
+      "D": "Publikasikan nilai agregat dan rahasiakan perubahan cakupan.",
+      "E": "Naikkan toleransi keterlambatan hanya untuk operator terbesar."
+    },
+    "kunci": "B",
+    "pembahasan": "Cakupan yang berubah karena hasil membuka bias. Dampak jumlah penumpang bisa dianalisis terpisah tanpa menyembunyikan perjalanan terlambat."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pengurus menyarankan mengecap pemeriksaan rem pukul 06.00 padahal dilakukan setelah keberangkatan pertama. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Catat waktu sebenarnya dan laporkan keberangkatan sebelum pemeriksaan untuk ditindaklanjuti.",
+      "B": "Simpan waktu sebenarnya hanya di buku pribadi.",
+      "C": "Pindahkan catatan pemeriksaan ke jadwal hari sebelumnya.",
+      "D": "Samakan cap waktu semua bus agar mudah dianalisis.",
+      "E": "Ubah waktu karena pemeriksaan akhirnya dilakukan."
+    },
+    "kunci": "A",
+    "pembahasan": "Waktu menentukan apakah syarat sebelum keberangkatan dipenuhi. Pemeriksaan yang terlaksana belakangan tidak melegitimasi catatan lebih awal."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Seorang vendor ingin menitipkan hadiah “untuk musala terminal” kepada anggota komite ketika proposalnya sedang dinilai. Respons berintegritas ialah ...",
+    "opsi": {
+      "A": "Masukkan hadiah sebagai pengurangan harga tanpa persetujuan.",
+      "B": "Terima dengan meminta donasi yang sama dari vendor lain.",
+      "C": "Terima karena manfaatnya bukan untuk anggota komite.",
+      "D": "Tolak penerimaan melalui komite dan rujuk aturan sumbangan yang independen dari penilaian.",
+      "E": "Janjikan bahwa donasi tidak akan dicatat dalam berita acara."
+    },
+    "kunci": "D",
+    "pembahasan": "Penyaluran manfaat tidak menghapus hubungan pemberian dengan proses pemilihan. Meminta donasi sama justru menjadikannya bagian informal dari kompetisi."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Data parkir menunjukkan lonjakan kepadatan karena sensor yang sama menghitung mobil masuk dan keluar sebagai masuk. Cara memulihkan kejujuran laporan ialah ...",
+    "opsi": {
+      "A": "Bagi semua angka dua tanpa memeriksa pola arus.",
+      "B": "Sembunyikan asal angka karena koreksi akan menurunkan kepercayaan.",
+      "C": "Gunakan data mentah sebagai angka final agar tidak dimanipulasi.",
+      "D": "Ganti kesimpulan laporan tanpa mengubah tabel.",
+      "E": "Perbaiki penggolongan arah, hitung ulang periode terdampak, dan catat revisi."
+    },
+    "kunci": "E",
+    "pembahasan": "Data mentah perlu dibedakan dari hasil olahan yang dikoreksi. Pembagian dua mengandaikan arus simetris tanpa bukti."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Petugas menemukan potongan video tak utuh yang menuduh penumpang mengancam. Manajemen meminta segera memberi nama orang tersebut. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Simpan video sebagai bukti, periksa konteks, dan batasi identitas selama penanganan.",
+      "B": "Hapus media asli karena berpotensi viral.",
+      "C": "Ungkap identitas agar penumpang lain memberi kesaksian.",
+      "D": "Gunakan video potongan untuk menyimpulkan pelanggaran final.",
+      "E": "Sampaikan temuan hanya kepada akun pengunggah."
+    },
+    "kunci": "A",
+    "pembahasan": "Penyelidikan memerlukan konteks dan perlindungan identitas. Publikasi nama sebelum verifikasi memberi dampak yang sulit dikoreksi."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Operator diminta menyatakan 100% bus memiliki pintu sesuai standar. Pemeriksa hanya memegang bukti kendaraan baru. Formulasi yang jujur ialah ...",
+    "opsi": {
+      "A": "Sebut seluruh bus diperkirakan memenuhi standar tanpa rujukan.",
+      "B": "Batasi laporan pada armada baru tanpa menandai batas cakupan.",
+      "C": "Nyatakan hasil pada kendaraan yang diperiksa dan verifikasi armada lain sebelum klaim menyeluruh.",
+      "D": "Perluas klaim berdasarkan kesamaan merek.",
+      "E": "Ganti istilah “sesuai standar” dengan “layak” tanpa pemeriksaan."
+    },
+    "kunci": "C",
+    "pembahasan": "Batas cakupan harus terlihat agar hasil tidak digeneralisasi. Membatasi tabel tanpa menyatakan cakupan masih bisa menyesatkan pembaca."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Pekerja halte menaruh kursi darurat di jalur antrean sehingga pengguna kursi roda tidak bisa mencapai pintu. Relawan terbaik akan ...",
+    "opsi": {
+      "A": "Pindahkan antrean pengguna kursi roda ke pemberhentian berikutnya.",
+      "B": "Hilangkan semua tempat duduk tanpa menilai kebutuhan warga.",
+      "C": "Minta pengguna kursi roda menunggu setelah layanan berakhir.",
+      "D": "Tempel peringatan di kursi dan biarkan jalur tertutup.",
+      "E": "Laporkan hambatan dan bantu pindahkan kursi ke lokasi aman sesuai arahan tanpa mengganggu akses."
+    },
+    "kunci": "E",
+    "pembahasan": "Tindakan mengurangi hambatan dan tetap mempertimbangkan kebutuhan duduk. Pemindahan antrean membebankan solusi kepada pengguna yang terdampak."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Saat sistem kendali lalu lintas kota padam, pesan berantai menganjurkan menerobos simpang tertentu karena dianggap selalu kosong. Sikap bela negara ialah ...",
+    "opsi": {
+      "A": "Ikuti pengaturan petugas dan bagikan rute resmi beserta pembaruan situasi.",
+      "B": "Coba melewati simpang lebih dulu untuk memberi kesaksian.",
+      "C": "Abaikan arahan petugas sampai peta digital pulih.",
+      "D": "Alihkan kendaraan dengan tanda buatan sendiri di tengah simpang.",
+      "E": "Teruskan pesan berantai dengan tambahan imbauan hati-hati."
+    },
+    "kunci": "A",
+    "pembahasan": "Arahan resmi mengoordinasikan gerak banyak pengguna. Imbauan hati-hati tidak memperbaiki rute yang belum disahkan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Dalam latihan evakuasi peron, satu pintu cukup lebar tetapi pintu lainnya menjepit alat bantu jalan. Perbaikan paling relevan ialah ...",
+    "opsi": {
+      "A": "Naikkan jumlah personel di pintu yang sudah lebar saja.",
+      "B": "Gunakan alat bantu yang lebih kecil agar hasil latihan lancar.",
+      "C": "Uji kondisi pintu dan jalur dengan pelbagai pengguna lalu perbaiki instruksi dan hambatan fisik.",
+      "D": "Gunakan waktu rata-rata untuk menilai keberhasilan tanpa melihat kegagalan individual.",
+      "E": "Pindahkan latihan ke gedung yang seluruh pintunya lebar."
+    },
+    "kunci": "C",
+    "pembahasan": "Latihan perlu mendeteksi dan memperbaiki kegagalan aktual. Rata-rata yang baik dapat menyembunyikan pengguna yang belum berhasil keluar."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Alat penanda bus cadangan hanya memiliki tampilan angka, sedangkan peringatan lama memakai nama tujuan. Ketahanan operasional diperkuat dengan ...",
+    "opsi": {
+      "A": "Sosialisasikan daftar angka panjang hanya memakai kode QR.",
+      "B": "Matikan seluruh papan dan rujuk penumpang ke pengemudi yang sedang bertugas.",
+      "C": "Gunakan angka tanpa penjelasan sampai peralatan lama pulih.",
+      "D": "Ganti nama rute setiap kali alat cadangan dipakai.",
+      "E": "Padankan angka dan tujuan pada papan serta informasi suara, lalu periksa pemahaman penumpang."
+    },
+    "kunci": "E",
+    "pembahasan": "Padanan yang mudah ditemukan menjaga arah perjalanan saat perangkat gagal. QR saja bergantung perangkat yang tidak dimiliki seluruh penumpang."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Longsor menutup jalur sekolah. Warga ingin mengoperasikan kendaraan sukarela yang belum diketahui kapasitasnya. Dukungan bela negara ialah ...",
+    "opsi": {
+      "A": "Paksa jalur lama tetap dipakai karena sudah dikenal.",
+      "B": "Izinkan semua anak mencari tumpangan sendiri di jalan.",
+      "C": "Koordinasikan opsi angkutan aman dengan petugas dan periksa kapasitas serta rute sebelum berangkat.",
+      "D": "Gunakan kendaraan terbesar yang datang tanpa pemeriksaan.",
+      "E": "Bagi penumpang menurut urutan datang tanpa memperhatikan batas kapasitas."
+    },
+    "kunci": "C",
+    "pembahasan": "Kesiapsiagaan perlu memastikan kendaraan dan rute layak. Ukuran kendaraan yang terlihat besar tidak membuktikan batas muatan aman."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Penumpang melihat tas tanpa pemilik menghalangi pintu darurat. Apa tindakannya yang paling tepat?",
+    "opsi": {
+      "A": "Tunggu pemilik sambil membiarkan akses pintu terhalang.",
+      "B": "Unggah rincian lokasi untuk menarik pemilik datang sendiri.",
+      "C": "Buka tas untuk menemukan kontak pemilik.",
+      "D": "Pindahkan segera ke ruang barang hilang.",
+      "E": "Jaga jarak, cegah orang menyentuhnya, dan laporkan lokasi ke petugas terminal."
+    },
+    "kunci": "E",
+    "pembahasan": "Pelaporan memungkinkan petugas mengelola hambatan dan risiko. Membuka atau memindahkan sendiri dapat menambah bahaya."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Forum perubahan rute mempertimbangkan waktu tempuh penumpang reguler, tetapi belum mendengar pekerja malam. Sikap selaras sila keempat ialah ...",
+    "opsi": {
+      "A": "Gunakan komentar daring yang paling banyak disukai tanpa memeriksa dampak.",
+      "B": "Tunda semua perubahan sampai tiap orang setuju.",
+      "C": "Sahkan dulu dan masukkan keberatan malam sebagai catatan.",
+      "D": "Libatkan pekerja malam dengan cara yang dapat mereka akses dan ulas dampak sebelum keputusan.",
+      "E": "Pakai suara mayoritas yang hadir pada siang hari."
+    },
+    "kunci": "D",
+    "pembahasan": "Partisipasi perlu diupayakan bagi warga terdampak yang tidak bisa hadir. Keberatan setelah pengesahan tidak turut membentuk keputusan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Sebuah larangan foto di seluruh stasiun dipakai untuk menolak permintaan dokumen tarif. Pendekatan selaras UUD NRI Tahun 1945 ialah ...",
+    "opsi": {
+      "A": "Buka tarif hanya kepada penumpang yang sudah membayar.",
+      "B": "Ubah peraturan foto menjadi pembatasan semua informasi.",
+      "C": "Bedakan aturan lokasi dari hak meminta informasi serta nilai pengecualian yang sah atas dokumen.",
+      "D": "Tolak semua permohonan karena area stasiun dibatasi.",
+      "E": "Alihkan permohonan kepada akun tidak resmi."
+    },
+    "kunci": "C",
+    "pembahasan": "Permohonan dokumen harus diperiksa berdasar aturan keterbukaan yang relevan. Larangan foto tidak otomatis menentukan status informasi tarif."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Tiket dua kota memiliki format berbeda, sehingga penumpang transit harus mendaftar ulang meski datanya sah. Pelaksanaan prinsip NKRI ialah ...",
+    "opsi": {
+      "A": "Pertahankan pendaftaran ganda demi batas administrasi.",
+      "B": "Sediakan pengakuan lintas wilayah atas data yang diperlukan dengan peran tiap daerah tetap jelas.",
+      "C": "Beri akses lintas wilayah hanya kepada pengguna asal kota penerbit.",
+      "D": "Serahkan identitas pengguna kepada penyedia iklan nasional.",
+      "E": "Samakan seluruh layanan lokal secara rinci tanpa menguji kebutuhan."
+    },
+    "kunci": "B",
+    "pembahasan": "Interoperabilitas memperkuat kesinambungan layanan dalam satu negara. Keseragaman total tidak diperlukan untuk saling pengakuan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Bus wisata menawarkan tur tradisi beberapa komunitas. Satu komunitas hanya mengizinkan penjelasan lisan tanpa rekaman. Sikap Bhinneka Tunggal Ika ialah ...",
+    "opsi": {
+      "A": "Hapus sesi komunitas yang membatasi dokumentasi.",
+      "B": "Ganti penjelasan lisan dengan naskah rekaan pemandu.",
+      "C": "Rekam semua tradisi untuk membuat materi dengan bentuk seragam.",
+      "D": "Ikuti batas perekaman dan jelaskan konteks tiap tradisi dalam pengalaman bersama.",
+      "E": "Bagi bus menurut asal komunitas tanpa pertukaran informasi."
+    },
+    "kunci": "D",
+    "pembahasan": "Partisipasi tidak mensyaratkan semua komunitas memberi akses yang identik. Menghapus sesi karena batas rekaman mengurangi pengakuan terhadap perbedaan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Anggaran halte terbatas. Halte A banyak pemakai dan sudah memiliki atap, sedangkan halte B adalah satu-satunya tempat menunggu bagi pengguna rentan tanpa perlindungan cuaca. Keadilan sosial menyarankan ...",
+    "opsi": {
+      "A": "Bagikan material sama banyak walau tak cukup membangun atap.",
+      "B": "Pilih A hanya karena lalu lintas penumpangnya lebih tinggi.",
+      "C": "Tunda bantuan sampai jumlah pengguna dua halte sama.",
+      "D": "Periksa kebutuhan perlindungan dan prioritaskan B bila manfaat dasar belum tersedia.",
+      "E": "Pilih halte berdasarkan pendapatan sewa iklan."
+    },
+    "kunci": "D",
+    "pembahasan": "Kebutuhan minimum yang belum terpenuhi menjadi alasan prioritas. Volume penggunaan saja dapat mengesampingkan warga tanpa perlindungan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Petugas mengenakan denda tambahan dengan aturan lisan yang belum dapat ditemukan pengguna. Langkah selaras negara hukum ialah ...",
+    "opsi": {
+      "A": "Kembalikan denda hanya kepada pengguna yang protes paling keras.",
+      "B": "Periksa kewenangan dan dasar yang berlaku, jelaskan keputusan, serta sediakan ruang keberatan.",
+      "C": "Simpan daftar denda sebagai arsip internal tanpa dasar publik.",
+      "D": "Serahkan pengesahan lisan kepada operator bus.",
+      "E": "Terapkan denda sama untuk semua agar terasa adil."
+    },
+    "kunci": "B",
+    "pembahasan": "Perlakuan seragam belum membuat pungutan sah. Dasar dan keberatan diperlukan agar pelaksanaan dapat diuji."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Rute malam diperpanjang hingga kawasan pergudangan. Dua perhentian pertama di kawasan itu melayani semua penumpang. Perhentian terakhir hanya menerima penumpang dengan tiket lanjutan.” Kritik mana yang tepat terhadap ringkasan bahwa seluruh perhentian baru hanya boleh digunakan penumpang bertiket lanjutan?",
+    "opsi": {
+      "A": "Ringkasan memperluas syarat pada perhentian terakhir menjadi syarat seluruh perhentian baru.",
+      "B": "Ringkasan memindahkan syarat tiket dari seluruh rute ke kawasan pergudangan.",
+      "C": "Ringkasan keliru karena tiket lanjutan diwajibkan hanya pada dua perhentian pertama.",
+      "D": "Ringkasan mempersempit izin karena semua perhentian baru melayani semua penumpang.",
+      "E": "Ringkasan memakai istilah perhentian baru meski kawasan pergudangan sudah disebut."
+    },
+    "kunci": "A",
+    "pembahasan": "Kata “terakhir” membatasi syarat pada satu lokasi. Mengatakan semua perhentian bebas syarat juga keliru karena menghapus pengecualian terakhir."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Para penumpang yang duduk dekat pintu diminta petugas untuk tidak menghalangi jalannya penumpang yang akan turun.” Revisi paling efektif yang tetap menyebut pemberi instruksi ialah ...",
+    "opsi": {
+      "A": "Penumpang yang akan turun diminta menghalangi orang yang duduk dekat pintu.",
+      "B": "Petugas mengimbau seluruh penumpang yang turun untuk menjauhi pintu.",
+      "C": "Penumpang dekat pintu tidak boleh menghalangi orang yang hendak turun.",
+      "D": "Petugas meminta penumpang turun agar yang dekat pintu memiliki tempat duduk.",
+      "E": "Petugas meminta penumpang di dekat pintu tidak menghalangi penumpang yang akan turun."
+    },
+    "kunci": "E",
+    "pembahasan": "Pilihan pertama mempertahankan pemberi instruksi, sasaran, dan tindakan. Larangan langsung pada opsi lain membuang informasi tentang petugas."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Pengelola menyatakan halte baru mempersingkat perjalanan, tetapi laporannya hanya mengukur waktu bus bergerak.” Bukti yang paling membantu adalah ...",
+    "opsi": {
+      "A": "Bandingkan waktu dari awal sampai tujuan, termasuk berjalan, menunggu, dan berganti bus.",
+      "B": "Hitung banyaknya kursi pada halte baru.",
+      "C": "Bandingkan panjang rute dua kali pada peta.",
+      "D": "Hitung pembelian tiket bus pada hari pertama.",
+      "E": "Bandingkan laju bus saat bergerak di jam yang sama."
+    },
+    "kunci": "A",
+    "pembahasan": "Waktu perjalanan mencakup kegiatan sebelum dan antara kendaraan. Laju bus saja mengulang batasan laporan awal."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Sebagian halte telah dilengkapi pengumuman audio. ___, perawatan berkala perlu dijadwalkan agar perangkat tetap berfungsi.” Penghubung yang menandai tindak lanjut logis adalah ...",
+    "opsi": {
+      "A": "Sebagai penggantinya",
+      "B": "Sebaliknya",
+      "C": "Pada saat yang sama",
+      "D": "Karena itu",
+      "E": "Meskipun begitu"
+    },
+    "kunci": "D",
+    "pembahasan": "Perawatan menjadi konsekuensi praktis dari pemasangan. Penghubung waktu tidak menyatakan hubungan tindak lanjut."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Loket selatan tutup selama renovasi. Pemesanan daring dan loket utara tetap melayani.” Judul yang paling informatif adalah ...",
+    "opsi": {
+      "A": "Loket Utara Ditutup Setelah Pemesanan Daring Berakhir",
+      "B": "Renovasi Menutup Seluruh Saluran Pemesanan",
+      "C": "Pemesanan Daring Menggantikan Seluruh Loket Secara Permanen",
+      "D": "Loket Selatan Tutup Sementara, Pemesanan Daring dan Loket Utara Tetap Buka",
+      "E": "Seluruh Penumpang Harus Menunggu Renovasi Selesai"
+    },
+    "kunci": "D",
+    "pembahasan": "Judul menyebut batas penutupan dan alternatif. Klaim penggantian permanen bertentangan dengan “selama renovasi”."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Petugas mencatat 40 kendaraan tiba tepat waktu dari 50 yang dijadwalkan. Lima batal dan lima terlambat.” Fungsi kalimat kedua ialah ...",
+    "opsi": {
+      "A": "Menjelaskan bahwa hanya kendaraan terlambat yang tidak tepat waktu.",
+      "B": "Merinci nasib kendaraan terjadwal yang tidak termasuk dalam jumlah tepat waktu.",
+      "C": "Menyatakan penyebab seluruh keterlambatan.",
+      "D": "Menunjukkan semua kendaraan yang dijadwalkan tiba.",
+      "E": "Mengoreksi jumlah kendaraan terjadwal dari 50 menjadi 45."
+    },
+    "kunci": "B",
+    "pembahasan": "Kalimat kedua menguraikan selisih sepuluh menjadi dua kategori. Tidak disebutkan alasan keterlambatan."
+  }
+]

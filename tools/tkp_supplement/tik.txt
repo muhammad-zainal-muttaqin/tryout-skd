@@ -1,0 +1,23 @@
+Unit menerapkan tampilan dasbor baru yang membuat ringkasan kerja lebih cepat. Pengguna tertentu ternyata tidak bisa memakai tampilan tersebut bersama teknologi bantu.
++ Tombol filter bisa dibuka dengan tetikus, tetapi tidak bisa didatangi dengan papan ketik. | Diagram terbaru menampilkan perbedaan hanya melalui warna. | Pembaca layar menyebut setiap tombol dengan nama yang sama.
+Catat hambatan, sediakan akses setara, dan uji perbaikan sebelum perluasan. | Penyelesaian berbukti menjaga pekerjaan tetap berjalan dan memperbaiki akses berkelanjutan.
+Berikan jalur alternatif sambil melaporkan masalah ke pemilik aplikasi. | Pengguna tetap bekerja, tetapi pemeriksaan keberhasilan perbaikan belum direncanakan.
+Tawarkan pendampingan perorangan sampai aplikasi lama dipasang kembali. | Membantu pengguna saat ini, tetapi hambatan akses sistemik belum ditangani.
+Ajarkan langkah manual yang sama tanpa memeriksa apakah langkah itu dapat dilakukan pengguna. | Menyediakan petunjuk teknis, namun belum memecahkan masalah akses.
+Hapus akses dasbor untuk semua pengguna yang melaporkan kendala. | Aplikasi menjadi kurang inklusif dan tugas pengguna terdampak.
+
+Tim Anda hendak memakai analitik digital untuk merancang jadwal loket. Data yang tersedia berasal dari sistem antrean daring dan pencatatan di meja.
++ Sistem daring tidak mencatat warga yang meninggalkan antrean sebelum mendapat nomor. | Jam pada dua meja tidak sinkron sehingga beberapa waktu tunggu tampak negatif. | Riwayat pada satu cabang hilang akibat migrasi format.
+Periksa data, samarkan identitas, dan uji jadwal baru secara terbatas serta terukur. | Keputusan dapat ditinjau dan kendala data tidak otomatis diteruskan ke kebijakan.
+Gabungkan kedua sumber setelah memeriksa anomali utama dan gunakan untuk usulan awal. | Data lebih berimbang, tetapi penerapan terukur serta perlindungan identitas belum dinyatakan.
+Gunakan catatan satu cabang yang paling lengkap untuk membuat perkiraan untuk cabang itu saja. | Batas inferensinya jujur, tetapi data seluruh layanan belum dimanfaatkan.
+Hitung rata-rata dari semua catatan yang tersedia tanpa memperbaiki anomali. | Cepat, tetapi hasil bisa dipengaruhi ketidaklengkapan dan kesalahan pencatatan.
+Unggah data pribadi ke aplikasi bebas agar rekomendasi dapat dibuat lebih cepat. | Mengabaikan batas penggunaan data dan risiko kesimpulan yang tidak tervalidasi.
+
+Sistem reservasi yang baru memakai pemberitahuan otomatis. Setelah satu hari uji, ada keluhan pengguna tidak memperoleh informasi yang sama dari setiap kanal.
++ Zona waktu pada pesan otomatis berbeda dari waktu yang tampil di layar layanan. | Pesan terkirim dua kali ketika status berubah dan kembali seperti semula. | Nomor telepon lama tetap menerima pemberitahuan untuk reservasi yang sudah diperbarui.
+Batasi fitur bermasalah, uji koreksinya terhadap kanal resmi, dan kabari pengguna. | Pengguna mendapat kepastian sekarang dan masalah diperbaiki sebelum jangkauan sistem ditambah.
+Perbaiki parameter yang diketahui dan pasang keterangan sementara. | Tindakan cepat mengurangi kebingungan, tetapi hasil belum diuji dari sisi pengguna.
+Hubungi vendor dan minta perkiraan waktu perbaikan. | Akar masalah dapat diselidiki, tetapi pengguna belum menerima kepastian layanan.
+Teruskan desain uji dengan pesan agar warga memeriksa sendiri perbedaan informasi. | Masih memberi informasi, namun beban verifikasi dialihkan kepada warga.
+Aktifkan fitur sekaligus di semua cabang untuk memperoleh lebih banyak contoh. | Memperluas dampak gangguan tanpa kontrol risiko atau mekanisme koreksi.

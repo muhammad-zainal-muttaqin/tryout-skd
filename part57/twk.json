@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pusat arsip menerima surat kerja sama dari beberapa komunitas perantau. Narasi pameran menamai mereka sebagai penonton perkembangan kota. Perbaikan yang memperkuat kebangsaan ialah ...",
+    "opsi": {
+      "A": "Jadikan semua komunitas pendiri kota tanpa mengecek bukti.",
+      "B": "Perluas cerita kepemimpinan kota dan simpan surat dalam gudang.",
+      "C": "Tambahkan daftar asal komunitas tanpa mengubah posisi dalam cerita.",
+      "D": "Beri judul baru tetapi pertahankan semua isi yang lama.",
+      "E": "Gunakan surat dan sumber pendukung untuk menunjukkan peran mereka dalam perkembangan kota."
+    },
+    "kunci": "E",
+    "pembahasan": "Narasi yang berdasar bukti dapat memperlihatkan kontribusi warga beragam. Daftar asal saja tidak mengubah cara peran mereka digambarkan."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Sebuah proyek digitalisasi akan mengambil semua arsip desa ke ibu kota tanpa salinan balik. Desa khawatir kehilangan akses terhadap sejarahnya. Bentuk kerja sama kebangsaan ialah ...",
+    "opsi": {
+      "A": "Buat salinan untuk desa yang membayar lebih mahal.",
+      "B": "Simpan semua salinan di pusat agar standar format seragam.",
+      "C": "Sepakati pelestarian dan akses salinan di desa serta pengakuan sumber dalam katalog bersama.",
+      "D": "Ambil arsip dan hilangkan asal agar pengguna merasa memilikinya.",
+      "E": "Biarkan dokumen rusak karena tidak boleh dikopi."
+    },
+    "kunci": "C",
+    "pembahasan": "Pengakuan dan akses menjaga peran desa dalam warisan nasional. Standar bersama dapat dicapai tanpa memusatkan seluruh akses."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Koleksi batik hendak dipromosikan dengan menyebut motif dari berbagai daerah sebagai satu motif ciptaan penyelenggara. Pilihan yang memupuk kebanggaan ialah ...",
+    "opsi": {
+      "A": "Beri hak kredit utama kepada penyelenggara karena mendesain stan.",
+      "B": "Hapus nama pembuat supaya tidak membedakan daerah.",
+      "C": "Tampilkan identitas pameran bersama, asal motif, dan peran pembuatnya.",
+      "D": "Bagi motif berdasarkan tinggi harga jual.",
+      "E": "Gunakan satu label asal yang dikenal wisatawan."
+    },
+    "kunci": "C",
+    "pembahasan": "Pengakuan pembuat menempatkan ragam karya sebagai kontribusi bersama. Nama satu daerah berisiko menyesatkan asal."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pengurus perpustakaan hendak membatasi lokakarya sejarah untuk warga yang lahir di kota. Pengguna lain juga terlibat dalam pemeliharaan kampung. Sikap kebangsaan yang tepat ialah ...",
+    "opsi": {
+      "A": "Sediakan kelompok pendatang tanpa akses ke pembicara.",
+      "B": "Tentukan partisipasi dengan kapasitas dan minat, serta gunakan kontribusi warga beragam sebagai bahan diskusi.",
+      "C": "Alihkan seluruh kegiatan ke ruang daring tanpa mengubah syarat.",
+      "D": "Undang pendatang bergantung besarnya iuran perpustakaan.",
+      "E": "Pertahankan syarat lahir karena sejarah bersifat setempat."
+    },
+    "kunci": "B",
+    "pembahasan": "Minat dan kontribusi lebih relevan daripada asal lahir. Memindahkan media tidak memperbaiki pembatasan yang sama."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Galeri ingin menerjemahkan kesaksian sejarah agar dipahami pengunjung nasional. Penuturnya ingin suara asli tetap tersedia. Pilihan terbaik ialah ...",
+    "opsi": {
+      "A": "Tampilkan rekaman asli saja untuk menjaga keaslian.",
+      "B": "Ganti asli dengan narasi Indonesia tanpa atribusi.",
+      "C": "Ganti istilah lokal dengan istilah seragam yang maknanya belum tentu sama.",
+      "D": "Sajikan rekaman asli dengan terjemahan teruji dan penjelasan istilah lokal penting.",
+      "E": "Hapus kesaksian yang sulit diterjemahkan."
+    },
+    "kunci": "D",
+    "pembahasan": "Bahan asli menjaga suara penutur dan terjemahan membuka akses. Mengandalkan suara asli saja dapat membatasi pemahaman lintas wilayah."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Dua komunitas berbagi riwayat perdagangan, tetapi pameran memberi ruang lebih luas pada yang dokumennya lebih banyak. Untuk menggambarkan warisan nasional secara adil, panitia perlu ...",
+    "opsi": {
+      "A": "Kurangi semua ruang pamer sampai tidak ada cerita rinci.",
+      "B": "Tampilkan lembar kosong sebagai pengganti semua sumber lain.",
+      "C": "Jelaskan kesenjangan arsip dan cari sumber tambahan yang dapat ditelaah untuk komunitas kurang terdokumentasi.",
+      "D": "Samakan jumlah klaim masing-masing komunitas walau bukti belum ada.",
+      "E": "Terima bahwa banyak arsip pasti berarti peran sejarah lebih besar."
+    },
+    "kunci": "C",
+    "pembahasan": "Ketersediaan arsip tak selalu mencerminkan besar kontribusi. Menyamakan klaim tanpa bukti juga mengurangi ketelitian."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Katalog menyebut sebuah surat asli, padahal arsiparis hanya memegang hasil salinan yang belum dilacak. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Sebut surat palsu sebelum menyelidiki sumbernya.",
+      "B": "Tandai sebagai salinan, catat asal yang diketahui, dan lanjutkan verifikasi.",
+      "C": "Pertahankan label asli karena isinya diperkirakan sama.",
+      "D": "Hapus kode katalog agar tidak perlu meralat.",
+      "E": "Ganti tahun surat dengan tahun salinan tanpa keterangan."
+    },
+    "kunci": "B",
+    "pembahasan": "Status salinan menunjukkan keadaan bukti. Menganggap palsu sebelum verifikasi sama-sama melampaui yang diketahui."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Sponsor menawarkan dana jika namanya dicantumkan sebagai pemilik koleksi donasi warga. Tanggapan berintegritas ialah ...",
+    "opsi": {
+      "A": "Tolak mencatat seluruh sumbangan secara publik.",
+      "B": "Gunakan kredit sponsor sesuai perannya dan pertahankan atribusi pemilik yang dapat dibuktikan.",
+      "C": "Alihkan atribusi ke nama petugas penghubung saja.",
+      "D": "Beri nama sponsor sebagai pemilik hanya pada poster publik.",
+      "E": "Terima permintaan karena sponsor menanggung biaya pamer."
+    },
+    "kunci": "B",
+    "pembahasan": "Peran pendanaan berbeda dari kepemilikan. Mengubah atribusi hanya di poster tetap menyesatkan publik."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Petugas tak sengaja mengirim salinan dokumen yang memuat alamat pelapor kepada daftar penerima luas. Yang tepat adalah ...",
+    "opsi": {
+      "A": "Laporkan insiden, batasi penyebaran sejauh mungkin, dan jalankan prosedur penanganan bukti serta pemberitahuan.",
+      "B": "Minta semua penerima mengunggah salinan agar dapat diaudit.",
+      "C": "Beri tahu hanya penerima yang dikenal secara pribadi.",
+      "D": "Hapus pesan dari kotaknya dan anggap insiden selesai.",
+      "E": "Ubah dokumen asli untuk menghilangkan jejak kesalahan."
+    },
+    "kunci": "A",
+    "pembahasan": "Penanganan resmi mendokumentasikan insiden dan mendukung mitigasi. Penghapusan lokal tidak menarik salinan yang telah diterima pihak lain."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Peneliti meminta kutipan panjang yang menuduh satu orang, tetapi bagian lanjutannya mencabut tuduhan. Petugas editorial sebaiknya ...",
+    "opsi": {
+      "A": "Kutip bagian pertama karena lebih menarik bagi pembaca.",
+      "B": "Tambahkan penyangkalan umum tanpa menjelaskan pencabutan tuduhan.",
+      "C": "Hapus sumber lengkap agar pembaca tidak salah paham.",
+      "D": "Sertakan konteks yang mengubah arti atau ringkas kedua bagian secara akurat.",
+      "E": "Pilih satu bagian berdasarkan opini mayoritas tim."
+    },
+    "kunci": "D",
+    "pembahasan": "Pencabutan mengubah arti kutipan dan harus ikut diperhitungkan. Penyangkalan umum belum memulihkan konteks spesifik."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pengunjung dihitung dari tiket masuk, termasuk orang yang keluar dan kembali tiga kali. Pengelola ingin menyebut hasil sebagai jumlah orang unik. Koreksi tepat ialah ...",
+    "opsi": {
+      "A": "Bedakan jumlah kunjungan dari pengunjung unik dan gunakan metode yang sesuai untuk klaim kedua.",
+      "B": "Sebut semua hasil sebagai jumlah orang unik karena tiketnya sah.",
+      "C": "Tulis jumlah orang unik dan jelaskan definisi lain secara lisan.",
+      "D": "Hapus seluruh data kunjungan hingga tersedia identitas semua orang.",
+      "E": "Bagilah jumlah kunjungan dengan tiga tanpa data pengulangan."
+    },
+    "kunci": "A",
+    "pembahasan": "Ukuran kunjungan dan orang unik berbeda. Pembagian tetap tidak sah tanpa informasi pola masuk ulang."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Arsiparis mendapati satu koleksi rusak saat dipinjam pengelola senior. Ia diminta mengubah kondisi awal agar semua dianggap sudah rusak. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Gunakan catatan baru tanpa mencantumkan waktu.",
+      "B": "Perbarui kondisi awal untuk menyamakan dua catatan.",
+      "C": "Pertahankan catatan awal, dokumentasikan kondisi kini, dan ikuti prosedur insiden.",
+      "D": "Tutup semua akses koleksi tanpa melaporkan temuan.",
+      "E": "Tunggu kerusakan makin parah sebelum mencatat."
+    },
+    "kunci": "C",
+    "pembahasan": "Rekam kondisi sebelum dan sesudah memungkinkan pemeriksaan yang adil. Mengubah kondisi awal menghapus bukti pembanding."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Gempa merusak lemari arsip dan rak masih miring. Relawan ingin menyelamatkan dokumen sebelum hujan masuk. Sikap bela negara ialah ...",
+    "opsi": {
+      "A": "Jaga area, laporkan potensi paparan, dan tunggu izin masuk serta arahan penyelamatan.",
+      "B": "Masuk sendiri agar orang lain tidak ikut berisiko.",
+      "C": "Biarkan publik menonton dari dalam gedung agar bisa membantu.",
+      "D": "Tarik berkas panjang dari bawah rak tanpa penilaian.",
+      "E": "Buka semua jendela dengan memasuki lorong rawan."
+    },
+    "kunci": "A",
+    "pembahasan": "Penyelamatan warisan perlu melindungi jiwa dan koordinasi. Masuk seorang diri tetap menempatkan orang pada bahaya tanpa dukungan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Suplai listrik padam di galeri bawah tanah. Tanda keluar terlalu tinggi untuk terlihat dalam asap latihan. Tindak lanjut tepat ialah ...",
+    "opsi": {
+      "A": "Tambahkan tanda tinggi agar desainnya simetris.",
+      "B": "Nyatakan latihan berhasil jika hanya staf yang dapat keluar.",
+      "C": "Ganti rute di tengah latihan tanpa memberi tahu peserta.",
+      "D": "Periksa penempatan penanda cadangan dengan petugas dan uji lintasan pada kondisi aman.",
+      "E": "Hapus semua tanda dan andalkan ingatan pemandu."
+    },
+    "kunci": "D",
+    "pembahasan": "Latihan mengungkap masalah keterlihatan yang harus diuji lagi. Simetri desain tidak menjawab kondisi rendah visibilitas."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Relawan mendapati foto banjir lama diberi keterangan sebagai kerusakan arsip hari ini sehingga donasi bertambah. Partisipasi bela negara ialah ...",
+    "opsi": {
+      "A": "Biarkan karena uang donasi tetap bermanfaat.",
+      "B": "Tuduh warga pada foto sebagai pelaku penyebaran.",
+      "C": "Verifikasi tanggal dan lokasi, lalu bantu sampaikan koreksi dan kebutuhan melalui kanal resmi.",
+      "D": "Tutup kanal resmi agar foto berhenti dibagikan.",
+      "E": "Unggah foto lain tanpa tanggal untuk menetralkan efek."
+    },
+    "kunci": "C",
+    "pembahasan": "Koreksi mempertahankan kepercayaan dan memandu bantuan nyata. Tujuan donasi tidak membenarkan foto dengan konteks salah."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Penyimpanan digital museum punya satu salinan di ruangan yang sering tergenang. Cara memperkuat ketahanan ialah ...",
+    "opsi": {
+      "A": "Cetak daftar nama file dan hapus arsip digital.",
+      "B": "Salin ke sebanyak mungkin perangkat pribadi tanpa kendali akses.",
+      "C": "Buat cadangan terotorisasi di lokasi berbeda dan uji pemulihan berkala.",
+      "D": "Beli media baru tetapi jangan uji apakah salinan dapat dipulihkan.",
+      "E": "Pindahkan satu-satunya salinan ke rak lebih rendah agar mudah dijangkau."
+    },
+    "kunci": "C",
+    "pembahasan": "Cadangan terpisah menghadapi risiko satu lokasi dan pengujian memastikan kegunaan. Media baru saja tidak membuktikan proses pemulihan bekerja."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Sebagian pengunjung tua belum mendapat pesan pembatalan pameran karena jaringan padam. Tindak bela negara yang sesuai ialah ...",
+    "opsi": {
+      "A": "Biarkan pengunjung menanyakan sendiri kepada pedagang.",
+      "B": "Gunakan pemberitahuan cadangan di beberapa titik kendali dan koordinasikan bantuan bagi yang terlanjur datang.",
+      "C": "Hapus jadwal lama tanpa memberi tahu perubahan.",
+      "D": "Unggah pengumuman di kanal daring yang sedang terganggu saja.",
+      "E": "Kirim pesan hanya kepada pengunjung dengan kartu anggota."
+    },
+    "kunci": "B",
+    "pembahasan": "Saluran cadangan menjaga informasi dan mencegah orang terdampar. Menghapus jadwal tidak menyampaikan pembatalan kepada yang sudah membacanya."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Gedung pameran menjadi penampungan sementara, tetapi rute kursi roda tertutup penyekat. Kontribusi tepat ialah ...",
+    "opsi": {
+      "A": "Tempatkan semua pengguna kursi roda di luar gedung.",
+      "B": "Angkat pengguna dari kursi tanpa menanyakan persetujuan.",
+      "C": "Tunda perbaikan sampai penampungan berakhir.",
+      "D": "Minimalkan perpindahan penyekat dengan membuat tanda larangan masuk.",
+      "E": "Laporkan hambatan dan bantu pengelola menguji jalur aksesibel serta penempatan ulang penyekat."
+    },
+    "kunci": "E",
+    "pembahasan": "Akses perlu diperbaiki tanpa mengorbankan keselamatan atau kemandirian. Mengangkat orang bukan solusi akses yang bisa diandalkan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pameran merancang pemindahan sebuah benda yang dianggap suci. Tuan rumah komunitas belum diberi kesempatan menjelaskan batas pemindahan. Sesuai sila keempat, panitia perlu ...",
+    "opsi": {
+      "A": "Dengarkan pihak terkait sebelum menimbang kelayakan dan bentuk penyajian.",
+      "B": "Hapus semua ruang diskusi karena aturan komunitas beragam.",
+      "C": "Teruskan rencana berdasarkan pendapat mayoritas pengunjung.",
+      "D": "Tawarkan tanggapan setelah benda dipindahkan.",
+      "E": "Beri keputusan pada sponsor dengan dana terbesar."
+    },
+    "kunci": "A",
+    "pembahasan": "Musyawarah perlu masukan bermakna sebelum keputusan. Tanggapan sesudah pemindahan tak dapat mencegah dampaknya."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Kantor arsip menolak permintaan informasi jadwal layanan dengan alasan sebagian koleksi memuat data pribadi. Respons selaras hak konstitusional atas informasi adalah ...",
+    "opsi": {
+      "A": "Tolak semua permintaan selama ada satu koleksi sensitif.",
+      "B": "Minta pemohon menyerahkan dokumen pribadi yang tidak relevan.",
+      "C": "Izinkan jadwal hanya bagi peserta acara resmi.",
+      "D": "Buka seluruh koleksi agar jadwal bisa ditemukan sendiri.",
+      "E": "Periksa setiap informasi sesuai sifatnya dan berikan jadwal yang tidak termasuk pengecualian."
+    },
+    "kunci": "E",
+    "pembahasan": "Pengecualian tidak otomatis melekat pada semua informasi kantor. Pembukaan seluruh koleksi tidak diperlukan untuk memberi jadwal."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Daerah mengadopsi skema katalog yang unik. Koleksi tersebut perlu dapat ditelusuri melalui portal nasional. Pelaksanaan NKRI ialah ...",
+    "opsi": {
+      "A": "Izinkan hanya satu jenis arsip daerah muncul di portal.",
+      "B": "Satukan seluruh hasil tanpa menyelaraskan arti kolom.",
+      "C": "Hapus istilah lokal walau tidak memiliki padanan.",
+      "D": "Tolak portal nasional agar daerah berwenang penuh.",
+      "E": "Petakan unsur katalog ke standar pertukaran nasional dan pertahankan konteks lokal yang berguna."
+    },
+    "kunci": "E",
+    "pembahasan": "Standar pertukaran mendukung keterhubungan tanpa menghapus konteks. Penyatuan kolom yang tidak setara dapat merusak hasil penelusuran."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pameran bahasa daerah ingin mengundang komunitas yang berbeda memahami batas pengucapan istilah sakral. Sesuai Bhinneka Tunggal Ika, panitia perlu ...",
+    "opsi": {
+      "A": "Rancang penjelasan bersama dan gunakan contoh yang diizinkan komunitas masing-masing.",
+      "B": "Pisahkan pengunjung permanen menurut latar bahasa.",
+      "C": "Wajibkan semua pengunjung mengucapkan setiap istilah agar pengalaman seragam.",
+      "D": "Hilangkan seluruh bahasa yang memiliki batas penggunaan.",
+      "E": "Ganti istilah sakral dengan kata acak tanpa penjelasan."
+    },
+    "kunci": "A",
+    "pembahasan": "Perbedaan aturan budaya dapat dipahami dalam ruang bersama. Pelafalan wajib dapat melanggar batas yang hendak dihormati."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Program pelestarian hanya mampu membantu satu koleksi lebih dahulu. Koleksi kecil terancam hilang karena media rusak, sedangkan koleksi besar memiliki salinan layak. Keadilan sosial mendukung ...",
+    "opsi": {
+      "A": "Undi tanpa membedakan peluang kehilangan arsip.",
+      "B": "Dahulukan kebutuhan yang paling genting setelah memeriksa risiko dan adanya salinan.",
+      "C": "Dahulukan koleksi yang sering ditampilkan dalam promosi.",
+      "D": "Bagi alat menjadi dua paket yang sama-sama tidak berguna.",
+      "E": "Pilih koleksi terbesar agar angka bahan terlayani tinggi."
+    },
+    "kunci": "B",
+    "pembahasan": "Risiko kehilangan dan ketiadaan cadangan menjadi alasan prioritas. Jumlah benda tidak mengukur urgensi jika cadangan tersedia."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Larangan memotret diberlakukan pada ruang publik tanpa alasan dan tanpa batas area. Perbaikan sesuai negara hukum ialah ...",
+    "opsi": {
+      "A": "Berikan izin hanya melalui kenalan staf.",
+      "B": "Biarkan alasan baru diumumkan setelah pengunjung dikenai sanksi.",
+      "C": "Perluas larangan agar petugas lebih mudah mengawasi.",
+      "D": "Tetapkan dasar dan ruang lingkup yang jelas serta jelaskan cara menanyakan atau meninjau pembatasan.",
+      "E": "Hapus semua batas meski ada dokumen yang dilindungi."
+    },
+    "kunci": "D",
+    "pembahasan": "Dasar dan cakupan membantu warga mematuhi aturan yang proporsional. Menghapus semua batas mengabaikan tujuan perlindungan yang sah."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Salinan daring diakses 500 kali setelah pameran sekolah. Sistem belum membedakan pengunjung unik dari kunjungan ulang.” Simpulan tepat adalah ...",
+    "opsi": {
+      "A": "Terdapat 500 akses, tetapi jumlah orang yang mengakses belum bisa dipastikan.",
+      "B": "Setiap siswa membuka salinan sedikitnya dua kali.",
+      "C": "Pameran menjangkau tepat 500 orang baru.",
+      "D": "Pameran menyebabkan seluruh akses tanpa pengaruh lain.",
+      "E": "Salinan tidak pernah diakses sebelum pameran sekolah."
+    },
+    "kunci": "A",
+    "pembahasan": "Satuan berupa akses, bukan orang. Klaim 500 orang memerlukan data pengunjung unik."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Petugas menaruh album lama di rak di ruang dokumentasi yang baru.” Revisi paling jelas jika yang baru adalah ruangnya ialah ...",
+    "opsi": {
+      "A": "Petugas menaruh album baru di rak lama ruang dokumentasi.",
+      "B": "Petugas baru menaruh album lama di ruang dokumentasi.",
+      "C": "Petugas menaruh album lama pada rak baru di ruang dokumentasi.",
+      "D": "Petugas menaruh album lama di rak yang berada di ruang dokumentasi baru.",
+      "E": "Ruang dokumentasi menyimpan album lama dan rak baru."
+    },
+    "kunci": "D",
+    "pembahasan": "“Baru” melekat langsung pada “ruang dokumentasi”. Menempatkannya setelah “rak” mengubah benda yang diterangkan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Brosur menyatakan pengunjung mengenali dua tradisi setelah tur. Evaluasi hanya menanyakan kesukaan terhadap pemandu.” Bukti yang sesuai ialah ...",
+    "opsi": {
+      "A": "Nilai kesukaan pada ruang pamer dibanding pemandu.",
+      "B": "Jumlah tepuk tangan yang diterima pemandu.",
+      "C": "Jumlah benda yang dijelaskan pada setiap tur.",
+      "D": "Daftar pertanyaan yang diajukan sepanjang tur.",
+      "E": "Perbandingan hasil tugas mengenali dua tradisi sebelum dan sesudah tur."
+    },
+    "kunci": "E",
+    "pembahasan": "Tugas pengenalan mengukur perubahan yang diklaim. Kesukaan pada pemandu dapat berubah tanpa perubahan pengetahuan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Dokumen asli tidak dipinjamkan. ___, pengunjung dapat membaca salinan digital di ruang baca.” Penghubung yang menandai alternatif akses ialah ...",
+    "opsi": {
+      "A": "Sebelum itu",
+      "B": "Sebaliknya",
+      "C": "Akibatnya",
+      "D": "Bahkan",
+      "E": "Sebagai gantinya"
+    },
+    "kunci": "E",
+    "pembahasan": "Salinan menggantikan cara menggunakan dokumen asli. “Akibatnya” belum menandai pemberian alternatif sejelas “sebagai gantinya”."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Pameran menghadirkan foto, peta, dan surat untuk menelusuri perubahan tepian kota selama tiga dasawarsa.” Judul paling representatif ialah ...",
+    "opsi": {
+      "A": "Tepian Kota Akan Berubah dalam Tiga Dasawarsa Berikutnya",
+      "B": "Menelusuri Tiga Dasawarsa Perubahan Tepian Kota melalui Arsip",
+      "C": "Foto Tepian Kota Buktikan Seluruh Perubahan akibat Pemerintah",
+      "D": "Berkas Lama Dihapus Setelah Pameran Tepian Berakhir",
+      "E": "Tiga Peta Baru Menggantikan Foto dan Surat Lama"
+    },
+    "kunci": "B",
+    "pembahasan": "Judul mencakup rentang waktu, perubahan, dan bahan arsip. Klaim penyebab pemerintah tidak disebut dalam teks."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Suara penutur asli disimpan. Dengan begitu, penerjemah berikutnya dapat memeriksa kembali arti istilah yang belum disepakati.” Hubungan dua kalimat ialah ...",
+    "opsi": {
+      "A": "Kalimat kedua menunjukkan rekaman menggantikan semua catatan.",
+      "B": "Kedua kalimat membandingkan dua rekaman yang berlainan.",
+      "C": "Arti seluruh istilah sudah final ketika rekaman disimpan.",
+      "D": "Penyimpanan rekaman memungkinkan pemeriksaan tafsir pada masa berikutnya.",
+      "E": "Pemeriksaan penerjemah menjadi syarat agar penutur mau direkam."
+    },
+    "kunci": "D",
+    "pembahasan": "Kalimat kedua menjelaskan manfaat yang dimungkinkan tindakan pertama. Istilah yang belum disepakati justru menunjukkan tafsir belum final."
+  }
+]

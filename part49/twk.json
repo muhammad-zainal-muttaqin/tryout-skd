@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pelabuhan feri membagi ruang tunggu menurut trayek. Satu trayek antarpulau kekurangan kursi, tetapi trayek kota memiliki ruang lebih menjelang siang. Kebijakan mana yang paling memperkuat rasa memiliki atas layanan bersama?",
+    "opsi": {
+      "A": "Utamakan pengguna yang membayar tarif lebih tinggi.",
+      "B": "Buka akses lintas trayek saat longgar dengan prioritas kebutuhan penumpang.",
+      "C": "Berikan ruang tambahan khusus warga kota.",
+      "D": "Bagi kursi sama banyak untuk setiap trayek sepanjang hari.",
+      "E": "Pindahkan penumpang tanpa mengumumkan aturan."
+    },
+    "kunci": "B",
+    "pembahasan": "Akses dinamis memakai kapasitas yang ada demi kebutuhan bersama. Kuota sama mengabaikan perubahan jumlah penumpang."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Perpustakaan nasional mendigitalkan surat buruh pelabuhan dalam beberapa bahasa. Deskripsi arsip hanya menonjolkan tokoh pejabat. Langkah mana yang menunjukkan nasionalisme inklusif?",
+    "opsi": {
+      "A": "Libatkan keturunan buruh dan ahli untuk memberi konteks berbahasa Indonesia serta mempertahankan naskah asli.",
+      "B": "Tambahkan statistik pelabuhan tanpa mengubah deskripsi.",
+      "C": "Serahkan narasi sepenuhnya kepada pemilik arsip.",
+      "D": "Batasi arsip sampai semua surat memiliki penulis ternama.",
+      "E": "Tampilkan terjemahan saja untuk menyamakan pengalaman pembaca."
+    },
+    "kunci": "A",
+    "pembahasan": "Kontribusi buruh ikut membentuk sejarah nasional dan naskah asli menjaga bukti. Terjemahan saja memperluas akses tetapi menghilangkan jejak bahasa."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Nelayan lokal menolak pembelian alat navigasi dari provinsi lain karena ingin membantu usaha sekitar. Alat setempat belum dapat membaca peta yang dipakai armada nasional. Langkah apa yang menumbuhkan kemandirian bersama?",
+    "opsi": {
+      "A": "Beli alat setempat dan tangguhkan syarat pembacaan peta.",
+      "B": "Penuhi standar keselamatan sekarang sambil mendampingi usaha lokal memenuhi standar melalui uji terbuka.",
+      "C": "Bagi pembelian sama rata tanpa memeriksa fungsi.",
+      "D": "Kontrak pemasok luar secara eksklusif tanpa batas waktu.",
+      "E": "Minta nelayan memakai dua perangkat yang belum diuji bersama."
+    },
+    "kunci": "B",
+    "pembahasan": "Uji terbuka menjaga keselamatan dan memberi jalan perbaikan lokal. Pembagian rata tidak memastikan perangkat layak."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Kapal perintis akan menambah satu singgahan. Pulau A mengirim petisi terbesar, tetapi Pulau B belum punya jalur lain untuk mengirim bahan pangan. Rekomendasi yang mencerminkan solidaritas antarpulau adalah ...",
+    "opsi": {
+      "A": "Pilih pulau yang memiliki dermaga paling baru.",
+      "B": "Utamakan kesenjangan akses Pulau B dan jelaskan indikator penilaian kepada kedua pulau.",
+      "C": "Pimpin pertemuan di Pulau A dan ikuti keputusan peserta yang hadir.",
+      "D": "Undi singgahan agar kedua pulau punya peluang sama.",
+      "E": "Utamakan Pulau A karena jumlah penandatangan menunjukkan partisipasi."
+    },
+    "kunci": "B",
+    "pembahasan": "Kesenjangan akses menentukan dampak bagi warga yang terisolasi. Petisi menunjukkan dukungan, tetapi tidak mengukur ketiadaan alternatif."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pekan budaya maritim mengundang komunitas keturunan pendatang yang telah lama tinggal di pesisir. Sebagian panitia meminta mereka tampil sebagai tamu luar negeri. Sikap mana yang memperkuat kebangsaan?",
+    "opsi": {
+      "A": "Sertakan mereka hanya jika semua pertunjukan memakai pakaian seragam.",
+      "B": "Sediakan satu pertunjukan umum tanpa keterangan komunitas.",
+      "C": "Tampilkan kontribusi mereka sebagai bagian sejarah pesisir Indonesia dengan penamaan yang disepakati.",
+      "D": "Tempatkan mereka di panggung tamu sebagai bentuk penghormatan.",
+      "E": "Keluarkan unsur sejarah migrasi dari acara."
+    },
+    "kunci": "C",
+    "pembahasan": "Keanggotaan dalam cerita nasional diakui sambil menghormati identitas. Panggung tamu justru mengulang anggapan bahwa mereka orang luar."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Koperasi pesisir hendak menempelkan label “hasil nasional” pada ikan dari berbagai pulau. Pengecer mengusulkan satu nama kawasan agar iklan singkat. Pilihan mana yang tetap jujur dan memupuk kebanggaan bersama?",
+    "opsi": {
+      "A": "Buat peringkat pulau berdasarkan harga jual rata-rata.",
+      "B": "Hilangkan keterangan asal agar identitas benar-benar seragam.",
+      "C": "Pakai nama kawasan paling terkenal sebagai asal semua produk.",
+      "D": "Pakai label yang berbeda tanpa unsur kerja sama antarpulau.",
+      "E": "Gunakan merek bersama dengan asal tangkapan yang dapat ditelusuri pada tiap kemasan."
+    },
+    "kunci": "E",
+    "pembahasan": "Merek bersama menunjukkan kerja sama, sedangkan pelacakan mengakui peran tiap pulau. Nama kawasan tunggal bisa menyesatkan soal asal."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pengawas dermaga melihat sertifikat alat angkat valid, tetapi nomor seri pada alat berbeda satu angka. Operator meminta pemeriksaan diteruskan karena jadwal padat. Apa langkah berintegritas?",
+    "opsi": {
+      "A": "Terima pernyataan lisan jika operator sudah dikenal.",
+      "B": "Tahan persetujuan alat terkait sampai identitas dicocokkan, lalu catat temuan.",
+      "C": "Ganti angka pada salinan sertifikat sesuai pengamatan.",
+      "D": "Hentikan izin seluruh operator tanpa memilah temuannya.",
+      "E": "Izinkan pengoperasian dan minta operator menerangkan selisih setelahnya."
+    },
+    "kunci": "B",
+    "pembahasan": "Penahanan terbatas menjaga verifikasi tanpa menyapu izin lain. Pemeriksaan setelah operasi membiarkan alat dengan status belum pasti digunakan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Vendor menawari petugas pelabuhan perjalanan demonstrasi untuk tim. Demonstrasi itu relevan, tetapi seluruh biaya akan dibayar vendor peserta tender. Tindakan yang tepat?",
+    "opsi": {
+      "A": "Hadiri memakai cuti pribadi dengan biaya tetap dari vendor.",
+      "B": "Terima dan tulis laporan teknis tanpa mencantumkan pembiayaan.",
+      "C": "Terima asal biaya ditanggung untuk semua anggota tim.",
+      "D": "Alihkan undangan kepada staf yang akan memberi rekomendasi saja.",
+      "E": "Tolak pembiayaan vendor dan usulkan demonstrasi yang dapat diikuti pemasok dengan syarat setara."
+    },
+    "kunci": "E",
+    "pembahasan": "Manfaat dari peserta tender bisa memengaruhi atau memberi kesan memengaruhi proses. Penerimaan kolektif tetap menimbulkan konflik."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Survei kepuasan terminal kehilangan jawaban pengguna disabilitas karena formulir tidak terbaca pembaca layar. Atasan meminta angka tetap dibandingkan dengan tahun lalu. Apa respons yang tepat?",
+    "opsi": {
+      "A": "Gunakan angka semula karena ada cukup banyak jawaban lain.",
+      "B": "Beri label hasil final dan tambahkan penjelasan hanya jika ditanya.",
+      "C": "Cantumkan keterbatasan, hindari klaim perbandingan langsung, dan buka pengumpulan yang aksesibel.",
+      "D": "Hapus seluruh survei serta data historisnya.",
+      "E": "Isi jawaban yang hilang dengan rata-rata seluruh responden."
+    },
+    "kunci": "C",
+    "pembahasan": "Kehilangan jawaban terkait akses dapat membiaskan perbandingan. Rata-rata tidak menggantikan pengalaman kelompok yang tidak terwakili."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Laporan penertiban dermaga memuat barang milik pedagang yang dicatat dua kali karena dipindah gudang. Rekan menyarankan membiarkannya karena jumlah tinggi menunjukkan kinerja. Apa tindakan terbaik?",
+    "opsi": {
+      "A": "Koreksi hitungan dengan rekam jejak perubahan dan perbarui indikator terkait.",
+      "B": "Hapus salah satu baris tanpa mencatat hubungan keduanya.",
+      "C": "Balikkan kesalahan pada petugas gudang di laporan publik.",
+      "D": "Pertahankan jumlah dan hilangkan rincian barang.",
+      "E": "Pertahankan angka karena pemindahan adalah kerja tambahan."
+    },
+    "kunci": "A",
+    "pembahasan": "Satu barang perlu satu catatan pada indikator yang mengukur barang. Menghapus diam-diam menghilangkan penjelasan atas perubahan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Penyedia kapal tunda menawarkan moda yang lebih murah setelah kontrak, tetapi standar kinerjanya berubah. Pengelola meminta persetujuan informal karena anggaran tersisa sedikit. Tindakan terbaik adalah ...",
+    "opsi": {
+      "A": "Ajukan perubahan sebagai koreksi penulisan spesifikasi.",
+      "B": "Tolak semua penyesuaian tanpa melihat dampaknya.",
+      "C": "Setujui dulu agar penghematan dapat dicatat segera.",
+      "D": "Minta penyedia menyimpan perubahan dari auditor sampai pekerjaan selesai.",
+      "E": "Nilai perubahan terhadap kontrak dan kebutuhan, dokumentasikan, lalu gunakan jalur persetujuan resmi."
+    },
+    "kunci": "E",
+    "pembahasan": "Efisiensi bisa dinilai bersama kesesuaian kinerja dalam prosedur resmi. Penolakan otomatis menutup evaluasi penghematan yang mungkin sah."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pengaduan penumpang memuat tuduhan terhadap kepala terminal dan menyebut identitas saksi. Rekan menawarkan menyebarkan tangkapan layar agar ada tekanan publik. Apa tindakan terbaik?",
+    "opsi": {
+      "A": "Sebarkan versi buram tetapi sertakan nomor perjalanan saksi.",
+      "B": "Tunggu kepala terminal memberi izin untuk meneruskan pengaduan.",
+      "C": "Hapus identitas sekaligus bukti asli dari sistem.",
+      "D": "Simpan bukti utuh di saluran berwenang dan batasi akses identitas saksi.",
+      "E": "Tutup pengaduan bila saksi tidak berani bersuara terbuka."
+    },
+    "kunci": "D",
+    "pembahasan": "Saluran resmi menjaga bukti dan melindungi saksi. Pemburaman sebagian masih bisa membuka identitas dari rincian perjalanan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Puing badai membuat satu lampu penanda alur padam. Komunitas pemilik perahu ingin memasang lampu pengganti sendiri. Partisipasi bela negara yang tepat ialah ...",
+    "opsi": {
+      "A": "Pasang lampu apa pun secepatnya tanpa koordinasi.",
+      "B": "Sebarkan foto tanpa lokasi agar tidak menakuti pengguna.",
+      "C": "Larangkan seluruh kapal keluar sampai warga memperbaiki lampu.",
+      "D": "Laporkan lokasi dan kondisi ke otoritas navigasi, lalu bantu penyampaian peringatan resmi.",
+      "E": "Pindahkan penanda terdekat ke titik yang padam."
+    },
+    "kunci": "D",
+    "pembahasan": "Laporan dan peringatan terkoordinasi mencegah kecelakaan. Lampu improvisasi berpotensi mengirim tanda navigasi yang salah."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Rumor menyebut feri membawa bahan berbahaya sehingga warga akan memblokir dermaga. Informasi belum jelas, tetapi jalur itu melayani pasien rujukan. Sikap terbaik adalah ...",
+    "opsi": {
+      "A": "Bantah seluruh rumor sebelum mencari sumber.",
+      "B": "Ikut blokade sementara sampai ada permintaan maaf operator.",
+      "C": "Alihkan sendiri semua penumpang ke kapal wisata.",
+      "D": "Unggah daftar nama awak agar publik dapat menyelidiki.",
+      "E": "Konfirmasi melalui otoritas, bagikan informasi terverifikasi, dan bantu menjaga akses darurat."
+    },
+    "kunci": "E",
+    "pembahasan": "Konfirmasi dan perlindungan akses menjaga keselamatan tanpa memperbesar risiko. Menyangkal tanpa bukti tidak memperbaiki keandalan informasi."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Dalam latihan evakuasi kapal, instruksi pengeras suara tidak diterima penumpang tuli. Penyelenggara perlu membangun kesiapsiagaan dengan cara ...",
+    "opsi": {
+      "A": "Perkeras volume agar instruksi mencapai seluruh dek.",
+      "B": "Keluarkan penumpang tuli dari daftar peserta latihan.",
+      "C": "Tambah instruksi visual, tetapkan petugas bantuan, dan uji lagi bersama pengguna.",
+      "D": "Andalkan anggota keluarga untuk menerima instruksi.",
+      "E": "Lakukan uji ulang tanpa melibatkan penumpang."
+    },
+    "kunci": "C",
+    "pembahasan": "Instruksi visual dan pengujian langsung menutup celah akses. Pendamping keluarga saja tidak menjamin bantuan bagi yang bepergian sendiri."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Pesisir menemukan kemasan yang diduga berisi bahan berbahaya. Pengunjung ingin membuka untuk mengidentifikasi isinya. Tindakan warga yang mencerminkan bela negara adalah ...",
+    "opsi": {
+      "A": "Bawa kemasan ke jalan supaya mudah ditemukan petugas.",
+      "B": "Jaga jarak, beri peringatan pada orang sekitar, dan laporkan lokasi kepada petugas.",
+      "C": "Pindahkan kemasan ke pos penjaga.",
+      "D": "Buka sebentar untuk membaca identitas isi.",
+      "E": "Siram kemasan agar aman disentuh."
+    },
+    "kunci": "B",
+    "pembahasan": "Perlindungan warga berarti mencegah paparan dan memanggil pihak terlatih. Memindahkan benda menambah risiko penanganan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Sekolah pelayaran ingin membuat cadangan operasi ketika jaringan putus. Sebagian peserta mengusulkan menyimpan data penumpang di gawai pribadi. Solusi paling menjaga ketahanan adalah ...",
+    "opsi": {
+      "A": "Matikan semua layanan sampai jaringan pulih.",
+      "B": "Simpan salinan penuh manifest di ponsel peserta.",
+      "C": "Sebarkan tautan manifest kepada relawan umum.",
+      "D": "Latih prosedur luring resmi dengan akses terbatas dan rekonsiliasi setelah jaringan pulih.",
+      "E": "Uji pemulihan memakai berkas penumpang yang dibagikan tanpa batas."
+    },
+    "kunci": "D",
+    "pembahasan": "Prosedur luring menjaga layanan sekaligus kerahasiaan. Salinan bebas pada telepon pribadi membuka risiko kebocoran."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Relawan menemukan jalur ambulans sering terhalang kendaraan penjemput. Mereka tidak berwenang menilang. Kontribusi bela negara yang tepat ialah ...",
+    "opsi": {
+      "A": "Petakan waktu hambatan dan bantu petugas mengatur informasi serta alur penjemputan.",
+      "B": "Larangkan semua kendaraan pribadi memasuki terminal.",
+      "C": "Unggah nomor kendaraan dan nama pemilik.",
+      "D": "Biarkan karena relawan tidak memiliki kewenangan.",
+      "E": "Kunci ban kendaraan yang menghalangi jalur."
+    },
+    "kunci": "A",
+    "pembahasan": "Bukti pola membantu penataan dan relawan bekerja sesuai peran. Larangan menyeluruh belum tentu diperlukan untuk membuka jalur."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Musyawarah warga membagi anggaran tanggul. Forum sepakat memilih suara mayoritas sebelum kampung yang paling rawan sempat menyampaikan peta risiko. Perbaikan proses yang paling sesuai dengan Pancasila adalah ...",
+    "opsi": {
+      "A": "Pertahankan hasil voting karena suara mayoritas sudah tercatat.",
+      "B": "Ulangi voting dengan peserta yang sama tanpa informasi baru.",
+      "C": "Bagikan anggaran sama rata agar pembahasan selesai.",
+      "D": "Beri kesempatan pihak terdampak memaparkan risiko, lalu rumuskan prioritas melalui pertimbangan bersama.",
+      "E": "Ganti musyawarah dengan keputusan pejabat teknis tanpa penjelasan."
+    },
+    "kunci": "D",
+    "pembahasan": "Musyawarah perlu mendengar kepentingan terdampak dan berorientasi pada keadilan. Voting ulang tanpa informasi tidak memperbaiki alasan keputusan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Terminal melarang perkumpulan warga mengajukan informasi biaya penyeberangan karena dianggap mengganggu kewibawaan. Pendekatan selaras dengan jaminan konstitusional atas informasi adalah ...",
+    "opsi": {
+      "A": "Sediakan prosedur permohonan dan uji pengecualian berdasarkan dasar yang berlaku.",
+      "B": "Tutup seluruh data tarif untuk mencegah kritik salah alamat.",
+      "C": "Minta warga menyatakan setuju terhadap semua kebijakan sebelum memperoleh informasi.",
+      "D": "Publikasikan arsip tanpa memeriksa informasi yang dilindungi.",
+      "E": "Buka hanya informasi kepada anggota organisasi operator."
+    },
+    "kunci": "A",
+    "pembahasan": "Prosedur permohonan mendukung hak memperoleh informasi dan tetap menangani pengecualian sah. Publikasi tanpa pemeriksaan mengabaikan perlindungan yang relevan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Dua provinsi berbeda menetapkan prosedur pendataan bantuan saat banjir lintas batas. Keluarga yang berpindah lokasi kehilangan pencatatan. Sikap sesuai NKRI adalah ...",
+    "opsi": {
+      "A": "Pertahankan sistem masing-masing dan minta warga mulai dari awal setelah pindah.",
+      "B": "Hapus peran daerah pada semua tahap pendataan.",
+      "C": "Sepakati standar rujukan bersama yang dapat dijalankan daerah sesuai kondisi lapangan.",
+      "D": "Larang perpindahan warga sebelum pendataan ditutup.",
+      "E": "Ganti dua basis data dengan daftar milik badan usaha."
+    },
+    "kunci": "C",
+    "pembahasan": "Standar bersama menghubungkan layanan lintas daerah dalam satu negara. Penghapusan seluruh peran daerah mengorbankan kemampuan menyesuaikan pelaksanaan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pemandu wisata menawarkan satu versi cerita bahari padahal kelompok pesisir berbeda mengingat peristiwa yang sama dari sudut berbeda. Penerapan Bhinneka Tunggal Ika yang tepat adalah ...",
+    "opsi": {
+      "A": "Tampilkan sejumlah kesaksian dengan atribusi dan konteks sejarah yang dapat diperiksa.",
+      "B": "Hindari semua keterangan yang menunjukkan perbedaan.",
+      "C": "Pilih kesaksian kelompok terbesar dan jadikan satu-satunya cerita.",
+      "D": "Pisahkan pengunjung berdasarkan asal agar hanya mendengar versi kelompoknya.",
+      "E": "Gabungkan semua versi sebagai satu kutipan tanpa sumber."
+    },
+    "kunci": "A",
+    "pembahasan": "Atribusi menjaga keragaman suara dalam ruang belajar bersama. Menggabungkan kutipan tanpa sumber menyamarkan perbedaan bukti."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Instansi akan memberi akses angkutan bagi warga pesisir terpencil. Program A membagi kursi sama per kelurahan. Program B memakai jarak ke fasilitas dan jumlah warga tanpa alternatif. Pilihan paling dekat dengan keadilan sosial ialah ...",
+    "opsi": {
+      "A": "Program B dengan kriteria yang dirahasiakan.",
+      "B": "Program A dengan prioritas tambahan bagi kelurahan pusat.",
+      "C": "Serahkan seluruh kursi kepada operator untuk dijual.",
+      "D": "Program B dengan kriteria dan hasil yang dapat ditinjau.",
+      "E": "Program A tanpa melihat sisa kebutuhan karena setiap kelurahan setara."
+    },
+    "kunci": "D",
+    "pembahasan": "Kriteria kebutuhan memperhitungkan hambatan nyata. Kuota sama tidak memberi kesempatan sebanding jika akses awal sangat berbeda."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Dalam sengketa pemanfaatan pulau, rancangan kerja sama antardaerah mengalihkan penentuan aturan publik kepada operator. Koreksi yang paling sesuai dengan prinsip negara hukum adalah ...",
+    "opsi": {
+      "A": "Gunakan kontrak rahasia agar tidak memicu sengketa baru.",
+      "B": "Serahkan semua keputusan kepada kelompok warga terbesar.",
+      "C": "Hilangkan mekanisme keberatan demi kepastian proyek.",
+      "D": "Izinkan operator menetapkan aturan jika tarif lebih murah.",
+      "E": "Pertahankan keputusan publik pada pejabat berwenang dengan prosedur dan mekanisme peninjauan."
+    },
+    "kunci": "E",
+    "pembahasan": "Keputusan yang berdampak publik memerlukan kewenangan dan koreksi yang sah. Tarif murah tidak memberi operator wewenang menetapkan aturan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Setelah jadwal feri dipasang di pasar, pertanyaan di loket berkurang. Petugas belum mengukur warga yang gagal memperoleh informasi.” Simpulan paling kuat ialah ...",
+    "opsi": {
+      "A": "Petugas loket sudah tidak diperlukan.",
+      "B": "Pemasangan jadwal terbukti menjadi satu-satunya penyebab penurunan pertanyaan.",
+      "C": "Pemasangan jadwal berkaitan dengan berkurangnya pertanyaan, sementara jangkauan informasi belum diketahui.",
+      "D": "Semua warga kini memahami jadwal feri.",
+      "E": "Warga yang gagal memperoleh informasi pasti bertambah."
+    },
+    "kunci": "C",
+    "pembahasan": "Teks hanya memberi perubahan jumlah pertanyaan dan keterbatasan data. Hubungan itu belum membuktikan sebab tunggal."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Setiap penumpang harap menyiapkan identitas sebelum memasuki kapal dan tiket dipindai di gerbang.” Revisi manakah yang paling jelas?",
+    "opsi": {
+      "A": "Semua penumpang harus sudah memasuki kapal saat pemindaian tiket di gerbang.",
+      "B": "Penumpang bersiap sebelum memasuki kapal dan dipindai tiket di gerbang.",
+      "C": "Harap dipersiapkan tanda pengenal oleh setiap penumpang dan tiket yang masuk.",
+      "D": "Sebelum naik kapal, siapkan identitas dan pindai tiket di gerbang.",
+      "E": "Identitas serta tiket dipersiapkan untuk memasuki dan memindai kapal."
+    },
+    "kunci": "D",
+    "pembahasan": "Dua verba perintah memakai subjek tersirat yang sama. Rumusan yang memakai “dipindai tiket” mengaburkan pelaku dan tindakan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Kotak pengaduan berisi 40 keluhan kebersihan. Pengelola menyebut kebersihan masalah terbesar terminal. Kotak itu diletakkan di dekat toilet.” Bukti apa yang paling berguna untuk menguji klaim pengelola?",
+    "opsi": {
+      "A": "Daftar nama semua petugas kebersihan.",
+      "B": "Foto kotak pengaduan di dekat toilet.",
+      "C": "Keterangan bahwa kotak selalu dikunci.",
+      "D": "Jumlah gulungan tisu yang dibeli terminal bulan lalu.",
+      "E": "Keluhan menurut jenis dari saluran yang menjangkau pengguna di beberapa area."
+    },
+    "kunci": "E",
+    "pembahasan": "Saluran pembanding menguji bias lokasi karena keluhan dekat toilet mungkin berfokus pada kebersihan. Pembelian tisu hanya menggambarkan satu aspek."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Penumpang diminta datang lebih awal. ___, pemeriksaan bagasi akan dilakukan sebelum pemeriksaan tiket sehingga antrean pertama terbentuk di pintu masuk.” Penghubung mana yang sesuai untuk menambahkan rincian prosedur?",
+    "opsi": {
+      "A": "Sebaliknya",
+      "B": "Oleh sebab itu",
+      "C": "Selain itu",
+      "D": "Sebagai gantinya",
+      "E": "Meskipun demikian"
+    },
+    "kunci": "C",
+    "pembahasan": "Rincian pemeriksaan menambah informasi pada imbauan awal. “Oleh sebab itu” akan mengesankan bahwa imbauan menyebabkan pemeriksaan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Rute tambahan dibuka tiga bulan sebagai uji coba. Jumlah penumpang naik, tetapi biaya operasi per orang juga naik karena kapal kembali kosong.” Judul yang tepat adalah ...",
+    "opsi": {
+      "A": "Uji Coba Rute Menambah Penumpang dan Biaya per Orang",
+      "B": "Kapal Kosong Membuat Jumlah Penumpang Turun",
+      "C": "Rute Baru Terbukti Gagal Menarik Penumpang",
+      "D": "Operator Hentikan Rute karena Biaya Melonjak",
+      "E": "Penumpang Baru Menutup Biaya Uji Coba Rute"
+    },
+    "kunci": "A",
+    "pembahasan": "Judul merangkum dua hasil yang ditunjukkan. Kenaikan biaya belum membuktikan bahwa operator menghentikan uji coba."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Loket malam ditutup. Akibatnya, warga pulau kecil harus membeli tiket daring, meski sinyal internet di banyak desa mereka lemah.” Kalimat lanjutan mana yang paling logis?",
+    "opsi": {
+      "A": "Oleh sebab itu, layanan tiket dapat dihentikan ketika sinyal melemah.",
+      "B": "Layanan pemesanan melalui petugas desa dapat membantu warga dengan koneksi terbatas.",
+      "C": "Di samping itu, bangunan loket dicat ulang pada siang hari.",
+      "D": "Karena itu, pembelian daring pasti lebih terjangkau bagi seluruh warga.",
+      "E": "Maka, keterbatasan sinyal tidak berhubungan dengan penutupan loket."
+    },
+    "kunci": "B",
+    "pembahasan": "Pemesanan berbantuan menanggapi hambatan yang dibangun paragraf. Klaim seluruh warga lebih terjangkau bertentangan dengan informasi sinyal."
+  }
+]

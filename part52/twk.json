@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pasar grosir ingin mewajibkan label asal tunggal agar pembeli melihat produk sebagai hasil Indonesia. Produk dirakit dari bahan tiga provinsi. Pilihan yang memperkuat kebangsaan ialah ...",
+    "opsi": {
+      "A": "Promosikan produk bersama dan cantumkan proses serta sumbangan tiap daerah.",
+      "B": "Gunakan asal provinsi tempat produk dijual untuk semua barang.",
+      "C": "Gunakan label asal hanya untuk pemasok terbesar.",
+      "D": "Hapus informasi asal agar tak ada perbedaan identitas.",
+      "E": "Buat tiga merek yang saling menyangkal peran daerah lain."
+    },
+    "kunci": "A",
+    "pembahasan": "Identitas bersama sejalan dengan keterbukaan tentang rantai produksi. Label provinsi penjual berpotensi mengaburkan asal dan kontribusi."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pangan dari satu daerah ditolak pembeli setelah kabar mutu buruk tersebar dari satu pengiriman. Sikap nasionalisme yang adil ialah ...",
+    "opsi": {
+      "A": "Larang semua barang dari daerah itu sampai citra pulih.",
+      "B": "Periksa kiriman per lot dan gunakan kriteria mutu yang sama bagi semua daerah.",
+      "C": "Terima lot bermasalah agar solidaritas terjaga.",
+      "D": "Tutup informasi mutu supaya daerah tidak dirugikan.",
+      "E": "Dahulukan produk daerah lain tanpa uji mutu."
+    },
+    "kunci": "B",
+    "pembahasan": "Pemeriksaan lot melindungi pembeli tanpa menggeneralisasi satu kasus. Menerima barang bermasalah mengorbankan standar bersama."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Koperasi perdagangan hanya memakai platform yang lancar di kota, sementara petani pulau kecil sulit memasukkan harga. Kebijakan yang memperkuat partisipasi nasional ialah ...",
+    "opsi": {
+      "A": "Khususkan pasar digital bagi pedagang kota.",
+      "B": "Pisahkan harga petani pulau dalam daftar tersendiri dan larang pembeli melihatnya.",
+      "C": "Beri subsidi tampilan kepada pedagang yang sudah mahir.",
+      "D": "Wajibkan semua pemasok membeli perangkat mahal.",
+      "E": "Sediakan jalur input alternatif yang terhubung ke sistem harga yang sama."
+    },
+    "kunci": "E",
+    "pembahasan": "Jalur alternatif memperluas partisipasi tanpa memecah informasi pasar. Pemisahan yang tidak terlihat pembeli tetap membatasi akses."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pameran kuliner ingin memakai citra satu daerah untuk beras hasil seleksi beberapa komunitas. Penyajian paling mencerminkan bangga sebagai bangsa ialah ...",
+    "opsi": {
+      "A": "Tampilkan varietas sebagai hasil satu daerah yang lebih dikenal.",
+      "B": "Pakai hanya foto pemasok dengan nilai penjualan terbesar.",
+      "C": "Hilangkan cerita proses agar citra daerah tidak bersaing.",
+      "D": "Tulis semua varietas identik agar pengunjung mudah mengingat.",
+      "E": "Ceritakan kolaborasi pemulia, petani, dan komunitas pemelihara varietas dengan atribusi jelas."
+    },
+    "kunci": "E",
+    "pembahasan": "Atribusi menjelaskan bahwa kemampuan nasional tumbuh dari berbagai pelaku. Menonjolkan penjualan terbesar mengaburkan kontribusi yang berbeda."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Daerah pemasok sayur ingin menahan semua kiriman karena harga lokal naik satu hari. Data menunjukkan stok tetangga sangat rendah dan stok lokal esok hari pulih. Kebijakan solidaritas ialah ...",
+    "opsi": {
+      "A": "Tentukan kiriman berdasarkan kesamaan budaya daerah penerima.",
+      "B": "Kirim seluruh stok tanpa menjamin kebutuhan lokal.",
+      "C": "Koordinasikan alokasi sementara berdasarkan kebutuhan serta perbarui setelah stok pulih.",
+      "D": "Hentikan semua kiriman sampai harga lokal selalu paling rendah.",
+      "E": "Perpanjang larangan jual tanpa melihat data berikutnya."
+    },
+    "kunci": "C",
+    "pembahasan": "Alokasi sementara mempertimbangkan kebutuhan lintas wilayah. Mengirim seluruh stok juga bisa mengabaikan warga pemasok."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pedagang perantau hendak terlibat menyusun aturan pasar, tetapi suara dalam forum hanya untuk pemilik lapak yang lahir di kota. Sikap yang memperkuat kebangsaan ialah ...",
+    "opsi": {
+      "A": "Tambahkan perantau hanya yang bisnisnya besar.",
+      "B": "Hentikan seluruh forum karena komposisinya diperdebatkan.",
+      "C": "Berikan partisipasi berdasarkan keterdampakan dan tanggung jawab usaha yang sama.",
+      "D": "Pertahankan kelahiran setempat sebagai bukti kepedulian.",
+      "E": "Buka forum khusus perantau tanpa hubungan dengan forum keputusan."
+    },
+    "kunci": "C",
+    "pembahasan": "Hak terlibat berhubungan dengan dampak aturan dan kontribusi, bukan tempat lahir. Forum terpisah tanpa pengaruh belum memberi partisipasi bermakna."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Timbangan pasar membaca lebih ringan pada beban tertentu. Pengelola meminta petugas memperbaiki tanpa mengabari pedagang yang telah dirugikan. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Sembunyikan hasil pemeriksaan agar pengelola tidak malu.",
+      "B": "Perkirakan kerugian tanpa memeriksa transaksi.",
+      "C": "Kalibrasi diam-diam agar masalah cepat berakhir.",
+      "D": "Ganti semua data dengan taksiran yang menguntungkan satu pihak.",
+      "E": "Hentikan penggunaan, catat rentang kesalahan, dan jalankan pemberitahuan serta koreksi yang dapat diperiksa."
+    },
+    "kunci": "E",
+    "pembahasan": "Koreksi perlu memperbaiki alat dan menangani transaksi terdampak. Kalibrasi saja meninggalkan kerugian yang belum ditinjau."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pendataan harga acuan melewatkan kios tutup akibat banjir. Angka rata-rata toko buka dipakai untuk menyatakan semua harga normal. Apa langkah berintegritas?",
+    "opsi": {
+      "A": "Isikan harga rata-rata toko buka untuk semua kios tutup.",
+      "B": "Naikkan angka agar laporan terkesan waspada.",
+      "C": "Keluarkan kawasan banjir dari setiap laporan berikutnya.",
+      "D": "Nyatakan cakupan toko buka dan cari informasi akses serta harga di kawasan terdampak.",
+      "E": "Terbitkan simpulan tanpa keterangan karena perhitungan benar."
+    },
+    "kunci": "D",
+    "pembahasan": "Rata-rata yang tepat bisa tetap menyesatkan bila cakupan terbatas. Imputasi rata-rata menyamarkan hilangnya informasi kawasan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pedagang mengajak pejabat pasar makan saat izin perpanjangan sedang diperiksa. Perjanjian mengatakan makan dapat diberikan setelah izin keluar. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Tolak tawaran terkait proses izin dan catat sesuai ketentuan pelaporan.",
+      "B": "Terima bila pejabat membalas jamuan dengan jumlah sama.",
+      "C": "Terima setelah izin ditandatangani karena pemeriksaan sudah berakhir.",
+      "D": "Izinkan semua pemohon memberi jamuan agar kesempatan sama.",
+      "E": "Minta undangan dialihkan kepada anggota keluarga."
+    },
+    "kunci": "A",
+    "pembahasan": "Waktu pemberian tidak memutus kaitan dengan izin. Kesempatan memberi jamuan yang sama masih mengaburkan batas layanan dan imbalan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Kontrak bongkar muat menghitung perjalanan pulang kosong sebagai layanan jika ada bukti jadwal. Satu tagihan menggunakan bukti yang sama dua kali. Tindakan terbaik ialah ...",
+    "opsi": {
+      "A": "Hapus bukti ganda dari arsip lalu bayar satu item.",
+      "B": "Kurangi tagihan lain tanpa menjelaskan dasar koreksi.",
+      "C": "Pisahkan item sah, tahan duplikasi, dan minta koreksi tercatat sebelum pembayaran.",
+      "D": "Bayar semua agar upah pekerja tidak tertunda.",
+      "E": "Tolak seluruh tagihan permanen tanpa menyediakan koreksi."
+    },
+    "kunci": "C",
+    "pembahasan": "Memisahkan item menjaga pembayaran sah sambil menangani klaim ganda. Menghapus bukti menghilangkan penelusuran atas koreksi."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Iklan pasar menyebut 70% produk bebas plastik, tetapi angka hanya untuk kios yang mendaftar program. Perbaikan yang jujur ialah ...",
+    "opsi": {
+      "A": "Hapus informasi cakupan dari seluruh arsip.",
+      "B": "Ganti satuan persen menjadi kata “seluruh”.",
+      "C": "Ubah angka menjadi perkiraan 80% agar menarik produsen.",
+      "D": "Gunakan angka itu untuk seluruh pasar karena program resmi.",
+      "E": "Sebut kelompok kios program sebagai cakupan dan verifikasi sebelum menggeneralisasi."
+    },
+    "kunci": "E",
+    "pembahasan": "Pembatasan cakupan menjaga arti angka. Status resmi program tidak membuat kios pesertanya mewakili seluruh pasar."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Asisten menilai kelayakan calon kios dan menyadari ada lampiran tarif yang ia unggah terbalik. Peserta sudah mengirim dokumen. Langkah berintegritas ialah ...",
+    "opsi": {
+      "A": "Beritahu hanya peserta yang lebih dulu bertanya.",
+      "B": "Pertahankan lampiran keliru agar tidak tampak salah.",
+      "C": "Umumkan koreksi kepada semua peserta dan sesuaikan kesempatan perbaikan menurut prosedur.",
+      "D": "Perbaiki tanpa mencatat waktu atau perubahan.",
+      "E": "Berikan kios langsung kepada peserta yang kebetulan tahu tarif benar."
+    },
+    "kunci": "C",
+    "pembahasan": "Pemberitahuan yang sama mengurangi kerugian akibat informasi keliru. Koreksi diam-diam tidak memberi kesempatan sebanding."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Kegagalan pendingin di pasar menimbulkan risiko pangan dan antrean. Kontribusi bela negara dari relawan ialah ...",
+    "opsi": {
+      "A": "Unggah nama pembeli terakhir untuk diawasi warga.",
+      "B": "Jual cepat stok yang terdampak sebelum suhu naik lagi.",
+      "C": "Bantu petugas memberi penanda area berisiko dan memberi informasi distribusi yang telah dikonfirmasi.",
+      "D": "Pindahkan bahan ke kios mana pun tanpa pencatatan.",
+      "E": "Tutup seluruh pasar meski tidak berwenang."
+    },
+    "kunci": "C",
+    "pembahasan": "Dukungan informasi mencegah risiko sambil menjaga arus barang yang aman. Pemindahan tanpa catatan mengganggu penelusuran."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Rumor kelangkaan gula memicu pembelian panik. Pengawas pasar belum selesai memeriksa stok. Sikap yang memperkuat ketahanan ialah ...",
+    "opsi": {
+      "A": "Sebarkan nama pemasok yang diduga menahan barang.",
+      "B": "Minta pembaruan terverifikasi, sampaikan ketidakpastian, dan bantu sebarkan jadwal distribusi resmi.",
+      "C": "Pastikan kepada warga bahwa stok tidak akan pernah habis.",
+      "D": "Sebarkan foto gudang lama sebagai bukti stok melimpah.",
+      "E": "Anjurkan semua warga membeli sebanyak mungkin."
+    },
+    "kunci": "B",
+    "pembahasan": "Informasi terverifikasi dan jujur menjaga keputusan warga. Foto lama tidak membuktikan persediaan saat ini."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Latihan kebakaran pasar menemukan kios malam sering terkunci dari dalam sehingga petugas kesulitan memberi peringatan. Tindak lanjut tepat ialah ...",
+    "opsi": {
+      "A": "Berikan satu kunci kepada pengunjung tetap.",
+      "B": "Larang semua pedagang malam tanpa menguji solusi.",
+      "C": "Uji cara peringatan malam dan jalur keluar bersama pedagang serta petugas.",
+      "D": "Andalkan teriakan di satu pintu tanpa simulasi lagi.",
+      "E": "Tambahkan pengumuman hanya saat pasar siang."
+    },
+    "kunci": "C",
+    "pembahasan": "Uji malam menilai kondisi yang menimbulkan kegagalan. Pengumuman siang tidak menjangkau risiko pada jam berbeda."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Longsor membuat jembatan menuju pasar rusak. Sopir menyarankan memakai jalur lama yang belum diperiksa. Tindakan warga yang menjaga keselamatan bersama ialah ...",
+    "opsi": {
+      "A": "Arahkan truk pertama sebagai uji kelayakan.",
+      "B": "Gunakan jalan lama hanya untuk kendaraan yang paling berat.",
+      "C": "Geser sendiri rambu yang dipasang petugas.",
+      "D": "Laporkan usulan dengan kondisi jalur dan ikuti pengalihan setelah diverifikasi petugas.",
+      "E": "Biarkan pedagang merahasiakan jalur alternatif dari petugas."
+    },
+    "kunci": "D",
+    "pembahasan": "Verifikasi mendahului penggunaan karena jalur belum dinilai. Menjadikan truk pertama sebagai uji menempatkan orang pada bahaya."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Ketika sistem pasar gagal, data pembayaran tunai dicatat manual. Pedagang ingin mengunggah daftar lengkap pembeli sebagai cadangan. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Tunda semua transaksi hingga sistem pulih.",
+      "B": "Unggah daftar lengkap lewat grup terbuka.",
+      "C": "Serahkan seluruh catatan ke satu pedagang tanpa otorisasi.",
+      "D": "Gunakan pencatatan cadangan yang disetujui dan batasi data sesuai kebutuhan rekonsiliasi.",
+      "E": "Hapus catatan tunai setelah jaringan kembali tanpa mengecek pembayaran."
+    },
+    "kunci": "D",
+    "pembahasan": "Cadangan dapat menjaga arus ekonomi tanpa memublikasikan data. Menghapus catatan sebelum rekonsiliasi berpotensi menimbulkan tagihan ganda."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Pekerja pasar melihat saluran air tersumbat sebelum hujan besar. Ia tak berwenang menutup zona. Tindakan bela negara paling tepat adalah ...",
+    "opsi": {
+      "A": "Buka penutup saluran di tengah lalu lintas tanpa pengamanan.",
+      "B": "Sebarkan tuduhan terhadap kios terdekat.",
+      "C": "Hentikan semua kegiatan pasar seorang diri.",
+      "D": "Laporkan lokasi dan tingkat hambatan, beri tahu pengelola, dan bantu mengarahkan warga sesuai instruksi.",
+      "E": "Tunggu genangan memasuki kios sebelum bertindak."
+    },
+    "kunci": "D",
+    "pembahasan": "Laporan dini memungkinkan mitigasi bahkan tanpa kewenangan menutup. Membuka saluran tanpa pengamanan dapat menambah bahaya."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pedagang kecil menolak opsi penataan karena akses bongkar barang akan lebih mahal. Dalam musyawarah sesuai Pancasila, panitia sebaiknya ...",
+    "opsi": {
+      "A": "Telaah dampak biaya bersama pedagang dan rumuskan perubahan yang dapat dijelaskan.",
+      "B": "Lanjutkan karena mayoritas pembeli menyukai tata letak baru.",
+      "C": "Berikan keputusan kepada kontraktor karena ia membuat denah.",
+      "D": "Tunda penataan sampai semua pihak menyetujui setiap rincian.",
+      "E": "Undi keberatan mana yang perlu didengar."
+    },
+    "kunci": "A",
+    "pembahasan": "Pertimbangan atas dampak memberi ruang perbaikan yang beralasan. Dukungan mayoritas pembeli belum menyelesaikan beban nyata pedagang."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Petugas menyita barang tanpa memberi dasar atau tanda terima. Langkah yang mencerminkan prinsip negara hukum adalah ...",
+    "opsi": {
+      "A": "Hapus pemeriksaan barang dari semua pasar.",
+      "B": "Pertahankan penyitaan setelah pelaku setuju lisan.",
+      "C": "Simpan barang hingga pemilik berhenti mengadu.",
+      "D": "Publikasikan nama pemilik sebagai pengganti tanda terima.",
+      "E": "Gunakan kewenangan yang jelas, jelaskan alasan, dan sediakan catatan serta jalan koreksi."
+    },
+    "kunci": "E",
+    "pembahasan": "Alasan dan dokumentasi memungkinkan keputusan diperiksa. Persetujuan lisan belum menggantikan dasar kewenangan dan prosedur."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pemasok melintasi dua daerah yang memakai ukuran kelayakan komoditas berbeda. Solusi yang sesuai NKRI adalah ...",
+    "opsi": {
+      "A": "Hapus pemeriksaan agar komoditas bebas masuk.",
+      "B": "Padukan standar inti yang saling diakui dan sesuaikan teknis pemeriksaan setempat.",
+      "C": "Wajibkan alat identik meski hasil uji yang setara tersedia.",
+      "D": "Minta setiap pengiriman mulai sertifikasi dari awal pada setiap batas.",
+      "E": "Serahkan definisi kelayakan kepada perusahaan angkutan."
+    },
+    "kunci": "B",
+    "pembahasan": "Kesatuan standar mendukung distribusi sambil mempertahankan pelaksanaan daerah. Alat seragam tidak diperlukan bila hasil setara."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pasar kuliner ingin menyajikan menu beberapa komunitas dan memastikan pengunjung memahami bahan yang penting bagi keyakinannya. Penerapan Bhinneka Tunggal Ika ialah ...",
+    "opsi": {
+      "A": "Jaga ragam menu dan tampilkan informasi bahan serta proses secara jelas.",
+      "B": "Hapus semua menu yang tidak dipilih kelompok terbesar.",
+      "C": "Izinkan pembeli menebak bahan dari nama daerah.",
+      "D": "Pisahkan akses pengunjung berdasarkan keyakinan.",
+      "E": "Gunakan satu nama bahan untuk seluruh hidangan yang berbeda."
+    },
+    "kunci": "A",
+    "pembahasan": "Informasi yang jelas memungkinkan beragam warga berpartisipasi tanpa menghapus pilihan. Pemisahan pengunjung menghambat ruang bersama."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Hanya satu blok pasar dapat dijangkau pengguna kursi roda. Pembaruan fisik perlu dimulai dari mana menurut keadilan sosial?",
+    "opsi": {
+      "A": "Blok yang paling baru agar hasil cepat terlihat.",
+      "B": "Lorong paling murah dicat ulang meski tidak mengubah akses.",
+      "C": "Blok milik pedagang dengan kontribusi sewa terbesar.",
+      "D": "Jalur yang menutup hambatan akses terbesar berdasarkan penggunaan dan temuan audit.",
+      "E": "Setiap blok mendapat dana nominal sama jauh di bawah kebutuhan perbaikan."
+    },
+    "kunci": "D",
+    "pembahasan": "Keadilan memerlukan perbaikan hambatan yang nyata. Pembagian nominal yang terlalu kecil bisa gagal menghasilkan akses."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pemerintah daerah berdiskusi tentang biaya pemeriksaan lintas batas. Pengumuman menyebut biaya final tetapi peraturannya belum terbit. Langkah sesuai prinsip negara hukum ialah ...",
+    "opsi": {
+      "A": "Tentukan tarif berbeda secara lisan bagi setiap pemasok.",
+      "B": "Bedakan usulan dari ketentuan berlaku dan pungut hanya dengan dasar yang sah.",
+      "C": "Pungut biaya sementara karena semua sudah mendengar pengumuman.",
+      "D": "Umumkan tarif setelah barang diserahkan tanpa hak koreksi.",
+      "E": "Alihkan seluruh pungutan kepada pengelola swasta tanpa aturan."
+    },
+    "kunci": "B",
+    "pembahasan": "Pungutan perlu dasar yang dapat diperiksa. Pengumuman kebijakan usulan tidak dengan sendirinya mengubah kewajiban pemasok."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Sejak pasar membuka pintu timur, pejalan kaki bertambah. Pada minggu yang sama, jalan utama ditutup untuk kendaraan.” Simpulan tepat ialah ...",
+    "opsi": {
+      "A": "Jumlah kendaraan di pasar bertambah akibat pintu timur.",
+      "B": "Penutupan jalan sama sekali tidak berpengaruh.",
+      "C": "Pintu timur akan selalu menambah pengunjung.",
+      "D": "Pintu timur menyebabkan seluruh pertambahan pejalan kaki.",
+      "E": "Pertambahan terlihat, tetapi pengaruh masing-masing perubahan belum dapat dipisahkan."
+    },
+    "kunci": "E",
+    "pembahasan": "Dua perubahan bertepatan sehingga pengaruhnya belum terpisah. Klaim sebab tunggal melampaui bukti."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Barang segar segera dipindahkan ke ruang dingin. ___, pakaian dan alat rumah tangga disimpan di gudang kering.” Penghubung yang menandai dua prosedur sejajar ialah ...",
+    "opsi": {
+      "A": "Sementara itu",
+      "B": "Bahkan",
+      "C": "Dengan demikian",
+      "D": "Karena itu",
+      "E": "Sebagai akibatnya"
+    },
+    "kunci": "A",
+    "pembahasan": "Penghubung itu memisahkan perlakuan bagi jenis barang berbeda. “Karena itu” memberi hubungan sebab yang tidak didukung."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Sejumlah kios menggunakan kemasan ulang. Pengelola menyatakan sampah pasar telah turun setengahnya.” Bukti yang paling tepat untuk menilai klaim ialah ...",
+    "opsi": {
+      "A": "Jumlah pengunjung yang memahami warna tempat sampah.",
+      "B": "Daftar kios yang membeli kemasan dari luar daerah.",
+      "C": "Ukuran tulisan kampanye kemasan ulang.",
+      "D": "Bobot sampah pasar sebelum dan sesudah dalam periode yang sebanding.",
+      "E": "Foto satu kios sebelum dibersihkan."
+    },
+    "kunci": "D",
+    "pembahasan": "Klaim menyangkut kuantitas sampah total sehingga perlu pengukuran sebanding. Daftar kios hanya menunjukkan kegiatan tertentu."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Penjual harus mengisi formulir permohonan dan diserahkan kepada pengelola.” Revisi paling efektif ialah ...",
+    "opsi": {
+      "A": "Penjual agar mengisi dan diserahkan formulir itu kepada pengelola.",
+      "B": "Penjual harus mengisi formulir permohonan dan menyerahkannya kepada pengelola.",
+      "C": "Formulir mengisi penjual dan menyerahkan kepada pengelola.",
+      "D": "Penjual menerima formulir yang menyerahkan dirinya kepada pengelola.",
+      "E": "Pengelola harus mengisi penjual sebelum formulir diserahkan."
+    },
+    "kunci": "B",
+    "pembahasan": "Verba aktif sejajar berbagi pelaku yang sama. Bentuk “diserahkan” pada rangkaian semula mengalihkan fokus tanpa subjek jelas."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Biaya pemeriksaan turun, tetapi pedagang kecil belum merasakan manfaat karena antrean truk justru lebih lama.” Judul yang paling mewakili paragraf ialah ...",
+    "opsi": {
+      "A": "Tarif Pemeriksaan Turun, Antrean Masih Membebani Pedagang Kecil",
+      "B": "Semua Pedagang Berhemat karena Tarif Turun",
+      "C": "Turunnya Tarif Membuktikan Tidak Ada Masalah",
+      "D": "Antrean Lancar Setelah Pemeriksaan Dipangkas",
+      "E": "Pedagang Kecil Berhenti Membayar Pemeriksaan"
+    },
+    "kunci": "A",
+    "pembahasan": "Judul mencakup perubahan tarif dan hambatan yang tersisa. Klaim semua pedagang berhemat bertentangan dengan paragraf."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Sebagian barang dijual dengan sistem titip, yakni pemasok tetap menjadi pemilik sampai barang laku.” Fungsi bagian setelah “yakni” ialah ...",
+    "opsi": {
+      "A": "Menyampaikan pengecualian untuk pemasok besar.",
+      "B": "Menjelaskan ciri yang dimaksud dari sistem titip.",
+      "C": "Menyatakan alasan semua barang harus dititipkan.",
+      "D": "Membandingkan dua sistem penjualan yang berlawanan.",
+      "E": "Membantah bahwa sistem titip ada di pasar."
+    },
+    "kunci": "B",
+    "pembahasan": "Bagian itu mendefinisikan sistem lewat status kepemilikan. Tidak ada pernyataan kausal atau perbandingan sistem."
+  }
+]

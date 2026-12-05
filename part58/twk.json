@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Aplikasi layanan warga perantau memakai bahasa Indonesia formal dan hanya memberi bantuan video untuk pemohon berinternet cepat. Kebijakan yang memperkuat kebangsaan ialah ...",
+    "opsi": {
+      "A": "Ubah seluruh proses menjadi video agar standar layanan sama.",
+      "B": "Ganti istilah formal tanpa membuka cara akses selain video.",
+      "C": "Buat versi yang menghasilkan status berbeda bagi pengguna koneksi lemah.",
+      "D": "Sediakan bantuan hanya pada daerah dengan jumlah pemohon terbanyak.",
+      "E": "Sediakan petunjuk Indonesia sederhana dan bantuan rendah bandwidth dengan hasil layanan setara."
+    },
+    "kunci": "E",
+    "pembahasan": "Kemudahan lintas wilayah perlu bahasa dan kanal yang dapat dipakai. Menyederhanakan istilah saja tidak mengatasi hambatan koneksi."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pemerintah menamai layanan kepulauan sesuai nama pusat data. Warga di pulau kecil mengusulkan identitas bersama yang menjelaskan jejaring petugas lokal. Respons nasionalisme ialah ...",
+    "opsi": {
+      "A": "Pertahankan pusat data sebagai satu-satunya pelaksana yang disebut.",
+      "B": "Gunakan identitas yang mudah dikenali bersama dan jelaskan peran petugas berbagai pulau.",
+      "C": "Beri merek berbeda di tiap pulau dan putus rujukan layanan.",
+      "D": "Pakai nama yang paling dikenal wisatawan meski membingungkan warga.",
+      "E": "Sebut jumlah pulau tanpa menjelaskan kontribusi mereka."
+    },
+    "kunci": "B",
+    "pembahasan": "Identitas bersama dapat menampung kerja lokal. Jumlah pulau saja tidak menjelaskan bahwa mereka turut membentuk layanan."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Aplikasi penghubung pembeli hasil panen memakai daftar produk dari ibu kota. Petani rempah daerah tak dapat memasukkan jenis lokal karena tidak ada kategori yang cocok. Perbaikan kebangsaan ialah ...",
+    "opsi": {
+      "A": "Minta petani menuliskan semua rempah sebagai jenis yang paling laris.",
+      "B": "Perluas taksonomi melalui konsultasi lintas daerah dan jaga kategori yang bisa dicari secara nasional.",
+      "C": "Sembunyikan produk yang belum dikenal pengguna kota.",
+      "D": "Izinkan penambahan nama hanya dari penyedia modal terbesar.",
+      "E": "Buat situs terpisah bagi tiap jenis tanpa pencarian bersama."
+    },
+    "kunci": "B",
+    "pembahasan": "Kategori yang inklusif membuat kemampuan daerah terlihat dalam pasar bersama. Nama produk paling laris dapat menyesatkan sifat komoditas."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Sistem skor dukungan layanan mengukur jumlah permintaan daring. Wilayah perbatasan memiliki permintaan sedikit karena titik jaringan terbatas. Rancangan yang menunjukkan solidaritas nasional adalah ...",
+    "opsi": {
+      "A": "Tunggu wilayah yang minim jaringan meningkatkan permintaan daring.",
+      "B": "Gabungkan data permintaan dan ukuran hambatan akses saat menentukan dukungan.",
+      "C": "Alokasikan hanya pada daerah terjauh tanpa memeriksa kebutuhan.",
+      "D": "Bagi dana merata meski kebutuhan perangkat berbeda.",
+      "E": "Pakai angka permintaan saja karena itu paling objektif."
+    },
+    "kunci": "B",
+    "pembahasan": "Permintaan teramati juga dipengaruhi hambatan. Distribusi rata mengabaikan variasi kebutuhan, sementara data gabungan memperlihatkan keterbatasannya."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Seorang pejabat ingin menolak perangkat lunak karya tim daerah karena belum pernah diikutkan pameran nasional, walau lolos penilaian fungsi. Sikap kebanggaan yang tepat ialah ...",
+    "opsi": {
+      "A": "Pilih produk yang tampilannya paling serupa aplikasi pusat.",
+      "B": "Batalkan uji agar penilaian mengikuti popularitas pengguna.",
+      "C": "Dahulukan perangkat yang sudah diliput luas agar risiko kecil.",
+      "D": "Utamakan karya daerah semata karena asal timnya.",
+      "E": "Nilai hasil uji dan dukung pengembangan lintas daerah dengan kriteria mutu terbuka."
+    },
+    "kunci": "E",
+    "pembahasan": "Dukungan berbasis uji memberi ruang kemampuan dari mana pun. Memilih hanya dari asal daerah masih mengganti mutu dengan identitas."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Kampanye “Satu Layanan untuk Semua” ingin menghapus bantuan tatap muka di pulau yang sedang berganti jaringan. Pilihan terbaik untuk rasa memiliki ialah ...",
+    "opsi": {
+      "A": "Buat aturan sendiri yang tak dapat dirujuk oleh kantor lain.",
+      "B": "Arahkan pemohon pulau ke kota besar tanpa dukungan perjalanan.",
+      "C": "Tutup bantuan serentak agar semua menggunakan proses identik.",
+      "D": "Pertahankan tujuan dan standar bersama dengan bantuan tatap muka sampai akses digital setara.",
+      "E": "Tetapkan hasil layanan sementara yang lebih rendah bagi warga pulau."
+    },
+    "kunci": "D",
+    "pembahasan": "Kesatuan hasil tidak mensyaratkan satu kanal. Proses identik membuat warga yang akses digitalnya terbatas sulit menggunakan layanan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Waktu tunggu aplikasi dihitung sejak operator membuka tiket, bukan sejak warga mengajukan. Tim mengiklankan hasil sebagai “waktu tunggu warga”. Perbaikan integritas ialah ...",
+    "opsi": {
+      "A": "Pertahankan istilah karena semua tiket akhirnya dibuka.",
+      "B": "Gunakan median tanpa mengubah titik awal.",
+      "C": "Alihkan seluruh kesalahan pada pengguna yang mengirim tiket malam.",
+      "D": "Jelaskan dua definisi durasi dan hitung waktu tunggu dari pengajuan jika itu ukuran yang diklaim.",
+      "E": "Hapus tanggal pengajuan supaya dua ukuran tak terlihat."
+    },
+    "kunci": "D",
+    "pembahasan": "Klaim harus sesuai awal pengukuran. Mengubah ringkasan ke median tidak mengoreksi waktu yang hilang sebelum tiket dibuka."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Petugas memakai akun bersama untuk mengubah status permohonan yang salah. Log tidak dapat menunjukkan siapa yang mengubahnya. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Lakukan koreksi melalui akun pemohon tanpa persetujuan.",
+      "B": "Pertahankan akun bersama supaya koreksi tidak bergantung satu orang.",
+      "C": "Gunakan daftar perubahan tanpa waktu atau pelaku.",
+      "D": "Rekam koreksi dengan identitas berwenang dan gunakan akun yang dapat dipertanggungjawabkan.",
+      "E": "Hapus log lama agar laporan audit bersih."
+    },
+    "kunci": "D",
+    "pembahasan": "Atribusi dan waktu memungkinkan audit. Akun bersama dapat memudahkan giliran tetapi menghilangkan akuntabilitas perubahan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Salah kirim notifikasi menyebabkan seorang pemohon menerima alasan penolakan milik orang lain. Atasan ingin menghapus isi server dan tidak melapor. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Minta pemohon mencari sendiri pemilik notifikasi.",
+      "B": "Ubah notifikasi pihak yang salah sebagai tanda terima umum.",
+      "C": "Batasi dampak, simpan bukti secara aman, dan ikuti penanganan insiden serta pemberitahuan yang berlaku.",
+      "D": "Hapus seluruh log supaya data pribadi terlindungi.",
+      "E": "Tunggu sampai pemohon mengajukan komplain."
+    },
+    "kunci": "C",
+    "pembahasan": "Respons resmi melindungi bukti yang diperlukan untuk koreksi dan mitigasi. Menghapus seluruh log mengganggu pemeriksaan penyebab."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Vendor pengelola aplikasi menawarkan biaya perpanjangan murah apabila petugas tidak melaporkan gangguan bulanan. Sikap integritas ialah ...",
+    "opsi": {
+      "A": "Kurangi jumlah gangguan tanpa menghapus semua.",
+      "B": "Laporkan hanya gangguan yang diketahui publik.",
+      "C": "Ganti kategori gangguan menjadi fitur pemeliharaan secara otomatis.",
+      "D": "Terima karena biaya warga bisa turun.",
+      "E": "Catat gangguan sesuai fakta dan kaji usulan harga melalui mekanisme yang sah tanpa syarat menyembunyikan data."
+    },
+    "kunci": "E",
+    "pembahasan": "Pelaporan layanan dan harga perlu dasar yang independen. Penghematan tidak membenarkan manipulasi catatan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Sebelum publikasi, angka pengguna aktif melonjak karena akun pengujian masuk ke data produksi. Langkah yang tepat ialah ...",
+    "opsi": {
+      "A": "Hapus dua bulan seluruh data tanpa menelaah.",
+      "B": "Pisahkan akun pengujian dengan aturan tercatat, hitung ulang, dan jelaskan cakupan.",
+      "C": "Biarkan akun uji karena aplikasinya berfungsi saat diuji.",
+      "D": "Publikasikan angka besar dengan istilah “potensi pengguna”.",
+      "E": "Kurangi angka secara perkiraan agar mendekati bulan lalu."
+    },
+    "kunci": "B",
+    "pembahasan": "Akun uji membantu menilai aplikasi tetapi bukan pengguna aktual. Penggantian label tidak memperbaiki ketepatan indikator."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pelaksana bantuan mengetahui adik kandung mengajukan permohonan yang muncul di antreannya. Berkas lengkap dan dapat diproses. Respons yang tepat ialah ...",
+    "opsi": {
+      "A": "Minta petugas lain menandatangani setelah ia menyelesaikan penilaian.",
+      "B": "Proses tanpa mencatat hubungan karena dokumen lengkap.",
+      "C": "Tolak berkas karena familinya bekerja di instansi.",
+      "D": "Percepat agar tidak tampak menunda keluarganya.",
+      "E": "Ungkap hubungan dan alihkan pemeriksaan ke petugas lain dengan standar penilaian sama."
+    },
+    "kunci": "E",
+    "pembahasan": "Pengalihan memberi kesempatan berkas tetap dinilai dan mengelola konflik. Tanda tangan pengganti saja tidak menghilangkan pengaruh pada penilaian."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Layanan antrean daring berhenti saat warga perlu mengurus dokumen setelah bencana. Kontribusi bela negara yang tepat ialah ...",
+    "opsi": {
+      "A": "Tunda semua pengurusan meski kantor punya prosedur luring.",
+      "B": "Alihkan permohonan ke layanan berbayar yang tidak ditunjuk.",
+      "C": "Dukung antrean cadangan resmi dengan prioritas kebutuhan serta rekonsiliasi saat aplikasi pulih.",
+      "D": "Urutkan menurut siapa yang paling dahulu menyebarkan gangguan.",
+      "E": "Ambil semua dokumen warga dan simpan di telepon pribadi."
+    },
+    "kunci": "C",
+    "pembahasan": "Cadangan menjaga kontinuitas dan rekonsiliasi mencegah duplikasi. Simpan dokumen di telepon pribadi menimbulkan risiko kebocoran."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Tautan palsu menawarkan penggantian kartu identitas gratis dan meminta kode verifikasi ponsel. Tindakan warga yang mencerminkan bela negara ialah ...",
+    "opsi": {
+      "A": "Hubungi nomor tak terverifikasi untuk memberi data sementara.",
+      "B": "Teruskan tautan ke grup bersama peringatan yang samar.",
+      "C": "Kumpulkan kode tetangga agar dapat diperiksa sekaligus.",
+      "D": "Uji dengan kode sendiri supaya tahu layanan bekerja.",
+      "E": "Laporkan tautan ke saluran resmi dan arahkan warga ke prosedur resmi tanpa membagikan kode."
+    },
+    "kunci": "E",
+    "pembahasan": "Pelaporan dan rujukan mengurangi jangkauan penipuan. Meneruskan tautan tetap menambah kemungkinan orang menggunakannya."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Hujan deras memutus koneksi ruang pelayanan. Pengunjung lansia mendapat informasi pengalihan yang ditulis sangat kecil. Perbaikan kesiapsiagaan ialah ...",
+    "opsi": {
+      "A": "Minta setiap lansia mengingat jadwal lama sampai koneksi pulih.",
+      "B": "Kirim semua notifikasi lewat aplikasi yang sedang terputus.",
+      "C": "Sediakan pesan cadangan yang terbaca dan terdengar, lalu uji pemahaman pengguna.",
+      "D": "Gunakan dokumen panjang sebagai pengumuman utama.",
+      "E": "Pindahkan teks ke papan yang lebih tinggi tanpa memperbesar tulisan."
+    },
+    "kunci": "C",
+    "pembahasan": "Pesan dalam beberapa bentuk meningkatkan kemungkinan diterima. Lokasi lebih tinggi saja belum memperbaiki keterbacaan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Pusat layanan menerima kabar palsu bahwa akses kesehatan dihentikan untuk warga tanpa aplikasi. Tindakan yang menjaga ketahanan publik ialah ...",
+    "opsi": {
+      "A": "Periksa status dan sebarkan ralat yang menjelaskan kanal resmi serta alternatif akses.",
+      "B": "Beri tangkapan layar dari tahun lalu agar warga tenang.",
+      "C": "Biarkan warga membuktikan sendiri dengan datang jauh-jauh.",
+      "D": "Sebarkan identitas akun yang pertama kali diduga menyebarkan kabar.",
+      "E": "Sangkal berita tetapi jangan sebut cara masuk layanan."
+    },
+    "kunci": "A",
+    "pembahasan": "Ralat yang dapat ditindaklanjuti menjaga warga tetap bisa mengakses layanan. Penyangkalan tanpa alternatif hanya menanggapi sebagian persoalan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Komputer posko rusak setelah terkena air. Warga mengusulkan mencoloknya di rumah untuk menyalin daftar kebutuhan. Sikap bela negara yang tepat ialah ...",
+    "opsi": {
+      "A": "Gunakan salinan daftar yang tidak terverifikasi sebagai hasil final.",
+      "B": "Simpan alat tanpa mengabari pengelola hingga posko tutup.",
+      "C": "Bawa media ke mana pun asal data cepat tersebar.",
+      "D": "Laporkan kerusakan dan aktifkan cadangan resmi sambil menyerahkan alat kepada petugas berwenang.",
+      "E": "Nyalakan sebentar dengan pengawasan tetangga."
+    },
+    "kunci": "D",
+    "pembahasan": "Cadangan resmi mempertahankan layanan dan pemeriksaan yang aman. Menguji perangkat rusak sendiri dapat memperburuk kerusakan atau membuka data."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Warga enggan memberi kabar gangguan aplikasi karena formulir mewajibkan alamat rumah untuk semua jenis masalah. Penguatan kesiapsiagaan ialah ...",
+    "opsi": {
+      "A": "Sediakan pelaporan dengan data minimum sesuai kasus serta rujuk insiden penting ke petugas.",
+      "B": "Terima laporan hanya dari pengguna yang punya perangkat tertentu.",
+      "C": "Buka alamat pelapor agar warga lain dapat membuktikan kejadian.",
+      "D": "Hapus verifikasi dan tindak lanjuti semua pesan secara otomatis.",
+      "E": "Pertahankan seluruh informasi agar mudah menghubungi siapa pun."
+    },
+    "kunci": "A",
+    "pembahasan": "Data minimum menurunkan hambatan tanpa menghapus verifikasi yang perlu. Alamat rumah untuk setiap masalah tidak selalu diperlukan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Forum perubahan sistem bantuan hanya menerima masukan lewat akun terdaftar. Orang yang gagal membuat akun tak bisa menyampaikan hambatan. Sesuai Pancasila, forum perlu ...",
+    "opsi": {
+      "A": "Buka kanal masukan yang dapat digunakan calon pemohon dan timbang masukan sebelum keputusan.",
+      "B": "Tambah kuota komentar pengguna lama tanpa kanal baru.",
+      "C": "Lanjutkan forum karena pengguna terdaftar sudah cukup banyak.",
+      "D": "Catat keluhan setelah sistem ditetapkan tanpa mengulas keputusan.",
+      "E": "Minta calon pemohon mengatasi sendiri masalah masuk sistem."
+    },
+    "kunci": "A",
+    "pembahasan": "Musyawarah memberi kesempatan bermakna bagi pihak terdampak. Menambah banyak komentar dari pengguna terdaftar tidak mengatasi pengecualian."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Instansi menolak memberi kriteria penerimaan dengan alasan kode program bersifat internal. Pendekatan selaras hak konstitusional ialah ...",
+    "opsi": {
+      "A": "Rahasiakan semua karena keputusan dibuat aplikasi.",
+      "B": "Berikan alasan berbeda pada pertanyaan yang sama tanpa dasar.",
+      "C": "Jelaskan kriteria dan alasan yang dapat dibuka serta nilai informasi teknis yang dikecualikan sesuai aturan.",
+      "D": "Bagikan kriteria hanya kepada orang yang sudah diterima.",
+      "E": "Publikasikan seluruh kode dan data pemohon tanpa pemeriksaan."
+    },
+    "kunci": "C",
+    "pembahasan": "Keterbukaan kriteria mendukung pemahaman dan koreksi. Membuka seluruh data pemohon mengabaikan perlindungan yang relevan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Aplikasi sebuah kabupaten menerbitkan tanda terima yang tidak terbaca oleh kabupaten tetangga. Pilihan yang selaras NKRI ialah ...",
+    "opsi": {
+      "A": "Serahkan semua aturan akses kepada pengembang independen.",
+      "B": "Hapus tanda terima agar dokumen tidak perlu diverifikasi.",
+      "C": "Izinkan masing-masing daerah mendefinisikan status kependudukan nasional.",
+      "D": "Sepakati format pertukaran dan verifikasi bersama sambil mempertahankan pengelolaan daerah.",
+      "E": "Wajibkan pemohon kembali ke kabupaten asal untuk semua layanan."
+    },
+    "kunci": "D",
+    "pembahasan": "Kesatuan layanan mendapat manfaat dari dokumen yang dapat diverifikasi lintas daerah. Penghapusan tanda terima menghilangkan jejak permohonan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Sistem pengumuman menawarkan petunjuk audio dan teks. Komunitas meminta penjelasan bahasa lokal karena sejumlah padanan bermakna ganda. Praktik Bhinneka Tunggal Ika adalah ...",
+    "opsi": {
+      "A": "Gunakan satu terjemahan otomatis dan jangan menerima koreksi.",
+      "B": "Buat jadwal layanan khusus bagi penutur setiap bahasa.",
+      "C": "Uji padanan bersama komunitas dan pertahankan substansi instruksi yang sama pada berbagai format.",
+      "D": "Izinkan tiap bahasa menetapkan persyaratan sendiri.",
+      "E": "Larang terjemahan agar semua membaca bentuk baku saja."
+    },
+    "kunci": "C",
+    "pembahasan": "Padanan yang teruji meningkatkan pemahaman tanpa memecah ketentuan layanan. Persyaratan berbeda akan mengubah hak menurut bahasa."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Dana pengembangan hanya mencukupi satu fitur. Fitur A memperindah beranda, sedangkan B membuat formulir dapat digunakan pembaca layar. Pertimbangan keadilan sosial mendukung ...",
+    "opsi": {
+      "A": "Tunggu pengguna yang terhambat membeli alat bantu lain.",
+      "B": "Utamakan B karena menghilangkan penghalang yang saat ini menutup akses dasar.",
+      "C": "Bagikan dana sehingga kedua fitur tidak selesai.",
+      "D": "Sediakan B hanya untuk pemohon yang telah berhasil mengirim formulir.",
+      "E": "Pilih A karena beranda dilihat lebih banyak orang."
+    },
+    "kunci": "B",
+    "pembahasan": "Akses dasar yang belum tersedia memberi alasan prioritas. Jumlah pengunjung beranda tidak mengukur berat hambatan bagi orang yang tak dapat mengisi."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pemohon diblokir karena status kesalahan sistem, tanpa alasan jelas atau cara memperbaiki. Koreksi yang selaras negara hukum ialah ...",
+    "opsi": {
+      "A": "Sediakan dasar pembatasan, cara koreksi resmi, dan catatan pemeriksaan yang dapat ditinjau.",
+      "B": "Hapus semua pengamanan walau ada pembatasan yang sah.",
+      "C": "Berikan jalan pemulihan hanya melalui kenalan pengembang.",
+      "D": "Pertahankan pemblokiran karena aplikasi dinilai netral.",
+      "E": "Buka alasan setelah waktu mengajukan keberatan lewat."
+    },
+    "kunci": "A",
+    "pembahasan": "Otomasi tidak menggantikan alasan dan prosedur koreksi. Penghapusan semua pengamanan tidak diperlukan untuk memperbaiki keputusan yang keliru."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Jika dokumen asli hilang, pemohon dapat mengunggah salinan yang sudah disahkan. Jika yang tersedia hanya foto, pemohon harus memilih verifikasi tatap muka.” Seorang pemohon tidak menemukan dokumen aslinya dan hanya menyimpan foto. Tindakan apa yang disarankan teks?",
+    "opsi": {
+      "A": "Unggah foto karena dokumen asli hilang.",
+      "B": "Pilih salah satu jalur karena kehilangan dokumen membuat semua salinan berlaku.",
+      "C": "Pilih verifikasi tatap muka.",
+      "D": "Ajukan kembali dokumen asli melalui aplikasi tanpa verifikasi.",
+      "E": "Unggah foto, lalu tunggu permintaan verifikasi tatap muka."
+    },
+    "kunci": "C",
+    "pembahasan": "Hilangnya dokumen asli membuka opsi unggah hanya untuk salinan yang disahkan. Foto saja secara khusus diarahkan ke verifikasi tatap muka."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Pemohon baru mengirim ulang dokumennya setelah menerima pesan.” Jika kata baru bermakna “baru saja”, revisi yang menghilangkan ambiguitas ialah ...",
+    "opsi": {
+      "A": "Pemohon baru saja mengirim ulang dokumennya setelah menerima pesan.",
+      "B": "Pemohon yang baru mengirimkan dokumen ulang setelah menerima pesan.",
+      "C": "Setelah mengirim pesan baru, pemohon menerima ulang dokumennya.",
+      "D": "Pemohon baru tersebut mengirim ulang dokumen setelah menerima pesan.",
+      "E": "Pemohon menerima dokumen yang baru setelah mengirim pesan."
+    },
+    "kunci": "A",
+    "pembahasan": "“Baru saja” menerangkan waktu pengiriman. “Pemohon baru tersebut” justru melekatkan “baru” pada orangnya."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Survei pada pengguna aplikasi menyebut warga puas beralih ke layanan daring. Pemohon yang gagal masuk aplikasi tidak dapat menjawab.” Bukti yang paling relevan untuk menguji klaim kepuasan warga ialah ...",
+    "opsi": {
+      "A": "Rata-rata lama memakai aplikasi dari pengguna yang berhasil.",
+      "B": "Pengukuran popularitas iklan layanan digital.",
+      "C": "Jumlah staf yang membantu mengisi kuesioner di aplikasi.",
+      "D": "Tanggapan pengguna dan orang yang gagal mengakses dari beberapa kanal yang setara.",
+      "E": "Jumlah percobaan masuk pada hari dengan jaringan lancar."
+    },
+    "kunci": "D",
+    "pembahasan": "Survei awal tidak menjangkau kelompok pemohon yang mengalami kendala. Durasi sesi pengguna yang berhasil tidak mengukur kepuasan kelompok yang tertinggal."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Pesan otomatis dikirim setelah permohonan tercatat. ___, pemberitahuan persetujuan baru dikirim setelah petugas memeriksa berkas.” Penghubung yang paling tepat untuk memperhadapkan dua tahap berbeda ialah ...",
+    "opsi": {
+      "A": "Sebagai akibatnya",
+      "B": "Sementara itu",
+      "C": "Pada akhirnya",
+      "D": "Dengan demikian",
+      "E": "Karena itu"
+    },
+    "kunci": "B",
+    "pembahasan": "Dua pemberitahuan memiliki syarat berbeda. Kalimat awal tidak dinyatakan sebagai penyebab pemeriksaan atau persetujuan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Petugas kini menuntaskan lebih banyak permohonan dari perangkat seluler. Permohonan lewat komputer belum dianalisis.” Judul yang paling akurat adalah ...",
+    "opsi": {
+      "A": "Penyelesaian lewat Perangkat Seluler Naik, Jalur Komputer Belum Dikaji",
+      "B": "Permohonan lewat Komputer Turun sejak Jalur Seluler Dipromosikan",
+      "C": "Pengguna Komputer Beralih ke Seluler dan Menjadi Lebih Puas",
+      "D": "Aplikasi Mempercepat Seluruh Permohonan di Semua Perangkat",
+      "E": "Petugas Hanya Menerima Permohonan dari Perangkat Seluler"
+    },
+    "kunci": "A",
+    "pembahasan": "Judul membatasi temuan pada jalur seluler dan mengakui data komputer belum dianalisis. Kenaikan satu kanal tidak menunjukkan penurunan kanal lain."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Berkas disimpan sementara ketika jaringan terputus. Setelah koneksi pulih, petugas menyelaraskan nomor dokumen sebelum mengirimnya.” Fungsi bagian setelah “setelah koneksi pulih” ialah ...",
+    "opsi": {
+      "A": "Membandingkan petugas yang bekerja dengan koneksi cepat dan lambat.",
+      "B": "Menyatakan bahwa berkas harus dikirim sebelum diperiksa.",
+      "C": "Menjelaskan bahwa penomoran menyebabkan koneksi terputus.",
+      "D": "Menyimpulkan penyimpanan sementara tidak perlu dilakukan.",
+      "E": "Menetapkan urutan pemeriksaan nomor sebelum pengiriman pada kondisi jaringan pulih."
+    },
+    "kunci": "E",
+    "pembahasan": "Frasa waktu membuka tahap pemulihan, kemudian nomor diselaraskan dahulu. Sebab gangguan jaringan tidak dibahas."
+  }
+]

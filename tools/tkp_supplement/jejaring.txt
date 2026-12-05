@@ -1,0 +1,23 @@
+Anda menyusun peta jalur kursi roda bersama pengelola transportasi dan dua komunitas. Informasi tiap pihak berguna, tetapi cara penilaiannya berbeda.
++ Pengelola mengukur lebar trotoar, sedangkan pengguna menekankan kemiringan ramp. | Peta operator hanya mencatat jalur siang, sementara komunitas memantau hambatan malam. | Dua komunitas mencatat penghalang yang berbeda karena memakai alat bantu berbeda.
+Sepakati ukuran akses, telusuri rute bersama, dan tunjuk pemelihara data. | Keterampilan tiap pihak dipakai dan kemitraan memiliki mekanisme keberlanjutan.
+Undang semua pihak meninjau matriks data yang sudah dikompilasi. | Ada peninjauan bersama, tetapi uji lapangan dan pemilik pembaruan belum disepakati.
+Padukan data yang memiliki ukuran paling seragam dan bagikan hasilnya. | Menghasilkan peta awal, tetapi melewatkan pengalaman yang sulit diukur.
+Minta setiap pihak menerbitkan peta terpisah dengan tautan silang. | Informasi tetap tersedia, tetapi pengguna harus menyelesaikan perbedaan sendiri.
+Gunakan peta pihak yang paling mudah dihubungi dan tunda tanggapan mitra lain. | Mempercepat penerbitan tetapi mempertahankan titik buta dan mengikis kontribusi mitra.
+
+Sebuah jejaring perguruan tinggi berbagi alat uji. Salah satu kampus dapat menyediakan waktu tambahan, tetapi ingin mengetahui tata kelola biaya dan tanggung jawab kerusakan.
++ Kampus mitra juga perlu melatih teknisi baru sebelum layanan buka. | Salah satu unit belum bisa membayar sebelum akhir periode anggaran. | Jadwal peminjaman kedua lembaga bertabrakan pada masa evaluasi.
+Sepakati jadwal, pendamping, biaya, dan tanggung jawab kerusakan secara tertulis. | Kemitraan mengatur beban dan risiko secara terbuka serta menyediakan jalan evaluasi.
+Susun daftar kebutuhan kedua pihak dan agendakan rapat dengan penanggung jawab. | Masalah dipetakan, tetapi belum ada tanggung jawab operasional yang disepakati.
+Mulai dengan jadwal terbatas yang disepakati informal sebelum membahas tanggung jawab. | Ada kemajuan layanan, namun risiko sengketa tetap terbuka.
+Minta mitra menyiapkan ketentuan lengkap tanpa mengirim kebutuhan kampus sendiri. | Memberi kesempatan mitra berbicara, tetapi pembagian informasi belum timbal balik.
+Gunakan alat sewaktu tersedia dan tangguhkan semua kesepakatan sampai terjadi kendala. | Memperbesar risiko konflik dan tidak menghargai sumber daya mitra.
+
+Anda koordinator pemulihan taman kota bersama bagian kebersihan, sekolah, dan kelompok warga. Tugas mingguan sudah disepakati.
++ Sekolah sedang ujian sehingga hanya bisa mengirim satu pendamping pada dua minggu ke depan. | Kelompok warga kehilangan akses ke ruang penyimpanan alat yang sebelumnya dijanjikan. | Bagian kebersihan mendapat perubahan jam armada karena pekerjaan di wilayah lain.
+Rundingkan pengganti sementara dengan pihak terkait, catat jadwal, dan evaluasi sesudahnya. | Tujuan bersama tetap berjalan dan beban baru diterima melalui koordinasi, dengan waktu peninjauan jelas.
+Hubungi satu pihak untuk menutup kekosongan dan beri tahu pihak lain. | Menjaga layanan, tetapi mitra lain belum ikut menyepakati penyesuaian.
+Kurangi target sesuai kapasitas dan umumkan hasil baru. | Realistis dalam jangka pendek, tetapi kesempatan saling membantu belum dicoba.
+Tunda pekerjaan pihak yang terkendala tanpa menyesuaikan titik serah terima tim. | Menghormati kendala satu pihak, tetapi berpotensi mengganggu kerja pihak lain.
+Meminta pihak yang terkendala tetap memenuhi tugas tanpa mendengar perubahan situasi. | Mengabaikan kendala nyata dan memperburuk kerja sama berikutnya.

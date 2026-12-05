@@ -1,0 +1,572 @@
+[
+  {
+    "soal": "Di pusat pelatihan kerja, setiap pengaduan yang dialihkan ke provinsi harus memiliki nomor lacak. Setiap pengaduan tanpa nomor lacak dituntaskan di loket. Pengaduan K ternyata tidak dituntaskan di loket. Apa simpulan yang dapat dibenarkan?",
+    "pembahasan": "Jika K tanpa nomor lacak, K pasti selesai di loket. Karena kenyataannya tidak, K punya nomor lacak. Memiliki nomor lacak belum cukup untuk menyimpulkan pengalihan ke provinsi.",
+    "topik": "Silogisme",
+    "opsi": {
+      "A": "Setiap pengaduan bernomor lacak dilarang dituntaskan di loket.",
+      "B": "Pengaduan K dituntaskan di loket setelah diberi nomor.",
+      "C": "Pengaduan K tidak mungkin memiliki nomor lacak.",
+      "D": "Pengaduan K pasti dialihkan ke provinsi.",
+      "E": "Pengaduan K memiliki nomor lacak, tetapi tujuan pengalihannya belum diketahui."
+    },
+    "kunci": "E"
+  },
+  {
+    "soal": "Di unit perawatan taman, pengoperasian alat tanpa pendamping hanya diizinkan jika sertifikasi masih aktif. Sertifikasi petugas yang tidak lulus evaluasi dinyatakan tidak aktif. Ari memakai alat tanpa pendamping dengan izin. Apa simpulan yang pasti?",
+    "pembahasan": "Izin tanpa pendamping mengharuskan sertifikasi aktif. Gagal evaluasi akan membuat sertifikasi tidak aktif. Kedua premis menyingkirkan kegagalan evaluasi, tetapi tidak menentukan nilai Ari.",
+    "topik": "Silogisme",
+    "opsi": {
+      "A": "Ari sebenarnya bekerja dengan pendamping.",
+      "B": "Ari memperoleh nilai tertinggi pada evaluasi.",
+      "C": "Semua petugas yang lulus evaluasi memiliki sertifikasi aktif.",
+      "D": "Ari tidak termasuk petugas yang gagal pada evaluasi.",
+      "E": "Setiap petugas bersertifikasi aktif sedang memakai alat."
+    },
+    "kunci": "D"
+  },
+  {
+    "soal": "Dalam pengolahan rekaman, laporan memakai kata entri untuk satu objek yang sedang dinilai. Setiap entri yang boleh masuk rilis publik juga telah disamarkan identitasnya. Setiap entri yang telah disamarkan identitasnya juga diambil pada jam sibuk. Simpulan mana yang pasti benar?",
+    "pembahasan": "Entri yang “boleh masuk rilis publik” wajib “telah disamarkan identitasnya”. Entri dengan sifat “telah disamarkan identitasnya” wajib “diambil pada jam sibuk”. Kedua implikasi dapat dirangkai mengikuti arahnya tanpa menganggap kebalikannya berlaku.",
+    "topik": "Silogisme",
+    "opsi": {
+      "A": "Setiap entri yang diambil pada jam sibuk juga telah disamarkan identitasnya.",
+      "B": "Ada entri yang boleh masuk rilis publik dan telah disamarkan identitasnya.",
+      "C": "Setiap entri yang boleh masuk rilis publik juga diambil pada jam sibuk.",
+      "D": "Setiap entri yang diambil pada jam sibuk juga boleh masuk rilis publik.",
+      "E": "Tidak ada entri yang sekaligus boleh masuk rilis publik dan diambil pada jam sibuk."
+    },
+    "kunci": "C"
+  },
+  {
+    "soal": "Bank sampah yang mengirim daftar barang yang diterima sebelum hari setoran menerima lebih sedikit barang yang salah. Hasil tercatat di dua RW. Simpulan mana yang paling didukung bukti tersebut?",
+    "pembahasan": "Daftar yang dikirim lebih awal berpotensi mengurangi kesalahan pemilahan pada RW serupa. Jawaban mengaitkan pola hasil dengan perbedaan kondisi yang disebut dalam catatan. Catatan mendukung dugaan itu tanpa membuktikan sebab tunggal atau menjamin hasil yang sama di semua kondisi. Kesimpulan “Kesalahan turun karena bank sampah menolak jadwal setoran” melampaui atau bertentangan dengan pengamatan.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Daftar yang dikirim lebih awal berpotensi mengurangi kesalahan pemilahan pada RW serupa.",
+      "B": "Jumlah barang yang benar pasti ikut meningkat sebanyak penurunan barang salah.",
+      "C": "Daftar tersebut sudah terbukti menghilangkan kesalahan pada semua RW.",
+      "D": "Perbandingan itu belum memberi alasan untuk memilih hipotesis mana pun.",
+      "E": "Kesalahan turun karena bank sampah menolak jadwal setoran."
+    },
+    "kunci": "A"
+  },
+  {
+    "soal": "Sampel dari beberapa desa yang dipilih hanya karena internetnya stabil cenderung menyukai layanan berbasis video. Sebuah desa dengan sambungan lemah yang diperiksa belakangan lebih memilih pesan suara singkat. Dugaan apa yang paling masuk akal untuk diuji berikutnya?",
+    "pembahasan": "Cara memilih sampel membatasi keterwakilan. Kasus tambahan menunjukkan kemungkinan hubungan dengan kondisi sambungan, sehingga sampel yang beragam dapat menguji generalisasi.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Cukup menambah sampel dari desa yang sama-sama stabil.",
+      "B": "Sebagian besar semua desa pasti menyukai video.",
+      "C": "Semua desa bersambungan lemah pasti menolak video.",
+      "D": "Preferensi desa dengan internet lemah harus diabaikan.",
+      "E": "Perlu menyertakan desa dengan mutu sambungan beragam sebelum menyimpulkan preferensi seluruh wilayah."
+    },
+    "kunci": "E"
+  },
+  {
+    "soal": "Dari lima rumah kaca, semai termuda layu hanya pada dua rumah yang ventilasi atapnya terkunci saat siang. Penyiraman sama. Apa penilaian yang paling dapat dipertahankan dari catatan ini?",
+    "pembahasan": "Ventilasi yang terkunci merupakan dugaan lebih kuat daripada perbedaan penyiraman untuk gejala tersebut. Jawaban mengaitkan pola hasil dengan perbedaan kondisi yang disebut dalam catatan. Catatan mendukung dugaan itu tanpa membuktikan sebab tunggal atau menjamin hasil yang sama di semua kondisi. Kesimpulan “Semai muda layu terutama karena volume air lebih sedikit” melampaui atau bertentangan dengan pengamatan.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Ventilasi tertutup selalu menguntungkan semai muda ketika cuaca panas.",
+      "B": "Semai muda layu terutama karena volume air lebih sedikit.",
+      "C": "Ventilasi yang terkunci merupakan dugaan lebih kuat daripada perbedaan penyiraman untuk gejala tersebut.",
+      "D": "Cukup ulangi pengamatan pada kelompok pertama untuk menyatakan hasilnya berlaku pada semua kelompok.",
+      "E": "Semua rumah kaca menunjukkan kerentanan yang sama pada siang hari."
+    },
+    "kunci": "C"
+  },
+  {
+    "soal": "Suatu komoditas terjual lebih cepat saat diberi contoh pakai di empat kios. Kios yang tidak memasang contoh juga menawarkan harga lebih tinggi. Simpulan mana yang paling didukung bukti tersebut?",
+    "pembahasan": "Harga perlu dikendalikan ketika menguji apakah contoh pakai mendorong penjualan. Jawaban mempertahankan batas pembanding dalam catatan. Perubahan yang terjadi bersamaan atau kelompok yang belum terwakili tidak boleh dianggap sudah dikendalikan. Kesimpulan “Empat kios cukup untuk menyimpulkan contoh pakai menentukan seluruh penjualan” melampaui atau bertentangan dengan pengamatan.",
+    "topik": "Penalaran Induktif",
+    "opsi": {
+      "A": "Harga perlu dikendalikan ketika menguji apakah contoh pakai mendorong penjualan.",
+      "B": "Harga dapat diabaikan karena perbedaan harga terjadi hanya di kios pembanding.",
+      "C": "Kios dengan harga lebih tinggi pasti menghasilkan keuntungan total lebih besar.",
+      "D": "Perbandingan itu belum memberi alasan untuk memilih hipotesis mana pun.",
+      "E": "Empat kios cukup untuk menyimpulkan contoh pakai menentukan seluruh penjualan."
+    },
+    "kunci": "A"
+  },
+  {
+    "soal": "Enam tugas di pos peringatan banjir masing-masing perlu satu sesi. Beberapa tugas boleh berjalan bersamaan, tetapi tugas penerus baru boleh mulai pada sesi berikutnya. “Siapkan daftar” mendahului “Beri kode” dan “Kirim formulir”. “Beri kode” mendahului “Uji sampel”; “Kirim formulir” mendahului “Rekam hasil”. Selain itu “Rekam hasil” mendahului “Beri kode”. “Cocokkan daftar” menunggu “Uji sampel” dan “Rekam hasil”. Kapan “Cocokkan daftar” paling cepat dimulai?",
+    "pembahasan": "Rantai “Siapkan daftar → Kirim formulir → Rekam hasil → Beri kode → Uji sampel → Cocokkan daftar” memerlukan 6 sesi. Jadwal yang mencapainya ialah sesi 1: Siapkan daftar; sesi 2: Kirim formulir; sesi 3: Rekam hasil; sesi 4: Beri kode; sesi 5: Uji sampel; sesi 6: Cocokkan daftar.",
+    "topik": "Analitis",
+    "opsi": {
+      "A": "Sesi 5",
+      "B": "Sesi 4",
+      "C": "Sesi 3",
+      "D": "Sesi 2",
+      "E": "Sesi 6"
+    },
+    "kunci": "E"
+  },
+  {
+    "soal": "Di perpustakaan keliling, 6 modul (Laporan, Arsip, Kamera, Bahan, Catatan, Eksperimen) dijadwalkan pada slot 1–6, satu modul per slot. Modul Arsip berada di slot 3, tepat 1 slot sesudah Laporan. Modul Bahan berada di slot 6, dan Kamera harus mendahului Arsip. Berapa slot berbeda yang mungkin ditempati Kamera dalam seluruh jadwal yang sah?",
+    "pembahasan": "Laporan berada di slot 3 − 1 = 2. Slot 3 dan 6 juga sudah terisi. Sebelum slot 3, posisi yang masih tersedia untuk Kamera ialah 1. Modul lain dapat mengisi slot tersisa. Jumlahnya 1.",
+    "topik": "Analitis",
+    "opsi": {
+      "A": "5",
+      "B": "2",
+      "C": "4",
+      "D": "1",
+      "E": "3"
+    },
+    "kunci": "D"
+  },
+  {
+    "soal": "Empat petugas di unit pengawasan pelabuhan masing-masing mengisi satu peran berbeda: arsip, mutu, komunikasi, pengiriman. Wira hanya dapat mengisi arsip atau mutu; Umar hanya mutu atau komunikasi; Raka hanya arsip atau pengiriman; Nita hanya komunikasi atau pengiriman. Pada giliran ini Raka dilarang mengisi arsip. Siapa bertugas pada komunikasi?",
+    "pembahasan": "Jika Raka tidak mengisi arsip, ia mengisi pengiriman, sehingga Nita harus mengisi komunikasi.",
+    "topik": "Analitis",
+    "opsi": {
+      "A": "Wira",
+      "B": "Raka",
+      "C": "Umar",
+      "D": "Nita",
+      "E": "Belum bisa dipastikan"
+    },
+    "kunci": "C"
+  },
+  {
+    "soal": "Suatu nilai semula 6500. Nilai turun 10%, kemudian hasilnya naik 10%. Berapa nilai akhirnya?",
+    "pembahasan": "Setelah turun, nilainya 6500 × 90% = 5850. Kenaikan dikenakan pada 5850, sehingga hasil akhirnya 5850 × 110% = 6435.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "6445",
+      "B": "6500",
+      "C": "5850",
+      "D": "7150",
+      "E": "6435"
+    },
+    "kunci": "E"
+  },
+  {
+    "soal": "Berapakah hasil 44² − 24²? Gunakan tanda hasil yang tepat.",
+    "pembahasan": "Selisih kuadrat = (44 − 24)(44 + 24) = (20) × 68 = 1360.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "2512",
+      "B": "1360",
+      "C": "-1360",
+      "D": "400",
+      "E": "4624"
+    },
+    "kunci": "B"
+  },
+  {
+    "soal": "Setelah 3/5 dari suatu bilangan dikurangi dari bilangan itu, hasilnya 32. Berapa bilangan semula?",
+    "pembahasan": "Bagian tersisa ialah 2/5. Satu bagian dari 5 bernilai 32 ÷ 2 = 16. Bilangan semula 80.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "80",
+      "B": "78",
+      "C": "84",
+      "D": "32",
+      "E": "82"
+    },
+    "kunci": "A"
+  },
+  {
+    "soal": "Tentukan nilai (1 − 1/4) × 56 + (1 − 1/9) × 126.",
+    "pembahasan": "56 ÷ 4 dan 126 ÷ 9 sama-sama 14. Kurangi masing-masing hasil kali dengan 14, sehingga totalnya 56 + 126 − 28 = 154.",
+    "topik": "Berhitung",
+    "opsi": {
+      "A": "158",
+      "B": "152",
+      "C": "154",
+      "D": "182",
+      "E": "151"
+    },
+    "kunci": "C"
+  },
+  {
+    "soal": "Suku ketiga dan seterusnya mengikuti aturan tetap yang memakai dua suku sebelumnya. Tentukan suku berikutnya: 12, 6, 17, 22, 38, 59, …",
+    "pembahasan": "Jumlah dua suku sebelumnya selalu dikurangi 1, misalnya 12 + 6 − 1 = 17. Suku berikutnya 38 + 59 − 1 = 96.",
+    "topik": "Deret Angka",
+    "opsi": {
+      "A": "100",
+      "B": "94",
+      "C": "96",
+      "D": "98",
+      "E": "93"
+    },
+    "kunci": "C"
+  },
+  {
+    "soal": "Tiga operasi berulang dengan urutan yang sama. Tentukan suku yang kosong: 19, 23, 69, 68, 72, 216, 215, 219, …",
+    "pembahasan": "Siklus operasinya tambah 4, kali 3, lalu kurangi 1. Operasi pada suku terakhir adalah kali 3, maka 219 × 3 = 657.",
+    "topik": "Deret Angka",
+    "opsi": {
+      "A": "218",
+      "B": "661",
+      "C": "655",
+      "D": "657",
+      "E": "222"
+    },
+    "kunci": "D"
+  },
+  {
+    "soal": "Pada deret dengan kenaikan antarsuku yang berubah teratur, tentukan bilangan yang kosong: 5, 14, 29, 50, …, 110, 149.",
+    "pembahasan": "Selisihnya 9, 15, 21, … dan naik 6 setiap langkah. Sesudah 50 tambahkan 27 sehingga diperoleh 77. Langkah berikutnya memberi 110, cocok dengan data.",
+    "topik": "Deret Angka",
+    "opsi": {
+      "A": "77",
+      "B": "75",
+      "C": "78",
+      "D": "80",
+      "E": "79"
+    },
+    "kunci": "A"
+  },
+  {
+    "soal": "Larutan P memakai 18 mL zat terlarut dalam 54 mL larutan. Larutan Q memakai 24 mL zat terlarut dalam 56 mL larutan. Bandingkan konsentrasi P dengan Q.",
+    "pembahasan": "Sederhanakan pecahannya: P = 2/6 dan Q = 3/7. Perkalian silang memberi 14 untuk P dan 18 untuk Q. Jadi Q lebih pekat.",
+    "topik": "Perbandingan Kuantitatif",
+    "opsi": {
+      "A": "Keduanya sama pekat",
+      "B": "Q lebih pekat",
+      "C": "P lebih pekat",
+      "D": "Keduanya mengandung kurang dari 10% zat terlarut",
+      "E": "Tidak bisa dibandingkan tanpa suhu"
+    },
+    "kunci": "B"
+  },
+  {
+    "soal": "Paket P tidak mengenakan biaya awal dan berbiaya Rp13.000 per unit. Paket Q berbiaya awal Rp72.000 dan Rp9.000 per unit. Berapa unit yang membuat kedua total biaya tepat sama?",
+    "pembahasan": "Setiap unit Q lebih murah Rp4.000. Agar biaya tetap Rp72.000 tertutup tepat, diperlukan 72 ÷ 4 = 18 unit.",
+    "topik": "Perbandingan Kuantitatif",
+    "opsi": {
+      "A": "18",
+      "B": "8",
+      "C": "17",
+      "D": "15",
+      "E": "16"
+    },
+    "kunci": "A"
+  },
+  {
+    "soal": "Tim P menghasilkan 330 unit dalam 33 menit. Tim Q menghasilkan 481 unit dalam 48 menit. Bandingkan laju produksi rata-rata per menit.",
+    "pembahasan": "P menghasilkan 10 unit per menit. Pada waktu 48 menit, laju itu memberi 480 unit. Q menghasilkan 481 pada waktu yang sama. Jadi q lebih besar.",
+    "topik": "Perbandingan Kuantitatif",
+    "opsi": {
+      "A": "P dan Q sama",
+      "B": "Keduanya kurang dari satu unit per menit",
+      "C": "P lebih besar",
+      "D": "Tidak bisa ditentukan tanpa data per menit",
+      "E": "Q lebih besar"
+    },
+    "kunci": "E"
+  },
+  {
+    "soal": "Persediaan layanan konsultasi kelurahan terdiri atas 228 kotak perekat, 265 buah segel, 103 meter selang. Setiap kit seragam memerlukan 5 kotak perekat, 6 buah segel, 3 meter selang. Berapa kit lengkap paling banyak dapat dibuat?",
+    "pembahasan": "Bagi stok tiap bahan dengan kebutuhan per kit dan bulatkan ke bawah. Batas per bahan ialah 45, 44, 34 kit. Bahan pembatas ialah meter selang, jadi maksimal 34 kit.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "36",
+      "B": "44",
+      "C": "30",
+      "D": "31",
+      "E": "34"
+    },
+    "kunci": "E"
+  },
+  {
+    "soal": "Unit distribusi menjadwalkan penanganan 452 paket. Selama 4 jam pertama lajunya hanya 8 paket per jam. Pada jam-jam berikutnya sistem kembali normal dan laju naik menjadi 15 paket per jam. Berapa jam waktu total yang diperlukan?",
+    "pembahasan": "Tahap awal menyelesaikan 32 paket. Sisa 420 paket dibagi laju 15 paket/jam, perlu 28 jam. Tambahkan 4 jam awal menjadi 32 jam.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "29",
+      "B": "28",
+      "C": "32",
+      "D": "35",
+      "E": "33"
+    },
+    "kunci": "C"
+  },
+  {
+    "soal": "Pos uji menyiapkan 74 liter campuran dengan konsentrasi 40%, memakai hanya larutan 29% dan 51%, dengan volume dapat dijumlahkan. Berapa liter larutan 51% yang diperlukan?",
+    "pembahasan": "40% persis berada di tengah 29% dan 51%. Agar selisih kadar terhadap target seimbang, kedua volume harus sama, yaitu 74 ÷ 2 = 37 liter.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "74",
+      "B": "37",
+      "C": "34",
+      "D": "38",
+      "E": "35"
+    },
+    "kunci": "B"
+  },
+  {
+    "soal": "Pada layanan konsultasi kelurahan, 16 paket terdiri dari paket kecil berisi 4 unit dan paket besar berisi 5 unit. Total semua isinya 75 unit. Berapa paket besar?",
+    "pembahasan": "Andaikan semua kecil, totalnya 64. Selisih 11 unit berasal dari paket besar, yang masing-masing menambah 1 unit. Maka ada 11 ÷ 1 = 11 paket besar.",
+    "topik": "Soal Cerita",
+    "opsi": {
+      "A": "7",
+      "B": "11",
+      "C": "8",
+      "D": "10",
+      "E": "12"
+    },
+    "kunci": "B"
+  },
+  {
+    "soal": "Setiap langkah menggeser semua lingkaran satu petak secara diagonal. Lingkaran yang keluar di satu tepi masuk lewat tepi seberangnya. Setiap langkah genap, jenis kedua lingkaran juga bertukar. Dari panel 1 ke panel 2 adalah langkah pertama. Pilih panel kelima.",
+    "pembahasan": "Setiap posisi digeser satu baris ke atas dan satu kolom ke kanan. Perpindahan panel 4 ke 5 adalah langkah genap, jadi posisi bergeser dan jenis lingkaran bertukar.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "200011022",
+        "101202020",
+        "110001220",
+        "100022011"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "202101010",
+      "B": "101202020",
+      "C": "110220002",
+      "D": "011022200",
+      "E": "202020101"
+    },
+    "kunci": "B"
+  },
+  {
+    "soal": "Dua jenis pencerminan berulang bergantian pada panel berikut. Pada setiap langkah genap lingkaran hitam dan kosong saling bertukar. Langkah pertama mengubah panel 1 ke panel 2. Pilih panel keenam.",
+    "pembahasan": "Langkah ganjil memakai cermin pada diagonal kanan atas–kiri bawah dan langkah genap memakai cermin atas–bawah dengan pertukaran jenis. Perpindahan panel 5 ke panel 6 adalah langkah 5, jadi gunakan cermin pada diagonal kanan atas–kiri bawah dan biarkan jenisnya.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "000112011",
+        "120110010",
+        "020220210",
+        "000122220",
+        "110211000"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "022221000",
+      "B": "011112000",
+      "C": "010110120",
+      "D": "010011021",
+      "E": "012022020"
+    },
+    "kunci": "D"
+  },
+  {
+    "soal": "Lingkaran hitam bertambah satu pada setiap panel tanpa menghapus yang lama. Lintasannya mengikuti urutan (baris, kolom): (3,2) → (3,3) → (2,3) → (2,2) → (2,1) → (1,1) → (1,2) → (1,3). Lingkaran kosong tetap. Panel mana yang berikutnya?",
+    "pembahasan": "Urutan sudah terisi sampai baris 1, kolom 1. Tambahkan satu lingkaran hitam pada baris 1, kolom 2; lingkaran hitam sebelumnya dan lingkaran kosong tidak berubah.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "000001211",
+        "000011211",
+        "000111211",
+        "100111211"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "101111211",
+      "B": "010111211",
+      "C": "001111211",
+      "D": "110111211",
+      "E": "100111211"
+    },
+    "kunci": "D"
+  },
+  {
+    "soal": "Amati urutan panel. Lingkaran hitam bergerak dengan langkah tetap di tepi. Lingkaran kosong mengulang lintasannya sendiri. Panel mana yang berikutnya?",
+    "pembahasan": "Lingkaran hitam maju 2 petak searah jarum jam di tepi, sehingga berada di baris 3, kolom 3. Siklus lingkaran kosong ialah baris 1, kolom 2, baris 3, kolom 2, baris 2, kolom 3, sehingga posisi berikutnya baris 1, kolom 2.",
+    "figural": {
+      "layout": "sequence",
+      "panels": [
+        "120000000",
+        "001000020",
+        "000002001",
+        "020000100",
+        "100000020",
+        "001002000"
+      ]
+    },
+    "topik": "Serial Figural",
+    "opsi": {
+      "A": "000200001",
+      "B": "020000001",
+      "C": "002000001",
+      "D": "020000010",
+      "E": "200000001"
+    },
+    "kunci": "B"
+  },
+  {
+    "soal": "Panel pertama berubah menjadi panel kedua. Pilih hasil ketika perubahan yang sama diterapkan pada panel ketiga.",
+    "pembahasan": "Aturan posisi: putar 90° searah jarum jam. Setelah itu, lingkaran hitam dan kosong saling bertukar jenis.",
+    "figural": {
+      "layout": "analogy",
+      "panels": [
+        "000101221",
+        "120100220",
+        "001002010"
+      ]
+    },
+    "topik": "Analogi Figural",
+    "opsi": {
+      "A": "000200012",
+      "B": "210002000",
+      "C": "000100021",
+      "D": "002001020",
+      "E": "000002210"
+    },
+    "kunci": "A"
+  },
+  {
+    "soal": "Dari panel pertama ke panel kedua, hanya satu jenis lingkaran pada satu baris yang berubah menjadi jenis lain. Gunakan aturan yang sama pada panel ketiga. Mana hasilnya?",
+    "pembahasan": "Hanya lingkaran kosong pada baris 2 yang menjadi lingkaran hitam. Posisi dan tanda lain tetap.",
+    "figural": {
+      "layout": "analogy",
+      "panels": [
+        "110020200",
+        "110010200",
+        "011200201"
+      ]
+    },
+    "topik": "Analogi Figural",
+    "opsi": {
+      "A": "011000201",
+      "B": "022200201",
+      "C": "011200200",
+      "D": "011100201",
+      "E": "011200201"
+    },
+    "kunci": "D"
+  },
+  {
+    "soal": "Lingkaran hitam dan lingkaran kosong menjalani dua perubahan posisi berbeda. Tidak ada tanda baru atau posisi yang bertumpuk. Dari panel 1 ke 2, kenali kedua perubahan, kemudian terapkan keduanya pada panel 3.",
+    "pembahasan": "Untuk lingkaran hitam, gunakan aturan cermin pada diagonal kiri atas–kanan bawah. Untuk lingkaran kosong, gunakan aturan putar 90° searah jarum jam. Jejak tiap jenis harus tetap mengikuti perubahannya sendiri.",
+    "figural": {
+      "layout": "analogy",
+      "panels": [
+        "220011002",
+        "002012210",
+        "101212000"
+      ]
+    },
+    "topik": "Analogi Figural",
+    "opsi": {
+      "A": "121010020",
+      "B": "101212000",
+      "C": "120010120",
+      "D": "100212100",
+      "E": "000212101"
+    },
+    "kunci": "C"
+  },
+  {
+    "soal": "Lengkapi matriks dengan aturan per petak yang konsisten. Dua panel pertama pada setiap baris atau kolom menentukan panel ketiganya. Pilih panel untuk posisi kanan bawah.",
+    "pembahasan": "Aturan berlaku per baris: isi jika kedua petak terisi. Terapkan pada baris ketiga. Isi petak: baris 1, kolom 1, baris 1, kolom 3, baris 2, kolom 1.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "100111010",
+        "010010111",
+        "000010010",
+        "111000000",
+        "001011001",
+        "001000000",
+        "101100100",
+        "111101000"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "101100010",
+      "B": "010001000",
+      "C": "000000100",
+      "D": "101101000",
+      "E": "101100000"
+    },
+    "kunci": "E"
+  },
+  {
+    "soal": "Cari perubahan yang sama dari satu panel ke panel berikutnya pada setiap baris atau setiap kolom. Perubahan bisa berupa pemindahan posisi petak dan pertukaran petak isi dengan petak kosong. Pilih panel kanan bawah.",
+    "pembahasan": "Pola konsisten terdapat pada setiap baris. Terapkan putar 90° berlawanan arah jarum jam lalu tukarkan petak terisi dengan petak kosong pada panel kedua di baris ketiga.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "010101100",
+        "101011100",
+        "001101010",
+        "001000100",
+        "011111110",
+        "001000100",
+        "011000000",
+        "011011111"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "111111001",
+      "B": "110000000",
+      "C": "011011111",
+      "D": "000000110",
+      "E": "001001000"
+    },
+    "kunci": "D"
+  },
+  {
+    "soal": "Lengkapi matriks dengan aturan per petak yang konsisten. Dua panel pertama pada setiap baris atau kolom menentukan panel ketiganya. Pilih panel untuk posisi kanan bawah.",
+    "pembahasan": "Aturan berlaku per baris: isi jika petak pertama terisi dan petak kedua kosong. Terapkan pada baris ketiga. Isi petak: baris 1, kolom 1, baris 1, kolom 3, baris 3, kolom 1.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "100111000",
+        "010101111",
+        "100010000",
+        "000001011",
+        "101010111",
+        "000001000",
+        "111000100",
+        "010001001"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "101000100",
+      "B": "111000100",
+      "C": "101001100",
+      "D": "010110010",
+      "E": "001000100"
+    },
+    "kunci": "A"
+  },
+  {
+    "soal": "Cari perubahan yang sama dari satu panel ke panel berikutnya pada setiap baris atau setiap kolom. Perubahan bisa berupa pemindahan posisi petak dan pertukaran petak isi dengan petak kosong. Pilih panel kanan bawah.",
+    "pembahasan": "Pola konsisten terdapat pada setiap baris. Terapkan putar 90° berlawanan arah jarum jam dan pertahankan status petak pada panel kedua di baris ketiga.",
+    "figural": {
+      "layout": "matrix",
+      "panels": [
+        "110000110",
+        "000101101",
+        "011000011",
+        "001110010",
+        "100011010",
+        "010011100",
+        "110100010",
+        "000101110"
+      ]
+    },
+    "topik": "Matriks Figural",
+    "opsi": {
+      "A": "100010111",
+      "B": "010001011",
+      "C": "011001010",
+      "D": "011101000",
+      "E": "111010100"
+    },
+    "kunci": "B"
+  }
+]

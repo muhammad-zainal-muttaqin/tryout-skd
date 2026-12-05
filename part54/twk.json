@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Museum sains menawarkan peragaan air bersih yang dirancang nelayan dan teknisi. Proposal menghapus peran nelayan karena mereka tidak punya gelar. Penyajian yang mencerminkan kebanggaan nasional ialah ...",
+    "opsi": {
+      "A": "Labeli temuannya sebagai sepenuhnya hasil tradisi lama.",
+      "B": "Unggah hanya foto alat tanpa asal dan proses.",
+      "C": "Beri gelar kehormatan tanpa menjelaskan sumbangan nelayan.",
+      "D": "Tunjukkan pengetahuan lapangan dan pengujian teknis sebagai kontribusi yang saling melengkapi.",
+      "E": "Cantumkan teknisi saja untuk menjaga kesan ilmiah."
+    },
+    "kunci": "D",
+    "pembahasan": "Penyajian bersama mengakui sumber pengetahuan dan cara verifikasinya. Gelar kehormatan tidak menjelaskan kontribusi nyata."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pekan astronomi hendak menjembatani cerita langit setempat dengan hasil pengamatan modern. Nasionalisme inklusif tampak melalui ...",
+    "opsi": {
+      "A": "Perkenalkan asal dan makna cerita sambil membedakan fungsinya dari penjelasan berbasis observasi.",
+      "B": "Klaim semua cerita merupakan bukti pengukuran modern.",
+      "C": "Ganti nama cerita dengan satu judul generik dan hapus sumber.",
+      "D": "Tampilkan sains saja karena cerita tidak memiliki nilai kebangsaan.",
+      "E": "Bagi peserta agar tiap kelompok hanya melihat satu materi."
+    },
+    "kunci": "A",
+    "pembahasan": "Atribusi menjaga peran warisan dan pemisahan fungsi menjaga ketelitian ilmiah. Menyamakan cerita dengan bukti mengaburkan keduanya."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Jaringan pemantau hujan hanya menayangkan titik kota karena alat desa berasal dari jenis berbeda walau telah dikalibrasi. Pendekatan yang lebih menguatkan riset nasional adalah ...",
+    "opsi": {
+      "A": "Abaikan alat desa agar penyajian identik.",
+      "B": "Tampilkan semua alat tanpa memeriksa ketelitian.",
+      "C": "Ganti label desa dengan nama kota terdekat untuk semua titik.",
+      "D": "Gabungkan hasil yang memenuhi ketelitian, gunakan metadata alat, dan bantu perawatan jaringan desa.",
+      "E": "Susun peta tiap daerah tanpa skala pembanding."
+    },
+    "kunci": "D",
+    "pembahasan": "Kriteria mutu membuat banyak daerah bisa berkontribusi. Menggabungkan semua data tanpa verifikasi merusak kegunaan jaringan."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Dana lomba inovasi hendak dialokasikan menurut jumlah pengikut media sosial. Siswa dari sekolah kecil membuat alat yang lolos uji tetapi videonya jarang ditonton. Prinsip kebangsaan yang relevan ialah ...",
+    "opsi": {
+      "A": "Beri seluruh dana kepada sekolah kecil tanpa menilai karya.",
+      "B": "Undi semua karya meski tidak layak pakai.",
+      "C": "Berikan hak menilai kepada pemilik akun terbesar.",
+      "D": "Pilih jumlah penonton sebagai pengganti mutu.",
+      "E": "Nilai manfaat, bukti uji, dan peluang pengembangan dengan akses penilaian yang setara."
+    },
+    "kunci": "E",
+    "pembahasan": "Kualitas karya dan manfaat dapat diperiksa tanpa bergantung sorotan. Ukuran popularitas berpotensi mengabaikan kontribusi yang sah."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Komunitas ilmiah ingin memakai kit buatan Indonesia meski salah satu komponen belum mencapai ketelitian minimal. Langkah yang menunjukkan dukungan bertanggung jawab ialah ...",
+    "opsi": {
+      "A": "Ubah label komponen impor menjadi produk lokal.",
+      "B": "Pakai komponen yang memenuhi standar sambil membina produsen lokal melalui uji terbuka.",
+      "C": "Turunkan ketelitian target untuk semua pengguna.",
+      "D": "Tolak semua kit lokal meski bagian lain sudah layak.",
+      "E": "Gunakan komponen gagal hanya untuk data yang akan dipublikasikan."
+    },
+    "kunci": "B",
+    "pembahasan": "Ketelitian dan pembinaan dapat berjalan serentak. Menurunkan standar merugikan keandalan data yang hendak dibangun."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Seri video pendidikan terpusat memakai contoh pegunungan untuk menjelaskan semua aliran air. Pembuat konten ingin menjangkau warga pesisir dan lahan gambut. Revisi yang menguatkan kebanggaan bersama ialah ...",
+    "opsi": {
+      "A": "Ganti seluruh contoh dengan satu contoh dari ibu kota.",
+      "B": "Tampilkan logo tiap daerah tetapi pertahankan contoh yang tak sesuai.",
+      "C": "Biarkan tiap daerah memakai konsep yang bertentangan tanpa telaah.",
+      "D": "Libatkan penyusun lintas ekosistem dan uji konsep melalui contoh yang beragam.",
+      "E": "Berikan video yang sama tanpa mengecek relevansi."
+    },
+    "kunci": "D",
+    "pembahasan": "Kolaborasi memperkaya contoh bagi konsep bersama. Logo menambah representasi visual tanpa memperbaiki penjelasan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Peneliti menghapus bacaan alat yang mendukung hipotesis lawan dengan alasan alat sempat mati, tetapi catatan waktu menunjukkan alat aktif. Tindakan integritas yang tepat?",
+    "opsi": {
+      "A": "Biarkan karena peneliti paling memahami alatnya.",
+      "B": "Tolak seluruh hipotesis lawan karena bacaan pernah dipersoalkan.",
+      "C": "Tinjau data dan log dengan aturan pengecualian terdokumentasi serta kembalikan bacaan layak.",
+      "D": "Hapus data lain agar jumlah dua kelompok seimbang.",
+      "E": "Sembunyikan semua log sampai artikel terbit."
+    },
+    "kunci": "C",
+    "pembahasan": "Kelayakan data diputuskan dari bukti dan aturan. Jumlah data yang seimbang tidak membenarkan penghapusan tanpa dasar."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pemberi dana ingin meninjau naskah komunikasi sains, termasuk meminta menghilangkan hasil negatif. Bagaimana menjaga integritas?",
+    "opsi": {
+      "A": "Ungkap peran pendana dan pertahankan hasil yang valid dalam ringkasan sesuai bobot buktinya.",
+      "B": "Tolak semua masukan editorial meski memperjelas istilah.",
+      "C": "Tulis hasil positif saja lalu simpan data lain tanpa rujukan.",
+      "D": "Sebarkan identitas semua responden untuk membela hasil.",
+      "E": "Berikan hak mengubah simpulan karena pendana menanggung biaya."
+    },
+    "kunci": "A",
+    "pembahasan": "Keterbukaan peran dan pelaporan hasil valid mencegah distorsi. Masukan editorial yang memperjelas istilah masih dapat dinilai."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Klub sains menulis “aman untuk semua” pada poster hasil pengamatan tiga sampel. Apa koreksi tepat?",
+    "opsi": {
+      "A": "Batasi klaim pada sampel dan kondisi yang diuji serta jelaskan yang belum diketahui.",
+      "B": "Hapus data tiap sampel dan fokus pada slogan.",
+      "C": "Pertahankan kalimat asal ada catatan kecil “perkiraan”.",
+      "D": "Ubah “semua” menjadi “hampir semua” tanpa data tambahan.",
+      "E": "Ganti ukuran sampel agar seolah penelitian lebih luas."
+    },
+    "kunci": "A",
+    "pembahasan": "Generalisasi membutuhkan cakupan yang memadai. Mengganti “semua” dengan “hampir semua” tetap melampaui tiga sampel."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Sebuah grafik suhu memakai pemotongan sumbu tanpa tanda sehingga perbedaan kecil tampak besar. Revisi yang menjaga integritas ialah ...",
+    "opsi": {
+      "A": "Beri tanda pemotongan atau skala penuh serta satuan dan angka yang bisa dibaca.",
+      "B": "Pakai warna lebih cerah agar penonton fokus pada tren.",
+      "C": "Hapus angka sumbu karena dapat membingungkan.",
+      "D": "Hapus salah satu seri yang membuat selisih tampak kecil.",
+      "E": "Pilih tinggi batang yang mencerminkan perkiraan pembuat poster."
+    },
+    "kunci": "A",
+    "pembahasan": "Sumbu yang transparan memungkinkan pembaca menilai besaran efek. Perubahan warna tidak memperbaiki distorsi skala."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Tim menerima data sensor dari seorang siswa, tetapi nama pembuat dipindah ke klaster “sumber informal” meski kontribusinya terverifikasi. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Hapus data siswa agar tidak perlu memberi kredit.",
+      "B": "Beri kredit kepada guru saja karena mengawasi kegiatan.",
+      "C": "Verifikasi kontribusi dan cantumkan atribusi yang sesuai dengan izin dan peran.",
+      "D": "Cantumkan setiap anggota sekolah sebagai penulis.",
+      "E": "Sebut nama tanpa meminta izin publikasi."
+    },
+    "kunci": "C",
+    "pembahasan": "Atribusi harus mencerminkan peran nyata sambil menghormati persetujuan. Memberi kredit hanya kepada guru menggeser kontribusi siswa."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Moderator diskusi mengetahui angka yang dipakai untuk menanggapi pertanyaan berasal dari laporan lama, sementara ralat telah terbit. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Tunggu sampai peserta meminta bukti secara langsung.",
+      "B": "Ganti rekaman tanpa tanggal atau catatan.",
+      "C": "Tambah diagram baru tetapi biarkan angka lama disebut benar.",
+      "D": "Beri koreksi hanya kepada narasumber yang terlibat.",
+      "E": "Koreksi angka di kanal yang sama dan jelaskan dampaknya pada jawaban."
+    },
+    "kunci": "E",
+    "pembahasan": "Koreksi di kanal sama menjangkau penerima awal dan memberi konteks. Mengganti diam-diam tak membantu orang yang sudah mendengar angka lama."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Foto awan dramatis disebarkan sebagai peringatan resmi badai untuk malam ini, tanpa lokasi atau waktu. Partisipasi bela negara ialah ...",
+    "opsi": {
+      "A": "Verifikasi lewat kanal cuaca resmi dan teruskan peringatan setempat yang bertanggal.",
+      "B": "Tunggu hujan sebelum memeriksa peringatan.",
+      "C": "Hubungi orang pada foto dan ungkap identitasnya.",
+      "D": "Nyatakan cuaca aman karena foto belum pasti.",
+      "E": "Sebarkan foto secara massal dengan tulisan darurat."
+    },
+    "kunci": "A",
+    "pembahasan": "Kanal resmi memberi konteks tempat dan waktu. Menyatakan aman tanpa verifikasi juga dapat menyesatkan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Warga memasang alat pengukur hujan mandiri. Satu data ekstrem muncul dari lokasi yang sedang memperbaiki sensor. Tindakan dukungan kesiapsiagaan tepat ialah ...",
+    "opsi": {
+      "A": "Ganti setiap angka ekstrem dengan nilai yang tampak biasa.",
+      "B": "Sebarkan tangkapan layar sebelum mencatat lokasi.",
+      "C": "Gunakan satu nilai ekstrem untuk memerintahkan evakuasi sendiri.",
+      "D": "Hapus semua data hujan desa secara permanen.",
+      "E": "Tandai data meragukan, cocokkan dengan sumber teruji, dan laporkan ke pengelola."
+    },
+    "kunci": "E",
+    "pembahasan": "Penandaan dan verifikasi menjaga data berguna tanpa menjadikan bacaan meragukan dasar keputusan. Penggantian sembarang memalsukan pengukuran."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Dalam simulasi peringatan gempa, simbol pusat kendali tidak terbaca di layar kecil. Sikap yang meningkatkan ketahanan ialah ...",
+    "opsi": {
+      "A": "Perbaiki simbol dan teks untuk layar kecil serta uji ulang tugas pengguna.",
+      "B": "Sembunyikan informasi yang tidak muat termasuk tingkat siaga.",
+      "C": "Uji hanya dengan perancang yang sudah hafal simbol.",
+      "D": "Beli layar lebih besar untuk pusat kendali, tetapi jangan ubah tampilan warga.",
+      "E": "Gunakan warna tunggal sebagai satu-satunya indikator."
+    },
+    "kunci": "A",
+    "pembahasan": "Uji pengguna menilai apakah pesan dipahami dalam kondisi sebenarnya. Perubahan layar pusat tidak memperbaiki layar warga."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Proyektor padam saat sosialisasi jalur evakuasi. Peserta belum tahu titik kumpul. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Bubarkan pertemuan tanpa memberi petunjuk.",
+      "B": "Pilih titik kumpul baru tanpa pemeriksaan resmi.",
+      "C": "Kirim foto peta kedaluwarsa melalui pesan pribadi.",
+      "D": "Tunda penyampaian pesan hingga semua perangkat baru tersedia.",
+      "E": "Gunakan peta cetak resmi dan periksa pemahaman melalui simulasi singkat yang aman."
+    },
+    "kunci": "E",
+    "pembahasan": "Media cadangan membuat informasi tetap tersedia. Foto lama dapat mengarahkan warga ke titik yang sudah berubah."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Jumlah kontributor pengamatan sungai turun karena aplikasi meminta KTP lengkap dan alamat permanen. Cara mendukung ketahanan pemantauan ialah ...",
+    "opsi": {
+      "A": "Minta setiap kontributor membuka profil pribadi ke publik.",
+      "B": "Tolak laporan warga yang berpindah tempat tinggal.",
+      "C": "Simpan data identitas di dokumen yang bisa diedit semua orang.",
+      "D": "Kumpulkan hanya informasi yang diperlukan dan sediakan saluran alternatif dengan verifikasi laporan.",
+      "E": "Hapus pemeriksaan kualitas agar lebih banyak laporan masuk."
+    },
+    "kunci": "D",
+    "pembahasan": "Minimisasi data memudahkan partisipasi tanpa melepas verifikasi mutu. Menghapus pemeriksaan justru mengurangi keandalan pemantauan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Papan konsentrasi debu berhenti diperbarui saat menara pengukur diservis. Warga memakai angka itu untuk menjadwalkan aktivitas. Tindakan bela negara yang tepat ialah ...",
+    "opsi": {
+      "A": "Tutup seluruh situs yang memuat informasi lain.",
+      "B": "Sembunyikan penjelasan servis dan tampilkan angka lama.",
+      "C": "Ganti angka lama dengan pilihan acak.",
+      "D": "Ubah cap waktu agar warga tidak khawatir.",
+      "E": "Tandai jeda, rujuk sumber resmi yang relevan, dan beri perkiraan waktu pemulihan bila tersedia."
+    },
+    "kunci": "E",
+    "pembahasan": "Penanda jeda mencegah tafsir data lama sebagai bacaan kini. Ubah cap waktu justru membuat angka lama tampak mutakhir."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Forum memilih lokasi stasiun pengukuran debu. Warga sepanjang jalan utama mengalami pajanan tertinggi tetapi undangan tiba terlambat. Langkah sesuai sila keempat ialah ...",
+    "opsi": {
+      "A": "Bagi anggaran merata sampai tidak ada alat terpasang.",
+      "B": "Perbaiki undangan dan beri masukan mereka kesempatan memengaruhi pilihan lokasi sebelum disahkan.",
+      "C": "Pilih lokasi sesuai rekomendasi sponsor saja.",
+      "D": "Sahkan hasil karena peserta lain sudah menyetujui.",
+      "E": "Bahas keluhan warga setelah stasiun dipasang."
+    },
+    "kunci": "B",
+    "pembahasan": "Musyawarah memberi kesempatan nyata pada pihak terdampak. Catatan setelah pemasangan tidak membantu keputusan lokasi yang sudah dibuat."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Instansi menolak membuka tingkat kualitas udara karena takut menurunkan pariwisata. Respons sesuai jaminan konstitusional memperoleh informasi ialah ...",
+    "opsi": {
+      "A": "Buka hanya lokasi dengan udara bersih.",
+      "B": "Berikan informasi yang dapat dibuka beserta metode dan konteksnya melalui prosedur resmi.",
+      "C": "Batasi informasi kepada perusahaan pariwisata.",
+      "D": "Sebarkan data mentah tanpa jelaskan satuan.",
+      "E": "Tutup angka sampai pariwisata meningkat."
+    },
+    "kunci": "B",
+    "pembahasan": "Informasi yang dapat dipahami memungkinkan keputusan warga. Data mentah tanpa satuan kurang menjamin pemanfaatan yang benar."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Satu daerah ingin memakai satuan pengukuran berbeda dari daerah tetangga untuk laporan nasional. Cara sesuai NKRI ialah ...",
+    "opsi": {
+      "A": "Terima angka tanpa konversi dan satukan langsung.",
+      "B": "Tetapkan keluaran nasional yang dapat dibandingkan sambil mengizinkan alat daerah yang terkalibrasi.",
+      "C": "Hilangkan semua alat daerah tanpa melihat mutunya.",
+      "D": "Hentikan pemantauan di lokasi yang belum memakai alat identik.",
+      "E": "Biarkan setiap daerah mengeluarkan status nasional sendiri."
+    },
+    "kunci": "B",
+    "pembahasan": "Satuan keluaran bersama menjaga keterpaduan laporan, sementara alat bisa beragam. Penggabungan tanpa konversi merusak keterbandingan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pojok ilmu merancang penjelasan bagi anak pembaca braille dan anak yang baru belajar bahasa Indonesia. Penerapan Bhinneka Tunggal Ika ialah ...",
+    "opsi": {
+      "A": "Sediakan versi aksesibel hanya untuk peserta yang meraih nilai tinggi.",
+      "B": "Turunkan seluruh kegiatan menjadi tontonan tanpa interaksi.",
+      "C": "Sajikan konsep inti dengan media aksesibel dan padanan yang diuji tanpa memisahkan hak ikut.",
+      "D": "Pisahkan peserta dan sediakan topik berbeda tanpa tujuan bersama.",
+      "E": "Gunakan teks cetak tunggal agar semua menerima format sama."
+    },
+    "kunci": "C",
+    "pembahasan": "Tujuan bersama dapat dicapai lewat akses beragam. Format tunggal menyamakan bahan tetapi menyisakan hambatan pemahaman."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pilihan dana literasi terdiri atas cetak ulang untuk sekolah yang sudah memiliki banyak materi atau penerbitan versi aksesibel yang belum tersedia. Pertimbangan keadilan sosial ialah ...",
+    "opsi": {
+      "A": "Dahulukan sekolah dengan penerbitan terbanyak.",
+      "B": "Tutup layanan untuk sekolah yang telah memiliki materi.",
+      "C": "Prioritaskan menutup kekurangan akses berdasarkan kebutuhan yang diperiksa.",
+      "D": "Beli materi paling mahal tanpa melihat keterpakaian.",
+      "E": "Bagi cetak ulang ke seluruh sekolah meski materi belum bisa dipakai semua peserta."
+    },
+    "kunci": "C",
+    "pembahasan": "Menutup kekurangan akses memberi manfaat pada yang belum terlayani. Cetak ulang sebanyak apa pun tidak menjawab hambatan format."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Panel sains mencabut izin demonstrasi setelah kritik terhadap panitia, tanpa membuktikan pelanggaran keselamatan. Langkah sesuai prinsip negara hukum adalah ...",
+    "opsi": {
+      "A": "Pertahankan pencabutan agar kritik tidak menyebar.",
+      "B": "Biarkan sponsor menetapkan sanksi tanpa mekanisme tanggapan.",
+      "C": "Periksa kriteria keselamatan secara konsisten dan beri alasan serta kesempatan peninjauan.",
+      "D": "Sampaikan alasan hanya kepada peserta yang setuju.",
+      "E": "Cabut setiap izin atas dasar kritik yang keras."
+    },
+    "kunci": "C",
+    "pembahasan": "Keputusan perlu kriteria yang sah dan koreksi yang mungkin. Kritik terhadap panitia belum membuktikan risiko keselamatan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Pengamatan pagi menunjukkan kadar debu lebih rendah, tetapi pengukuran hanya dilakukan setelah hujan.” Interpretasi yang paling cermat ialah ...",
+    "opsi": {
+      "A": "Seluruh penurunan pasti disebabkan waktu pagi.",
+      "B": "Kadar debu tidak berubah sejak pengamatan dimulai.",
+      "C": "Pagi selalu lebih bersih daripada waktu lain.",
+      "D": "Data menggambarkan pagi setelah hujan dan belum mewakili seluruh pagi.",
+      "E": "Hujan tidak mungkin berkaitan dengan hasil pengukuran."
+    },
+    "kunci": "D",
+    "pembahasan": "Kondisi sesudah hujan membatasi cakupan data. Klaim kebersihan semua pagi mengabaikan batas ini."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Pengunjung dapat menyentuh model tanah, tetapi jangan menyentuh sampel di dalam tabung.” Revisi paling paralel ialah ...",
+    "opsi": {
+      "A": "Model menyentuh pengunjung, sedangkan tabung tidak.",
+      "B": "Pengunjung menyentuh model dan dilarang oleh sampel dalam tabung.",
+      "C": "Pengunjung boleh menyentuh model tanah, tetapi tidak boleh menyentuh sampel dalam tabung.",
+      "D": "Tabung dan model disentuh oleh larangan pengunjung.",
+      "E": "Pengunjung tidak boleh menyentuh model maupun sampel."
+    },
+    "kunci": "C",
+    "pembahasan": "Pasangan “boleh” dan “tidak boleh” menunjukkan kontras tindakan yang jelas. Larangan pada kedua benda mengubah isi."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Sembilan siswa berhasil menyusun alat. Pembina menyatakan semua siswa kelas sudah bisa menjelaskan cara kerjanya.” Bukti yang dibutuhkan adalah ...",
+    "opsi": {
+      "A": "Waktu tercepat seorang siswa merakit alat.",
+      "B": "Foto alat yang berhasil menyala.",
+      "C": "Jumlah kabel yang dipakai sembilan siswa.",
+      "D": "Nama siswa yang tidak hadir saat lomba.",
+      "E": "Uji penjelasan cara kerja yang menjangkau seluruh siswa dengan kriteria konsisten."
+    },
+    "kunci": "E",
+    "pembahasan": "Merakit alat berbeda dari menerangkan cara kerja, dan klaim mencakup semua siswa. Foto alat tidak mengukur pemahaman kelas."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Sensor dipasang di luar bangunan. ___, kabelnya dilindungi selubung tahan cuaca.” Penghubung tepat jika kalimat kedua menjelaskan akibat pilihan lokasi ialah ...",
+    "opsi": {
+      "A": "Meskipun demikian",
+      "B": "Karena itu",
+      "C": "Sebaliknya",
+      "D": "Sementara itu",
+      "E": "Bahkan"
+    },
+    "kunci": "B",
+    "pembahasan": "Selubung menjadi respons terhadap paparan luar. “Sementara itu” hanya menyejajarkan kedua informasi tanpa menandai sebab."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Sebagian responden mengaku memahami grafik setelah mengikuti lokakarya, tetapi pengajar belum menguji interpretasi mereka.” Judul tepat ialah ...",
+    "opsi": {
+      "A": "Lokakarya Gagal Total Mengajari Grafik",
+      "B": "Pengajar Menguji Semua Kemampuan Peserta",
+      "C": "Grafik Tidak Pernah Dipakai dalam Lokakarya",
+      "D": "Responden Merasa Lebih Paham Grafik, Kemampuan Belum Diuji",
+      "E": "Seluruh Peserta Mampu Membaca Grafik"
+    },
+    "kunci": "D",
+    "pembahasan": "Judul memisahkan penilaian diri dari pengujian. Klaim seluruh peserta mampu tidak didukung."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Tim mencatat suhu 32 derajat saat tengah hari. Angka tersebut dibulatkan dari 31,8 derajat.” Peran kalimat kedua ialah ...",
+    "opsi": {
+      "A": "Membandingkan waktu pengukuran yang berbeda.",
+      "B": "Menjelaskan bagaimana angka pada kalimat pertama diperoleh.",
+      "C": "Menyimpulkan semua suhu perlu ditambah 0,2 derajat.",
+      "D": "Menjelaskan penyebab suhu udara meningkat.",
+      "E": "Menarik kembali catatan suhu pertama sebagai salah seluruhnya."
+    },
+    "kunci": "B",
+    "pembahasan": "Kalimat kedua menerangkan proses pembulatan satu angka. Kedua kalimat tidak menyatakan sebab perubahan suhu."
+  }
+]

@@ -1,0 +1,23 @@
+Anda membina peserta kegiatan dialog. Seorang peserta menolak pandangan kelompok lain tetapi kemudian muncul ajakan memaksa peserta meninggalkan ruangan.
++ Pesan ditulis oleh anggota yang sebelumnya terlibat dalam perselisihan pribadi. | Ajakan itu diteruskan tanpa konteks oleh orang yang bukan panitia. | Pihak yang dituju belum mengetahui pesan dan kegiatan akan segera dimulai.
+Bedakan pendapat dan pemaksaan, lindungi sasaran, lalu gunakan kanal resmi. | Perbedaan pendapat tetap bisa disampaikan dan ajakan pemaksaan ditangani secara proporsional.
+Hentikan perdebatan dan informasikan kepada penanggung jawab keamanan kegiatan untuk penilaian. | Mengurangi eskalasi, tetapi kebutuhan perlindungan pihak yang dituju belum ditangani secara langsung.
+Ingatkan semua peserta tentang aturan dan mintalah penulis menghapus ajakan. | Menegaskan batas, tetapi evaluasi risiko dan bantuan kepada sasaran belum lengkap.
+Tunda satu sesi dialog sambil menunggu situasi reda sendiri. | Mengurangi kontak sesaat tanpa menanggapi ajakan pemaksaan.
+Larangi semua anggota kelompok terkait hadir tanpa menilai peran masing-masing. | Menyamakan tanggung jawab semua orang dan bisa menimbulkan pengucilan yang tidak berdasar.
+
+Sebuah kelompok meminta Anda mengelola program relawan lintas komunitas. Di dalam tim muncul usulan menekan warga agar mau mengikuti pandangan pengurus sebagai syarat mendapatkan bantuan.
++ Usulan disampaikan dengan alasan agar bantuan tidak diberikan kepada warga yang menyampaikan kritik. | Salah satu pengurus ingin mengumumkan daftar penerima yang menolak agar mereka merasa dipermalukan. | Seorang relawan mengaku sudah mulai meminta warga menandatangani pernyataan kesetiaan sebelum menerima paket.
+Hapus syarat ideologis, pulihkan kriteria bantuan, dan laporkan dugaan pemaksaan. | Akses warga dilindungi dan penyimpangan dapat diperiksa tanpa memberi hukuman kolektif.
+Tegaskan bantuan tidak boleh bersyarat pandangan dan minta pengurus membahas keluhan. | Batas etis jelas, namun koreksi terhadap praktik yang telah berjalan belum terjamin.
+Beri penjelasan kepada beberapa warga agar mereka dapat mengajukan keberatan. | Warga memperoleh jalur bantuan, tetapi sumber pemaksaan di internal belum dibereskan.
+Tunda bantuan sampai usulan ditarik secara sukarela. | Menghentikan pemaksaan sesaat, tetapi membebankan penundaan pada warga.
+Terapkan syarat hanya pada warga yang enggan menyampaikan pandangannya. | Mempertahankan pemaksaan akses atas dasar keyakinan individu.
+
+Panitia merencanakan diskusi kritis tentang sejarah. Ada pesan yang mengajak mengintimidasi kelompok tertentu dan mengeklaim bahwa intimidasi diperlukan untuk menjaga ketertiban.
++ Pesan mencantumkan nama pembicara yang akan hadir. | Ajakan muncul setelah potongan isi diskusi disebar tanpa konteks. | Beberapa calon pengunjung terdampak mulai membatalkan kehadiran karena takut.
+Tolak intimidasi, dukung sasaran, dan minta penilaian risiko oleh pihak berwenang. | Menangani keselamatan tanpa mencampuradukkan pembahasan kritis dengan ajakan mengintimidasi.
+Minta panitia memperkuat pengawasan dan tegaskan peraturan forum. | Melindungi ketertiban umum, tetapi dukungan bagi sasaran belum spesifik.
+Bagikan klarifikasi topik diskusi tanpa membahas ancaman kepada pihak terkait. | Membetulkan konteks, namun unsur intimidasi tidak ditangani.
+Batalkan kehadiran pembicara yang dituju agar keributan tidak terjadi. | Mungkin mengurangi benturan saat acara, tetapi sasaran intimidasi kehilangan akses karena tekanan.
+Sebarkan pesan intimidasi ke grup publik agar warga ikut menghadapi pengirimnya. | Memperbesar eskalasi dan membuka risiko tindakan balasan tanpa prosedur.

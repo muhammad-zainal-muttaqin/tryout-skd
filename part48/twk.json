@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Dua provinsi mengajukan pusat distribusi baru karena sama-sama ingin wilayahnya berkembang. Data menunjukkan opsi gabungan dapat menghubungkan daerah yang selama ini terisolasi. Langkah apa yang mendahulukan kepentingan nasional?",
+    "opsi": {
+      "A": "Berikan proyek kepada provinsi yang mengajukan lebih awal.",
+      "B": "Batalkan pengembangan sampai semua daerah memperoleh proyek serupa.",
+      "C": "Pilih lokasi dari provinsi dengan kontribusi pajak paling besar.",
+      "D": "Bangun dua fasilitas terpisah walau rutenya saling tidak terhubung.",
+      "E": "Uji opsi gabungan berdasarkan akses, biaya, dan pembagian manfaat serta tanggung jawab."
+    },
+    "kunci": "E",
+    "pembahasan": "Uji gabungan menimbang manfaat bagi jaringan wilayah, terutama daerah terisolasi. Urutan usulan tidak menunjukkan akses atau manfaat yang lebih besar."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Sebuah kabupaten terbiasa mengirim bantuan lewat kapal besar. Dermaga retak, sedangkan jalur alternatif hanya dapat menerima muatan kecil. Tindakan mana meningkatkan ketahanan logistik?",
+    "opsi": {
+      "A": "Kirim kapal besar tanpa muatan penuh melalui jalur yang belum dinyatakan layak.",
+      "B": "Prioritaskan barang paling ringan tanpa menilai kebutuhan.",
+      "C": "Pecah muatan sesuai kapasitas jalur alternatif, prioritaskan barang penting, dan lacak pengiriman.",
+      "D": "Tunda semua barang sampai dermaga utama diperbaiki.",
+      "E": "Alihkan bantuan ke daerah lain hingga jadwal utama pulih."
+    },
+    "kunci": "C",
+    "pembahasan": "Pemecahan muatan dan prioritas menjaga aliran bantuan dalam keterbatasan yang diketahui. Barang ringan belum tentu paling penting bagi penerima."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Guru meminta siswa menilai semboyan cinta tanah air dari seberapa sering seseorang menyebutnya di media sosial. Penilaian alternatif yang lebih tepat apa?",
+    "opsi": {
+      "A": "Gunakan tempat kelahiran sebagai bukti ikatan kebangsaan.",
+      "B": "Tinjau kontribusi nyata dalam menyelesaikan persoalan warga bersama kelompok berbeda.",
+      "C": "Utamakan orang yang mengkritik paling sedikit kebijakan publik.",
+      "D": "Tinjau banyaknya pengikut dan frekuensi unggahan ulang.",
+      "E": "Hitung jumlah simbol kebangsaan yang digunakan di profil."
+    },
+    "kunci": "B",
+    "pembahasan": "Kontribusi nyata menunjukkan penerapan kepedulian terhadap kepentingan bersama. Banyaknya simbol mengukur ekspresi yang tampak, belum tindakan."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Dusun di lereng memasang pengeras suara, tetapi warga kebun paling jauh sering tidak mendengar. Apa tambahan yang paling sesuai?",
+    "opsi": {
+      "A": "Uji jangkauan dan siapkan kanal pelengkap yang diterima pekerja kebun.",
+      "B": "Minta pekerja kebun menunggu warga lain menyampaikan kabar.",
+      "C": "Batasi pengumuman pada malam hari saat semua pekerja pulang.",
+      "D": "Beli pengeras kedua untuk kantor dusun tanpa uji jangkauan.",
+      "E": "Naikkan volume saja dan asumsikan seluruh wilayah mendengar."
+    },
+    "kunci": "A",
+    "pembahasan": "Pengujian menemukan kesenjangan yang perlu ditutup oleh kanal pelengkap. Penambahan perangkat tanpa uji tidak memberi bukti pesan mencapai kebun."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Panitia anggaran memberi prioritas kepada kawasan yang paling banyak menyumbang iuran, sementara layanan mendasar di gang kecil rusak. Keputusan mana yang mencerminkan sila kelima?",
+    "opsi": {
+      "A": "Gilir bantuan menurut urutan alfabet nama kawasan.",
+      "B": "Bagikan dana sebanding dengan iuran tanpa menilai kebutuhan.",
+      "C": "Nilai kebutuhan dasar dan jumlah terdampak, lalu jelaskan kriteria pembagian secara terbuka.",
+      "D": "Perbaiki kawasan dengan lobi paling kuat agar keputusan diterima.",
+      "E": "Samakan nilai dana tanpa melihat biaya dan kondisi layanan."
+    },
+    "kunci": "C",
+    "pembahasan": "Keadilan menilai kebutuhan dan dampak layanan bagi warga. Besaran iuran dapat menjadi informasi pendanaan tetapi bukan satu-satunya dasar akses dasar."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Petugas baru menerima perintah lisan melewati daftar tunggu untuk sekelompok warga. Pimpinan menyebut ada urgensi tetapi belum memberikan dasar. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Tolak semua pengecualian walaupun ada urgensi yang dapat dibuktikan.",
+      "B": "Konfirmasi dasar urgensi, catat pengecualian yang sah, dan gunakan kriteria prioritas yang konsisten.",
+      "C": "Kurangi jadwal kelompok yang mendukung pimpinan agar netral.",
+      "D": "Sisipkan nama tanpa mengubah jadwal asli agar tampak wajar.",
+      "E": "Ikuti perintah tanpa catatan karena pimpinan bertanggung jawab."
+    },
+    "kunci": "B",
+    "pembahasan": "Prioritas yang dapat diverifikasi membedakan kebutuhan mendesak dari perlakuan istimewa. Menolak semua pengecualian mengabaikan keadaan yang memang berhak diprioritaskan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Sekolah mengadakan hari budaya. Sebagian siswa mengusulkan agar peserta diwajibkan mengenakan atribut yang memiliki arti keagamaan tertentu. Apa kebijakan yang paling sejalan dengan Pancasila dan kebinekaan?",
+    "opsi": {
+      "A": "Hapus seluruh pengenalan budaya agar tidak membahas keyakinan.",
+      "B": "Batasi kegiatan inti hanya kepada siswa yang bersedia memakai satu atribut.",
+      "C": "Jelaskan konteks atribut, sediakan pilihan busana yang setara, dan libatkan semua siswa dalam kegiatan inti.",
+      "D": "Wajibkan atribut yang paling banyak dipilih karena acara untuk semua.",
+      "E": "Minta siswa yang keberatan hadir tanpa mendapat peran."
+    },
+    "kunci": "C",
+    "pembahasan": "Konteks dan pilihan melindungi keyakinan sambil membuka partisipasi. Pemilihan mayoritas tetap bisa memaksa siswa memakai atribut yang tidak sesuai keyakinannya."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "Survei taman melibatkan pengunjung hari kerja, sedangkan jadwal baru akan berlaku akhir pekan. Apa evaluasi terhadap penggunaan survei tersebut?",
+    "opsi": {
+      "A": "Hasilnya menggambarkan pengunjung hari kerja, sehingga data akhir pekan perlu dihimpun untuk keputusan tersebut.",
+      "B": "Hasil dapat dipakai untuk semua hari karena tamannya sama.",
+      "C": "Hari kerja pasti menggambarkan kelompok yang sama dengan akhir pekan.",
+      "D": "Survei tidak memberi informasi apa pun tentang pengunjung.",
+      "E": "Pengunjung akhir pekan dapat dianggap setuju karena tidak ikut disurvei."
+    },
+    "kunci": "A",
+    "pembahasan": "Keterbatasan waktu pengambilan data membatasi kelompok yang terwakili. Kesamaan lokasi tidak membuktikan kesamaan kebutuhan pengunjung."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Organisasi pemuda memilih proyek ramah lingkungan dengan manfaat langsung bagi satu kampung atau manfaat lintas wilayah yang baru terlihat dua tahun lagi. Data apa yang paling tepat sebagai dasar keputusan kebangsaan?",
+    "opsi": {
+      "A": "Bagi kerja sama rata tanpa meninjau target masing-masing.",
+      "B": "Pilih manfaat tercepat karena hasil segera selalu lebih bernilai.",
+      "C": "Dahulukan kampung pengusul meski kelompok lain menanggung dampaknya.",
+      "D": "Bandingkan urgensi, sebaran manfaat, dan kemungkinan menggabungkan hasil jangka pendek dengan kebutuhan lintas wilayah.",
+      "E": "Pilih proyek yang meliputi wilayah terbanyak tanpa menghitung manfaat."
+    },
+    "kunci": "D",
+    "pembahasan": "Sebaran manfaat dan urgensi membantu membedakan luas wilayah dari hasil bagi warga. Cakupan administratif yang lebih luas saja belum menilai dampak."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "Potongan teks berbunyi, Apotek lama tutup untuk renovasi. Sementara itu, persediaan obat prapesan dapat diambil di klinik samping. Fungsi kalimat kedua apa?",
+    "opsi": {
+      "A": "Menunjukkan persediaan obat prapesan telah habis.",
+      "B": "Menjelaskan bahwa renovasi disebabkan penjualan obat.",
+      "C": "Mengumumkan pemindahan layanan ke klinik secara permanen.",
+      "D": "Menyatakan bahwa klinik tutup karena apotek sedang direnovasi.",
+      "E": "Memberi lokasi alternatif sementara untuk mengambil obat prapesan."
+    },
+    "kunci": "E",
+    "pembahasan": "Penanda sementara itu mengaitkan akses alternatif dengan masa gangguan. Teks tidak menetapkan perpindahan permanen."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Tim penyedia minum mengganti sumber pasokan ketika terjadi gangguan. Sumber alternatif belum diuji, tetapi warga mulai membentuk antrean. Apa langkah yang tepat?",
+    "opsi": {
+      "A": "Bagikan bila air tampak jernih dan tidak berbau.",
+      "B": "Sediakan sumber baru tanpa penjelasan agar tidak menimbulkan kecemasan.",
+      "C": "Bekukan distribusi dari sumber belum terverifikasi, sampaikan status, dan koordinasikan pasokan aman.",
+      "D": "Anjurkan minum hanya dalam jumlah kecil hingga mutu diperiksa.",
+      "E": "Campurkan dengan sumber lama agar kualitas dianggap seragam."
+    },
+    "kunci": "C",
+    "pembahasan": "Verifikasi melindungi kesehatan, sementara komunikasi dan pasokan pengganti menjaga layanan. Penampilan air tidak cukup untuk menilai keamanannya."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Kebijakan pelatihan nasional menetapkan kompetensi inti, tetapi daerah kepulauan meminta jadwal gabung perjalanan guru. Cara mana sesuai NKRI?",
+    "opsi": {
+      "A": "Ubah aturan nasional untuk mengikuti satu rute kepulauan di seluruh Indonesia.",
+      "B": "Atur jadwal menurut akses pulau sambil mempertahankan kompetensi dan penilaian nasional.",
+      "C": "Tunda seluruh pelatihan sampai jadwal transportasi semua daerah sama.",
+      "D": "Pertahankan satu kalender di semua daerah meski transportasi tidak tersedia.",
+      "E": "Biarkan sekolah mengganti kompetensi inti tanpa peninjauan."
+    },
+    "kunci": "B",
+    "pembahasan": "Penyesuaian jadwal mengakui kondisi daerah tanpa mengubah standar kebangsaan. Satu kalender yang tak sesuai akses dapat menghambat guru mencapai kompetensi."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Penilai kualitas melihat hasil uji awal buruk. Sampel kedua lebih baik, tetapi dibuat menggunakan metode yang diperbarui. Apa pelaporan yang berintegritas?",
+    "opsi": {
+      "A": "Simpan hasil pertama tanpa keterangan sampai proyek dinilai positif.",
+      "B": "Gabungkan nilai keduanya dalam satu rata-rata tanpa penjelasan.",
+      "C": "Laporkan kedua hasil dengan metode dan jelaskan keterbatasan perbandingannya.",
+      "D": "Sajikan hasil kedua sebagai angka akhir tanpa menyebut uji awal.",
+      "E": "Nyatakan metode baru pasti penyebab seluruh perbedaan."
+    },
+    "kunci": "C",
+    "pembahasan": "Pelaporan kedua metode menjaga pembaca mengetahui perubahan dasar pembanding. Nilai rata-rata tidak memperbaiki ketidaksetaraan metode."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Saat layanan darurat padat, empat relawan menjawab pertanyaan yang sama di kanal berbeda dan tidak menangani laporan baru. Apa penyesuaian operasional yang tepat?",
+    "opsi": {
+      "A": "Buat antrean laporan bersama dengan penanggung jawab tiap kasus dan catatan status.",
+      "B": "Batasi tanggapan pada laporan pertama yang masuk setiap jam.",
+      "C": "Minta semua relawan menangani semua laporan untuk memastikan perhatian.",
+      "D": "Hapus laporan serupa sebelum memeriksa apakah kasusnya berbeda.",
+      "E": "Tutup semua kanal kecuali akun relawan yang paling cepat mengetik."
+    },
+    "kunci": "A",
+    "pembahasan": "Antrean bersama mencegah duplikasi dan menunjukkan siapa menangani laporan. Menugaskan semua orang pada semua kasus dapat memperbanyak duplikasi."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Peringatan kebakaran muncul ketika rapat umum berlangsung. Sebagian peserta hendak kembali mengambil barang di ruangan. Respons panitia apa yang tepat?",
+    "opsi": {
+      "A": "Hitung barang yang tertinggal sebelum mengeluarkan instruksi evakuasi.",
+      "B": "Arahkan peserta ke rute dan titik kumpul, cegah mereka masuk kembali, dan koordinasikan dengan petugas.",
+      "C": "Biarkan peserta kembali jika barangnya dekat pintu.",
+      "D": "Minta peserta menunggu di koridor sampai sumber percikan diketahui.",
+      "E": "Pindahkan rapat ke lantai di atas sebelum meminta pemeriksaan."
+    },
+    "kunci": "B",
+    "pembahasan": "Evakuasi dan pencegahan masuk kembali mengurangi paparan saat kondisi belum aman. Kemudahan mengambil barang bukan alasan untuk mengabaikan risiko."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Dalam kegiatan seni publik, peserta dilarang memperkenalkan karya dengan bahasa daerah meski terjemahan tersedia. Apa perbaikan sesuai Bhinneka Tunggal Ika?",
+    "opsi": {
+      "A": "Wajibkan seluruh pengunjung mempelajari bahasa daerah sebelum hadir.",
+      "B": "Izinkan pengantar bahasa daerah dengan terjemahan agar identitas dan pemahaman bersama terjaga.",
+      "C": "Hilangkan bagian pengantar agar tidak ada perbedaan bahasa.",
+      "D": "Pisahkan pengunjung menurut bahasa yang sudah mereka kuasai.",
+      "E": "Gunakan hanya bahasa kelompok mayoritas karena paling banyak dipahami."
+    },
+    "kunci": "B",
+    "pembahasan": "Terjemahan memungkinkan semua pengunjung memahami karya, sedangkan bahasa asal menjaga ekspresi. Menghapus bagian pengantar mencegah perbedaan hanya dengan menghilangkan konteks."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Sebuah pertunjukan sejarah menyingkat peran perempuan karena dokumen resmi lama lebih banyak mencatat tokoh laki-laki. Apa perbaikan yang menjaga ketepatan dan memperkuat kebangsaan?",
+    "opsi": {
+      "A": "Telusuri arsip pelengkap serta kesaksian yang bisa diperiksa untuk menyusun peran perempuan dalam alur yang sama.",
+      "B": "Tambahkan tokoh rekaan tanpa penanda untuk menyamakan jumlah peran.",
+      "C": "Ubah seluruh tokoh menjadi karakter anonim agar jumlahnya seimbang.",
+      "D": "Buat pertunjukan terpisah tanpa kaitan peristiwa dari kedua naskah.",
+      "E": "Gunakan hanya tokoh laki-laki karena ada dalam sumber pertama."
+    },
+    "kunci": "A",
+    "pembahasan": "Sumber yang dapat diperiksa memperluas gambaran kontribusi tanpa mengarang. Pementasan terpisah dapat mengenalkan tokoh tetapi menutupi hubungan perannya dengan peristiwa bersama."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Saat menyusun ringkasan anggaran, bendahara mengetahui biaya tertentu dipungut dua kali. Penerima meminta agar kelebihan dianggap sumbangan untuk kegiatan selanjutnya. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Kurangi pungutan orang berikutnya menggunakan uang kelebihan orang pertama.",
+      "B": "Ubah keterangan kedua pungutan agar keduanya tampak sah.",
+      "C": "Simpan kelebihan sampai pembukuannya tidak lagi diperiksa.",
+      "D": "Catat dan koreksi pungutan ganda, lalu perlakukan sumbangan terpisah bila persetujuan pemberi sah.",
+      "E": "Alihkan kelebihan menjadi sumbangan tanpa menghubungi pembayar."
+    },
+    "kunci": "D",
+    "pembahasan": "Pencatatan koreksi dan sumbangan secara terpisah menjaga persetujuan dan keterlacakan. Keputusan penerima saja tidak membuktikan pembayar menyetujui pemberian tambahan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "Seratus rumah ikut uji coba pemilahan sampah. Laporan menyebut 72 rumah masih memilah setelah dua bulan. Kalimat simpulan mana paling akurat?",
+    "opsi": {
+      "A": "Sebanyak 28 rumah tidak pernah mencoba pemilahan.",
+      "B": "Seluruh rumah uji coba berhasil mempertahankan kebiasaan memilah.",
+      "C": "Sebanyak 72 persen rumah di seluruh kota selalu memilah sampah.",
+      "D": "Dalam uji coba, 72 dari 100 rumah masih memilah sampah setelah dua bulan.",
+      "E": "Program menjamin setidaknya 72 rumah akan memilah selamanya."
+    },
+    "kunci": "D",
+    "pembahasan": "Kesimpulan membatasi jumlah, kelompok, dan periode. Rumah yang tidak tercatat masih memilah bisa pernah mengikuti kegiatan sebelumnya."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Pusat bantuan mengadakan simulasi yang dimulai dengan skenario semua kendaraan tersedia. Catatan menunjukkan setengah kendaraan sering sedang diperbaiki. Bagaimana menyesuaikan latihan?",
+    "opsi": {
+      "A": "Batasi pencatatan pada kendaraan yang berhasil berangkat.",
+      "B": "Keluarkan kendaraan yang rusak dari daftar inventaris tanpa mencoba rute alternatif.",
+      "C": "Simulasikan kapasitas rendah, tentukan muatan prioritas dan aktifkan dukungan mitra.",
+      "D": "Tambah peserta tanpa mengubah asumsi kendaraan.",
+      "E": "Pertahankan skenario karena gambaran ideal lebih mudah dinilai."
+    },
+    "kunci": "C",
+    "pembahasan": "Latihan kapasitas rendah menguji keberlangsungan operasi yang realistis. Jumlah peserta yang lebih banyak belum menyediakan angkutan atau prioritas muatan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Auditor menanyakan alasan pengadaan terlambat. Jadwal meleset sebagian karena Anda terlambat menyetujui dokumen. Apa jawaban tepat?",
+    "opsi": {
+      "A": "Sajikan urutan kejadian, akui bagian tanggung jawab sendiri, dan tulis tindakan perbaikan.",
+      "B": "Tulis pemasok terlambat tanpa menyebut waktu persetujuan.",
+      "C": "Isi jawaban umum bahwa semua kendala berada di luar kendali.",
+      "D": "Minta staf administrasi mengubah tanggal penerimaan agar terlihat terlambat dari pemasok.",
+      "E": "Ungkap persetujuan hanya bila auditor menemukan log."
+    },
+    "kunci": "A",
+    "pembahasan": "Urutan faktual memungkinkan auditor mengetahui penyebab dan tindak lanjut. Menyebut pemasok saja menutupi faktor internal yang relevan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pegawai penyusun jadwal memberikan giliran libur terbaik bagi teman dekat karena pernah membantu tugasnya. Dua anggota lain mempunyai kebutuhan yang sama. Apa tindakan tepat?",
+    "opsi": {
+      "A": "Sebarkan jadwal tanpa penjelasan dan ubah jika ada protes.",
+      "B": "Tambahkan satu kriteria berdasarkan bantuan pribadi kepada penyusun.",
+      "C": "Berikan giliran terbaik bergantian hanya di antara teman dekat.",
+      "D": "Pertahankan pilihan karena bantuan teman pernah menguntungkan tim.",
+      "E": "Nyatakan hubungan kepentingan dan terapkan aturan kebutuhan atau rotasi yang sama bagi semua."
+    },
+    "kunci": "E",
+    "pembahasan": "Aturan umum memberi dasar perlakuan setara dan pengungkapan mengurangi bias. Bantuan pribadi kepada penyusun bukan kriteria kebutuhan libur."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "Laporan menyatakan relawan membersihkan sungai, lalu tiga hari kemudian ditemukan ikan mati di hilir. Bukti apa yang diperlukan sebelum menyebut pembersihan sebagai penyebab?",
+    "opsi": {
+      "A": "Foto ikan tanpa lokasi dan waktu pengambilan.",
+      "B": "Jumlah relawan yang memakai sepatu bot.",
+      "C": "Daftar jadwal pembersihan sungai tahun sebelumnya.",
+      "D": "Data mutu air sebelum dan sesudah serta pemeriksaan sumber pencemaran lain di aliran sungai.",
+      "E": "Pendapat bahwa pembersihan sungai selalu baik."
+    },
+    "kunci": "D",
+    "pembahasan": "Data perubahan mutu dan kemungkinan sumber lain menilai hubungan sebab. Waktu yang berurutan saja tidak menunjukkan mekanisme pencemaran."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Teman meminta menggunakan nomor pendaftar Anda untuk mengunduh data yang aksesnya dibatasi bagi pemilik nomor. Ia kehilangan nomor sendiri. Apa keputusan terbaik?",
+    "opsi": {
+      "A": "Unduh data dengan akun sendiri dan kirimkan seluruh hasilnya kepada teman.",
+      "B": "Bagikan akses hanya melalui telepon agar tidak tercatat.",
+      "C": "Pinjamkan nomor sementara dengan janji tidak tersimpan.",
+      "D": "Jaga kerahasiaan akses dan arahkan teman memakai proses pemulihan identitas resmi.",
+      "E": "Buat nomor baru dengan identitas teman tanpa permintaannya."
+    },
+    "kunci": "D",
+    "pembahasan": "Pemulihan resmi memastikan tiap orang melihat data yang berhak diakses. Janji menggunakan nomor sementara tidak menghilangkan pelanggaran batas akses."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pada bazar antardaerah, materi jualan menyebut warga daerah pesaing kurang kreatif. Penyelenggara ingin menerapkan kebanggaan nasional. Standar yang tepat apa?",
+    "opsi": {
+      "A": "Hapus informasi asal seluruh produk untuk mencegah perbandingan.",
+      "B": "Beri waktu sama agar daerah lain dapat membalas.",
+      "C": "Terima perendahan jika dikemas sebagai humor lokal.",
+      "D": "Tentukan produk terbaik dari asal daerah terbesar.",
+      "E": "Izinkan promosi ciri dan mutu produk yang bisa dibuktikan serta hentikan perendahan kelompok lain."
+    },
+    "kunci": "E",
+    "pembahasan": "Kebanggaan pada produk ditunjukkan lewat mutu dan ciri tanpa menilai orang dari tempat asal. Menghapus semua asal produk mengorbankan informasi budaya yang relevan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Satu blok permukiman sulit menghadiri rapat karena jadwal kerja malam. Kelompok lain dapat hadir dan selalu menentukan hasil. Solusi mana menghubungkan musyawarah dan persamaan kesempatan?",
+    "opsi": {
+      "A": "Minta satu pengurus menebak pendapat blok yang tidak hadir.",
+      "B": "Beri bobot dua kali lipat kepada kelompok yang lebih sering absen.",
+      "C": "Tetapkan bahwa ketidakhadiran berarti persetujuan.",
+      "D": "Kirim hasil pemungutan suara kepada kelompok yang tidak hadir.",
+      "E": "Ubah jadwal secara bergilir serta buka masukan tertulis yang dibahas sebelum keputusan."
+    },
+    "kunci": "E",
+    "pembahasan": "Rotasi dan masukan sebelum keputusan memperluas kesempatan memengaruhi hasil. Notifikasi hasil sesudah rapat tidak memberi pengaruh pada keputusan."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "Kalimat berbunyi, Pengumuman bagi peserta yang lolos penjaga pintu dapat dilihat di lobi. Jika maksudnya pengumuman hasil seleksi tersedia di lobi, revisi mana tepat?",
+    "opsi": {
+      "A": "Penjaga pintu harus lolos seleksi sebelum melihat pengumuman.",
+      "B": "Pengumuman terlihat oleh peserta yang menjaga pintu lobi.",
+      "C": "Peserta yang melewati lobi dianggap lolos seleksi.",
+      "D": "Peserta yang lolos dari penjaga pintu dapat melihat lobi.",
+      "E": "Peserta dapat melihat pengumuman hasil seleksi di lobi."
+    },
+    "kunci": "E",
+    "pembahasan": "Keterangan hasil seleksi menamai isi pengumuman dan lobi menandai lokasi. Menyebut lolos dari penjaga pintu mempertahankan makna keliru."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "Pada pengumuman tertulis, Kunci berkas sebelum kirim dan jika lupa hubungi petugas. Kata lupa dapat merujuk pada beberapa tindakan. Jika maksudnya lupa kode pembuka, revisi mana tepat?",
+    "opsi": {
+      "A": "Kunci petugas dengan kode pembuka sebelum mengirim berkas.",
+      "B": "Kunci berkas sebelum mengirimnya. Jika Anda lupa kode pembuka, hubungi petugas.",
+      "C": "Hubungi petugas sebelum membuka berkas dan jangan lupa mengirimnya.",
+      "D": "Jika petugas lupa, kirim berkas sebelum dikunci.",
+      "E": "Kunci berkas sebelum mengirimnya. Jika lupa mengirim, hubungi petugas."
+    },
+    "kunci": "B",
+    "pembahasan": "Penyebutan kode pembuka menghilangkan rujukan yang tidak jelas. Revisi tentang lupa mengirim mengganti kondisi yang memerlukan bantuan."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Sebuah yayasan nasional menyusun pameran lingkungan tentang contoh pemulihan sungai. Naskah hanya menyebut lembaga pusat, meski komunitas lokal mengumpulkan data bertahun-tahun. Bagaimana menyajikannya?",
+    "opsi": {
+      "A": "Terangkan peran pengamatan komunitas dan bagaimana temuannya memengaruhi keputusan bersama.",
+      "B": "Pertahankan lembaga pusat sebagai satu-satunya pelaku agar alurnya singkat.",
+      "C": "Sebut semua orang berpartisipasi tanpa memperjelas kontribusinya.",
+      "D": "Hapus nama semua lembaga agar tidak muncul persaingan.",
+      "E": "Tambahkan nama komunitas hanya pada daftar tamu."
+    },
+    "kunci": "A",
+    "pembahasan": "Rincian kontribusi menunjukkan bagaimana pengetahuan lokal mendukung kepentingan nasional. Daftar tamu tidak mengakui pekerjaan pengumpulan data yang memengaruhi keputusan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Berita acara pemerintah mencantumkan alasan penolakan secara sangat umum, sehingga pemohon tidak mengetahui syarat mana yang belum ia penuhi. Apa yang sesuai prinsip kepastian hukum yang adil?",
+    "opsi": {
+      "A": "Hilangkan proses peninjauan dan izinkan permohonan baru tanpa batas.",
+      "B": "Batasi informasi alasan kepada pemohon yang mengenal petugas.",
+      "C": "Pertahankan alasan umum untuk semua pemohon agar diperlakukan sama.",
+      "D": "Nyatakan dasar penolakan secara spesifik dan jelaskan cara memperbaiki atau meninjau keputusan.",
+      "E": "Beri keputusan lisan berbeda dari berita acara."
+    },
+    "kunci": "D",
+    "pembahasan": "Alasan spesifik membantu pemohon memahami dan menanggapi keputusan. Formula umum yang sama tidak menolong seseorang memeriksa penerapan syarat."
+  }
+]

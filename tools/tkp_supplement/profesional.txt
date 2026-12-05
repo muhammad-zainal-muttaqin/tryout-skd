@@ -1,0 +1,23 @@
+Anda menjaga mutu dokumen laporan sebelum terbit. Seorang rekan telah bekerja keras, tetapi kesalahan yang ditemukan dapat mengubah interpretasi.
++ Dua satuan ukur dipakai bergantian tanpa konversi. | Data satu kelompok masuk dua kali karena tabel disalin dari laporan lama. | Persentase dipakai untuk membandingkan dua kelompok dengan penyebut berbeda.
+Catat bukti, koordinasikan koreksi terjadwal, dan kabari pengguna versi terdahulu. | Koreksi dijalankan secara bertanggung jawab dan dampak terhadap pengguna dokumen ikut ditangani.
+Perbaiki kesalahan setelah memeriksa perhitungan bersama rekan. | Mutu dokumen membaik, tetapi pengguna versi awal bisa tetap memakai angka lama.
+Tandai bagian yang belum dapat dipastikan dan lanjutkan tugas lain. | Memberi peringatan, tetapi belum mengoordinasikan koreksi dan tanggung jawab.
+Lakukan perubahan secara diam-diam tanpa menjelaskan jejaknya. | Hasil mungkin membaik, namun tidak bisa ditelusuri atau dijelaskan.
+Biarkan kesalahan karena rekan yang menyusun dianggap bertanggung jawab sendiri. | Mengabaikan mandat pengendalian mutu sebelum terbit.
+
+Pimpinan meminta layanan selesai hari ini. Sejumlah tugas dapat didelegasikan, sedangkan satu keputusan memerlukan otorisasi yang Anda miliki.
++ Petugas cadangan hanya berwenang memeriksa kelengkapan administratif. | Sebagian persiapan bisa ditangani cabang, tetapi persetujuan akhir tetap pada unit Anda. | Dua permohonan mendesak menjadi tertunda karena semua anggota tim menunggu pembagian peran.
+Prioritaskan keputusan berisiko, delegasikan sesuai mandat, dan tetapkan target serta penanggung jawab. | Keputusan kritis tetap sah dan pekerjaan paralel berjalan dengan tanggung jawab yang jelas.
+Tetapkan prioritas dan minta tim membantu persiapan rutin. | Prioritas dan bantuan tepat, namun kejelasan tenggat dan pemeriksaan pembagian peran belum lengkap.
+Tangani semua permohonan sendiri untuk memastikan hasilnya akurat. | Kontrol ada, tetapi kapasitas tim tidak dipakai sehingga tenggat lebih berisiko.
+Minta pimpinan menangani semua keputusan yang tertunda. | Akuntabilitas tetap mungkin, tetapi mandat Anda sendiri tidak dimanfaatkan.
+Beri petugas cadangan wewenang persetujuan tanpa dasar resmi. | Ketepatan waktu didahulukan dengan mengabaikan batas keputusan.
+
+Anda telah menyelesaikan pekerjaan yang akan dipakai unit lain. Standar internal mewajibkan informasi keterbatasan dicantumkan agar pemakai tidak salah menafsirkan.
++ Peralatan pengukur hanya dikalibrasi untuk suhu tertentu. | Sampel satu wilayah jauh di bawah jumlah yang direncanakan. | Wawancara mengandalkan penerjemah yang belum sempat memeriksa ringkasan akhir.
+Nyatakan batas, tunjukkan bagian yang dapat dipakai, dan tentukan cara melengkapi bukti. | Pemakai dapat mengambil keputusan yang sahih sambil mengetahui perbaikan yang dibutuhkan.
+Catat keterbatasan dalam lampiran dan kirim hasil ke unit pemakai. | Keterbatasan dicatat, tetapi pemakai bisa melewatkan dampak terhadap kesimpulan.
+Tunda laporan untuk memeriksa semuanya tanpa menyampaikan alasan. | Kehati-hatian ada, tetapi unit lain sulit mengatur keputusan yang terpengaruh.
+Serahkan keluaran awal dan beri penjelasan hanya bila pemakai meminta. | Pekerjaan cepat diteruskan, namun risiko salah tafsir dibiarkan.
+Hapus keterangan batas agar laporan terlihat memenuhi seluruh target. | Mengorbankan akurasi dan keterbukaan profesional.

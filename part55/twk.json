@@ -1,0 +1,392 @@
+[
+  {
+    "topik": "Nasionalisme",
+    "soal": "Dua kabupaten berbagi daerah aliran sungai. Kabupaten hulu menjaga hutan, tetapi manfaat utama berupa air bersih dinikmati kabupaten hilir. Bentuk nasionalisme yang paling nyata ialah ...",
+    "opsi": {
+      "A": "Prioritaskan kegiatan di hilir karena jumlah warganya lebih tinggi.",
+      "B": "Bagikan biaya sama rata karena sungai melintasi dua kabupaten.",
+      "C": "Bebankan biaya kepada hulu karena hutan berada di wilayahnya.",
+      "D": "Bangun kesepakatan pembiayaan berdasarkan manfaat dan biaya konservasi yang dapat diperiksa.",
+      "E": "Tunda sampai ada proyek yang memberi manfaat persis sama."
+    },
+    "kunci": "D",
+    "pembahasan": "Pembiayaan bersama mengakui manfaat lintas batas dan beban penjagaan. Pembagian rata belum tentu mencerminkan manfaat dan biaya."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pusat pelatihan konservasi ingin menamai semua teknik terasering dengan istilah pusat. Kelompok tani setempat khawatir sumber pengetahuan hilang. Rancangan terbaik ialah ...",
+    "opsi": {
+      "A": "Pertahankan istilah pusat dan tambahkan peta lokasi tanpa sumber pengetahuan.",
+      "B": "Jadikan teknik desa percontohan satu-satunya standar.",
+      "C": "Gunakan istilah pengantar bersama sambil mencatat nama lokal, pemilik pengetahuan, dan kondisi penerapannya.",
+      "D": "Gunakan seluruh nama asli tanpa padanan agar pengetahuan tidak berubah.",
+      "E": "Terbitkan bahan terpisah yang tidak dapat dipakai lintas wilayah."
+    },
+    "kunci": "C",
+    "pembahasan": "Istilah bersama mempermudah pertukaran, sedangkan atribusi menjaga sumber dan konteks. Peta saja tidak menjelaskan pemilik pengetahuan."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Provinsi A mengembangkan alat penghemat air murah. Provinsi B perlu modifikasi karena sumber airnya keruh. Sikap kebangsaan yang produktif ialah ...",
+    "opsi": {
+      "A": "Minta B menunggu sampai kondisi airnya sama dengan A.",
+      "B": "Nyatakan versi baru sebagai temuan B tanpa menyebut rancangan awal.",
+      "C": "Beli desain alternatif tanpa mempertimbangkan hasil uji A.",
+      "D": "Bentuk uji bersama dan bagikan rancangan yang telah disesuaikan beserta batas penggunaannya.",
+      "E": "Salin alat tanpa perubahan agar semua provinsi konsisten."
+    },
+    "kunci": "D",
+    "pembahasan": "Uji bersama menambah kemampuan nasional tanpa mengabaikan konteks. Menyalin desain tanpa uji belum memastikan alat cocok untuk air keruh."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Acara sungai bersama hanya mau mengundang warga dengan alamat di tepian. Warga pengangkut air dari kampung sebelah ikut terdampak kualitas air. Sikap nasionalisme ialah ...",
+    "opsi": {
+      "A": "Undang perwakilan berdasarkan hubungan nyata dengan sungai, termasuk pengguna dari luar tepian.",
+      "B": "Buat pertemuan kedua tanpa jalur menyampaikan masukan.",
+      "C": "Utamakan semua warga tepian dan minta kelompok lain menonton.",
+      "D": "Undang hanya orang yang pernah menyumbang dana.",
+      "E": "Serahkan suara pengguna air kepada pemerintah hulu seluruhnya."
+    },
+    "kunci": "A",
+    "pembahasan": "Keterlibatan berdasarkan dampak mengakui kepentingan lintas wilayah. Menonton tidak memberi ruang memengaruhi kesepakatan."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Pasar ikan mengusulkan larangan hasil dari wilayah tertentu karena rusaknya sungai di satu lokasi. Pendekatan nasionalisme terbaik adalah ...",
+    "opsi": {
+      "A": "Minta pemasok menghapus nama lokasi tangkapan.",
+      "B": "Periksa lokasi dan mutu kiriman sesuai risiko dengan standar setara bagi semua pemasok.",
+      "C": "Larang kiriman satu wilayah meski tangkapan berasal dari cekungan lain.",
+      "D": "Pakai reputasi provinsi sebagai penyaring utama yang cepat.",
+      "E": "Izinkan seluruh kiriman demi menjaga solidaritas."
+    },
+    "kunci": "B",
+    "pembahasan": "Standar risiko menjaga kesehatan dan perlakuan setara. Larangan seluruh wilayah menggeneralisasi satu lokasi."
+  },
+  {
+    "topik": "Nasionalisme",
+    "soal": "Kompetisi pemetaan sungai menampilkan logo besar lembaga pusat dan hanya menyebut relawan dalam daftar hadir. Perbaikan yang memupuk rasa memiliki ialah ...",
+    "opsi": {
+      "A": "Tambahkan jumlah relawan tanpa menjelaskan tugas atau hasil.",
+      "B": "Berikan hadiah individu hanya kepada pencatat terbanyak.",
+      "C": "Hapus nama semua lembaga supaya tak ada perbandingan.",
+      "D": "Publikasikan peta hanya untuk lembaga pemberi dana.",
+      "E": "Jelaskan pembagian peran pengukuran, verifikasi, dan koordinasi serta beri akses hasil kepada peserta."
+    },
+    "kunci": "E",
+    "pembahasan": "Rasa memiliki tumbuh saat kerja dan hasilnya dapat dikenal para penyumbang. Jumlah relawan saja tidak menjelaskan peran mereka."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Data debit mencatat beberapa jam kosong saat alat dirawat. Pelapor diminta mengisi angka tinggi agar proyek pengendalian banjir disetujui. Langkah tepat ialah ...",
+    "opsi": {
+      "A": "Isi angka dari alat lama tanpa menyebut perbedaan metode.",
+      "B": "Hilangkan hari perawatan tanpa menjelaskan pengurangan periode.",
+      "C": "Gunakan angka maksimum hari itu sebagai hasil pengukuran.",
+      "D": "Laporkan hanya total bulanan agar kekosongan tak terlihat.",
+      "E": "Tandai data hilang, pertahankan log perawatan, dan pisahkan estimasi yang dapat dijelaskan dari pengukuran."
+    },
+    "kunci": "E",
+    "pembahasan": "Pelaporan jujur membedakan bukti dan estimasi. Total bulanan masih bisa bias jika data kosong disembunyikan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pemasok alat ukur menyewa adik dari anggota panel selama tender. Anggota itu tidak punya saham dan tak menandatangani kontrak. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Izinkan membaca tawaran pesaing tanpa memberikan angka.",
+      "B": "Ungkap hubungan dan alihkan peran penilaian serta aksesnya pada tender.",
+      "C": "Biarkan menilai karena tidak memiliki saham.",
+      "D": "Gugurkan perusahaan langsung tanpa memeriksa dasar prosedural.",
+      "E": "Sembunyikan hubungan asal nilai sesuai rata-rata."
+    },
+    "kunci": "B",
+    "pembahasan": "Hubungan keluarga dapat menimbulkan konflik meski tanpa saham. Membaca tawaran tetap memberi akses sensitif pada proses."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Warga mengirim sampel air dan meminta nama sungai dirahasiakan. Laporan teknis harus memberi informasi lokasi yang cukup untuk penanganan. Caranya ialah ...",
+    "opsi": {
+      "A": "Janji semua detail akan disembunyikan dari petugas penanganan.",
+      "B": "Publikasikan formulir asli agar temuan bisa diperiksa semua orang.",
+      "C": "Berikan lokasi terperinci kepada penangan berwenang dan terbitkan ringkasan sesuai kebutuhan tanpa mengidentifikasi pelapor.",
+      "D": "Ubah koordinat menjadi titik lain agar nama sungai tidak muncul.",
+      "E": "Hilangkan informasi lokasi dari catatan resmi."
+    },
+    "kunci": "C",
+    "pembahasan": "Akses terbatas memungkinkan penanganan sekaligus perlindungan pelapor. Mengubah koordinat misalnya dapat mengarahkan petugas ke lokasi salah."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Pengadaan pompa memperoleh barang sesuai harga, tetapi nomor model tak sama dengan penawaran. Vendor mengatakan kinerjanya identik. Integritas dalam menerima barang berarti ...",
+    "opsi": {
+      "A": "Terima dengan surat pribadi vendor tanpa proses perubahan.",
+      "B": "Terima karena harga tidak berubah.",
+      "C": "Tahan penerimaan item terkait dan uji kesetaraan melalui prosedur sesuai kontrak.",
+      "D": "Ubah model pada penawaran lama agar dokumen konsisten.",
+      "E": "Tolak barang lain dari vendor tanpa menguji kesesuaiannya."
+    },
+    "kunci": "C",
+    "pembahasan": "Harga yang sama tak membuktikan kesesuaian fungsi. Surat pribadi belum menggantikan verifikasi dan otorisasi perubahan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Indikator “rumah terlindungi” dihitung dari jumlah alamat pendaftaran, termasuk rumah di luar daerah genangan. Langkah koreksi ialah ...",
+    "opsi": {
+      "A": "Keluarkan setiap alamat yang meragukan tanpa catatan.",
+      "B": "Verifikasi alamat dengan cakupan perlindungan dan laporkan metode serta perubahan total.",
+      "C": "Gunakan jumlah pendaftar sebagai angka perlindungan tanpa penjelasan.",
+      "D": "Alihkan istilah menjadi “hasil program” tanpa menjelaskan apa yang diukur.",
+      "E": "Anggap semua rumah belum terlindungi sampai laporan baru terbit."
+    },
+    "kunci": "B",
+    "pembahasan": "Indikator harus menghitung kondisi yang dinyatakan. Label umum mengaburkan definisi tanpa memperbaiki hitungan."
+  },
+  {
+    "topik": "Integritas",
+    "soal": "Petugas meminjam alat lapangan untuk kebun pribadi saat dinas tidak menjadwalkannya. Rekan menyarankan pencatatan sebagai kalibrasi. Tindakan tepat ialah ...",
+    "opsi": {
+      "A": "Tukar alat dengan kepunyaan pribadi tanpa persetujuan.",
+      "B": "Hapus kepemilikan alat dari daftar inventaris.",
+      "C": "Catat penggunaan sebenarnya, hentikan pemakaian tanpa dasar, dan ikuti prosedur penanganan aset.",
+      "D": "Biarkan jika alat kembali pada hari yang sama.",
+      "E": "Tulis kalibrasi karena alat memang diuji saat digunakan."
+    },
+    "kunci": "C",
+    "pembahasan": "Waktu kosong tidak mengizinkan pemakaian pribadi dan catatan harus akurat. Uji kebetulan tidak membuat peminjaman pribadi menjadi kalibrasi dinas."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Pintu air rusak dan warga usul membuka pintu cadangan tanpa arahan karena air mulai naik. Tindakan bela negara ialah ...",
+    "opsi": {
+      "A": "Gunakan satu kabar warga sebagai dasar pengalihan aliran.",
+      "B": "Tutup semua jalur air sebelum laporan teknis.",
+      "C": "Buka cadangan sesuai pengalaman warga tanpa memeriksa dampak hilir.",
+      "D": "Tunggu petugas datang tanpa memperingatkan warga sekitar.",
+      "E": "Laporkan kondisi, bantu sampaikan peringatan resmi, dan serahkan pengoperasian kepada petugas."
+    },
+    "kunci": "E",
+    "pembahasan": "Koordinasi memperhitungkan dampak di hulu dan hilir. Pembukaan tanpa arahan dapat memindahkan risiko."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Anak-anak menyeberangi arus dengan jalan pintas saat jembatan ditutup. Peran warga yang tepat ialah ...",
+    "opsi": {
+      "A": "Laporkan pola penyeberangan dan bantu mengarahkan keluarga ke rute resmi yang aman.",
+      "B": "Larang berangkat sekolah sepanjang musim hujan tanpa menilai rute lain.",
+      "C": "Catat nama anak di grup terbuka sebagai peringatan.",
+      "D": "Pindahkan rambu tutup lebih jauh agar anak tidak melihatnya.",
+      "E": "Buat lintasan tali sendiri agar jalan pintas tetap dipakai."
+    },
+    "kunci": "A",
+    "pembahasan": "Pengalihan resmi mengatasi risiko sambil mempertahankan kegiatan sekolah. Lintasan improvisasi belum teruji."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Sistem peringatan banjir mengirim pesan yang tidak dapat dibedakan dari iklan. Tindak lanjut yang mendukung kesiapsiagaan ialah ...",
+    "opsi": {
+      "A": "Alihkan semua peringatan ke satu aplikasi tanpa uji jangkauan.",
+      "B": "Buat kode rahasia yang hanya diketahui relawan.",
+      "C": "Uji pesan bertanda resmi dan instruksi tindakan yang jelas pada beberapa jenis telepon.",
+      "D": "Gunakan huruf kapital seluruhnya tanpa tanda sumber.",
+      "E": "Kirim pesan lebih sering dengan format yang sama."
+    },
+    "kunci": "C",
+    "pembahasan": "Pengenal dan instruksi mengatasi masalah pembacaan; uji beberapa perangkat menilai jangkauan. Pengulangan format lama belum membuatnya dikenali."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Kelompok gotong royong ingin mengambil sampah dari sungai setelah hujan lebat. Petugas belum menentukan keamanan debit. Pilihan bela negara ialah ...",
+    "opsi": {
+      "A": "Pindahkan sampah ke hulu agar tak terlihat dari permukiman.",
+      "B": "Batalkan semua bentuk bantuan selama musim hujan.",
+      "C": "Masuk dengan kelompok paling berpengalaman tanpa menunggu arahan.",
+      "D": "Tunda kerja di air, koordinasikan penilaian, dan bantu kegiatan aman di luar aliran.",
+      "E": "Lakukan pada malam hari agar tidak mengganggu lalu lintas."
+    },
+    "kunci": "D",
+    "pembahasan": "Kontribusi tetap berjalan di lokasi aman sambil menunggu penilaian. Pengalaman kelompok bukan pengganti informasi debit."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Peta evakuasi banjir tersimpan di ruang kantor yang terkunci pada malam hari. Perbaikan kesiapsiagaan berarti ...",
+    "opsi": {
+      "A": "Kirim peta hanya lewat surel instansi.",
+      "B": "Simpan kunci kantor pada satu pengurus yang tinggal jauh.",
+      "C": "Publikasikan alamat pribadi semua pemilik rumah dekat titik kumpul.",
+      "D": "Ubah rute menjadi ingatan lisan tanpa acuan tetap.",
+      "E": "Pasang acuan resmi yang tahan cuaca di lokasi publik dan uji pemahaman warga pada jam malam."
+    },
+    "kunci": "E",
+    "pembahasan": "Ketersediaan fisik dan pengujian memastikan peta bisa digunakan saat diperlukan. Surel internal tidak menjawab akses warga malam hari."
+  },
+  {
+    "topik": "Bela Negara",
+    "soal": "Seorang warga melihat pesan donasi bencana dengan nomor rekening berbeda dari pengumuman resmi. Partisipasi bela negara yang tepat adalah ...",
+    "opsi": {
+      "A": "Verifikasi pengelola, laporkan kanal mencurigakan, dan bagikan rujukan donasi yang sudah dipastikan.",
+      "B": "Sebarkan identitas orang yang meneruskan pesan pertama.",
+      "C": "Teruskan keduanya agar calon donor memilih sendiri.",
+      "D": "Kirim sedikit uang untuk menguji balasan pengirim.",
+      "E": "Laporkan semua donasi sebagai penipuan tanpa bukti."
+    },
+    "kunci": "A",
+    "pembahasan": "Verifikasi dan rujukan menjaga bantuan sampai ke tujuan. Transfer percobaan tidak membuktikan legitimasi."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Forum membahas relokasi titik pembuangan sampah. Warga di hilir mendapat undangan, tetapi pilihan lokasi diselesaikan sebelum masukan mereka. Penerapan sila keempat ialah ...",
+    "opsi": {
+      "A": "Tetapkan setiap masukan sebagai syarat veto mutlak.",
+      "B": "Sahkan dahulu agar jadwal tidak berubah, kemudian lampirkan komentar hilir.",
+      "C": "Serahkan hasil akhir kepada pihak pemborong.",
+      "D": "Pilih lokasi berdasarkan tanda tangan terbanyak saja.",
+      "E": "Kaji kembali pilihan secara terbuka berdasarkan masukan hulu dan hilir sebelum menetapkan lokasi."
+    },
+    "kunci": "E",
+    "pembahasan": "Musyawarah harus memberi masukan peluang mengubah keputusan. Lampiran setelah penetapan kurang berarti bagi pihak hilir."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Kantor menolak menjelaskan batas inspeksi lingkungan karena kritik warga dinilai mengganggu. Prinsip konstitusional menuntut ...",
+    "opsi": {
+      "A": "Tunjuk pelaku usaha sebagai satu-satunya penafsir dasar inspeksi.",
+      "B": "Berikan dasar dan cakupan inspeksi yang dapat dibuka sambil memeriksa pengecualian secara sah.",
+      "C": "Berikan dasar yang berbeda bagi warga dan pelaku usaha.",
+      "D": "Umumkan seluruh arsip tanpa memilih data yang dilindungi.",
+      "E": "Tutup seluruh informasi sampai warga menghentikan kritik."
+    },
+    "kunci": "B",
+    "pembahasan": "Hak informasi mendukung pengawasan dengan pengecualian yang memiliki dasar. Keterbukaan tanpa pemeriksaan dapat membocorkan data yang dilindungi."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Pencemaran melintasi daerah, tetapi satu kabupaten tak berwenang bertindak di wilayah lain. Pendekatan NKRI adalah ...",
+    "opsi": {
+      "A": "Biarkan setiap kabupaten selesai bekerja sendiri sebelum bertukar hasil.",
+      "B": "Izinkan satu kabupaten menetapkan sanksi langsung di wilayah tetangga.",
+      "C": "Gabungkan semua wewenang pada satu desa yang paling terdampak.",
+      "D": "Koordinasikan pemeriksaan lintas kewenangan dengan standar bersama serta pembagian peran resmi.",
+      "E": "Hentikan pemeriksaan karena pencemar melintasi batas."
+    },
+    "kunci": "D",
+    "pembahasan": "Keterpaduan tidak menghapus batas kewenangan hukum. Sanksi langsung lintas batas oleh satu kabupaten belum tentu sah."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Perayaan sungai menampilkan upacara dari dua kelompok yang membatasi bagian mana boleh dipertontonkan. Tindakan selaras Bhinneka Tunggal Ika ialah ...",
+    "opsi": {
+      "A": "Samakan seluruh upacara menjadi satu rangkaian standar.",
+      "B": "Pisahkan pengunjung menurut komunitas asal.",
+      "C": "Hormati batas tiap komunitas dan rancang ruang bersama untuk bagian yang diizinkan.",
+      "D": "Pertunjukkan semua bagian karena acara terbuka untuk umum.",
+      "E": "Undang hanya kelompok yang membolehkan perekaman penuh."
+    },
+    "kunci": "C",
+    "pembahasan": "Persatuan berjalan melalui penghormatan batas tradisi. Peragaan penuh dapat mengorbankan persetujuan komunitas."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Dari dua jalur, jalur pertama menyenangkan lebih banyak pesepeda, jalur kedua menyambungkan satu-satunya akses jalan kaki ke tempat evakuasi. Pertimbangan keadilan sosial terutama mendukung ...",
+    "opsi": {
+      "A": "Utamakan jalur kedua berdasarkan kebutuhan keselamatan yang belum punya alternatif.",
+      "B": "Utamakan jalur pertama semata karena jumlah pengguna.",
+      "C": "Bagi dana nominal sama walau tidak ada jalur yang selesai.",
+      "D": "Undi karena kedua pengguna sama-sama warga.",
+      "E": "Cari jalur yang paling mudah difoto sebagai bukti kerja."
+    },
+    "kunci": "A",
+    "pembahasan": "Ketiadaan akses keselamatan adalah hambatan esensial. Jumlah pengguna rekreasi saja tidak mengukur tingkat kebutuhan."
+  },
+  {
+    "topik": "Empat Konsensus Kebangsaan",
+    "soal": "Panitia hendak melarang kegiatan warga pada semua bantaran selama satu tahun padahal risiko hanya terpetakan di beberapa titik. Pemeriksaan sesuai negara hukum ialah ...",
+    "opsi": {
+      "A": "Biarkan tiap petugas menafsirkan batasnya sendiri tanpa pedoman.",
+      "B": "Hilangkan semua pembatasan karena tidak semua titik berisiko.",
+      "C": "Pertahankan larangan karena pencegahan selalu lebih baik.",
+      "D": "Uji dasar, proporsionalitas, cakupan, dan masa larangan dengan peta risiko yang ada.",
+      "E": "Perpanjang cakupan agar petugas mudah mengingat aturan."
+    },
+    "kunci": "D",
+    "pembahasan": "Alasan keselamatan perlu pembatasan yang sepadan dengan fakta risiko. Penghapusan seluruh batas dapat mengabaikan titik yang benar-benar berbahaya."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Peta menandai tiga titik genangan dari laporan warga. Hanya satu titik diperiksa petugas, dan pemeriksaan menguatkan laporan di titik itu.” Catatan apa yang paling tepat menyertai peta?",
+    "opsi": {
+      "A": "Petugas menemukan dua titik tambahan setelah menerima tiga laporan warga.",
+      "B": "Satu titik telah diverifikasi; dua titik lain masih berstatus laporan warga.",
+      "C": "Dua titik yang belum dikunjungi harus dikeluarkan meski peta menandainya sebagai laporan.",
+      "D": "Ketiga titik terverifikasi karena pemeriksaan sesuai dengan salah satu laporan.",
+      "E": "Laporan warga tidak memperlihatkan lokasi genangan sampai petugas berkunjung."
+    },
+    "kunci": "B",
+    "pembahasan": "Bukti pemeriksaan hanya meliputi titik yang dikunjungi. Kesamaan satu hasil tidak mengonfirmasi dua laporan lainnya."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Tanda siaga dipasang untuk warga yang tinggal di bagian rendah dan di lampu jalan.” Revisi paling jelas apabila tanda ditujukan bagi warga bagian rendah dan dipasang pada lampu jalan ialah ...",
+    "opsi": {
+      "A": "Tanda siaga untuk warga kawasan rendah dipasang pada tiang lampu jalan.",
+      "B": "Warga memasang lampu dan tanda di bagian rendah sebagai tujuan.",
+      "C": "Bagi warga yang tinggal di bagian rendah dan di tiang lampu jalan, tanda dipasang.",
+      "D": "Tanda siaga bagi warga lampu jalan dipasang di bagian rendah.",
+      "E": "Tanda siaga dipasang untuk tinggal di kawasan rendah."
+    },
+    "kunci": "A",
+    "pembahasan": "Rumusannya memisahkan sasaran dari lokasi pemasangan. Koordinasi kedua frasa tempat tetap membuat keduanya tampak menerangkan tempat tinggal."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Kunjungan pelajar naik sejak pameran sungai dibuka. Tim menyatakan pemahaman mereka terhadap pencemaran telah membaik.” Bukti yang tepat ialah ...",
+    "opsi": {
+      "A": "Daftar sekolah dengan paling banyak peserta.",
+      "B": "Peringkat pameran menurut keramaian akhir pekan.",
+      "C": "Jumlah peta sungai yang dibagikan.",
+      "D": "Angket minat pada kunjungan sekolah berikutnya.",
+      "E": "Penilaian pemahaman sebelum dan sesudah pada peserta serta kelompok pembanding yang sebanding."
+    },
+    "kunci": "E",
+    "pembahasan": "Klaim menyangkut perubahan pemahaman. Banyaknya pengunjung atau minat tidak mengukur perubahan tersebut."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Air diambil dari dua titik hilir. ___, air di titik hulu belum dapat diambil karena akses ditutup.” Kata yang menandai perbandingan kondisi dengan tepat ialah ...",
+    "opsi": {
+      "A": "Sementara itu",
+      "B": "Dengan demikian",
+      "C": "Singkatnya",
+      "D": "Oleh sebab itu",
+      "E": "Untuk itu"
+    },
+    "kunci": "A",
+    "pembahasan": "Dua operasi pengambilan digambarkan dalam kondisi berbeda. Yang terjadi di hilir tidak dinyatakan sebagai penyebab penutupan akses hulu."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Setelah vegetasi tepian ditambah, satu titik menunjukkan penurunan erosi. Pengamatan di titik lain belum selesai.” Judul yang sesuai adalah ...",
+    "opsi": {
+      "A": "Penambahan Vegetasi Memperparah Erosi Tepian",
+      "B": "Vegetasi Dipastikan Menghentikan Erosi Semua Titik",
+      "C": "Seluruh Titik Menunjukkan Hasil yang Sama",
+      "D": "Erosi Menurun di Satu Titik setelah Penambahan Vegetasi Tepian",
+      "E": "Pengamatan Selesai dan Erosi Seluruh Sungai Turun"
+    },
+    "kunci": "D",
+    "pembahasan": "Judul membatasi hasil pada satu titik dan menjaga hubungan waktu. Klaim efek di semua titik melampaui data."
+  },
+  {
+    "topik": "Bahasa Indonesia",
+    "soal": "“Relawan dapat menggunakan peta lama selama jalur utama belum berubah. Jika jalur berubah, gunakan peta revisi.” Fungsi kalimat kedua ialah ...",
+    "opsi": {
+      "A": "Menyebut alasan semua peta lama harus dibuang saat ini.",
+      "B": "Menentukan tindakan ketika syarat memakai peta lama tidak lagi terpenuhi.",
+      "C": "Menarik izin penggunaan peta sebelum syaratnya berubah.",
+      "D": "Menjelaskan bahwa revisi menyebabkan perubahan jalur.",
+      "E": "Menyatakan peta lama dan revisi harus dipakai bersama."
+    },
+    "kunci": "B",
+    "pembahasan": "Kalimat kedua menangani kondisi alternatif. Izin pertama tetap berlaku selama syarat awal terpenuhi."
+  }
+]
