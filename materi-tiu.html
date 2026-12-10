@@ -3,263 +3,1610 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pelajari 10 tipe soal TIU SKD dengan contoh Paket 40 dan pembahasan langkah demi langkah.">
-  <title>Materi &amp; Contoh TIU — Try Out SKD</title>
+  <meta name="description" content="Panduan lengkap TIU SKD CPNS berbasis pendekatan GASING: fondasi hitung cepat, seluruh subpola Numerik, Verbal, dan Figural, contoh terbahas dari bank soal, serta rencana latihan.">
+  <title>Materi &amp; Contoh TIU Lengkap | Try Out SKD</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="study-ui.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#konten-utama">Langsung ke isi</a>
   <header class="masthead">
-    <div class="shell masthead-inner study-masthead">
-      <a class="site-name" href="index.html">Try Out SKD</a>
+    <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
+    <div class="shell masthead-inner">
+      <a class="site-name" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <rect x="2" y="2" width="5" height="5" rx="1" fill="currentColor"/>
+            <rect x="9" y="2" width="5" height="5" rx="1" fill="currentColor" opacity=".55"/>
+            <rect x="2" y="9" width="5" height="5" rx="1" fill="currentColor" opacity=".55"/>
+            <rect x="9" y="9" width="5" height="5" rx="1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Try Out SKD</span>
+      </a>
       <nav class="site-nav" aria-label="Menu utama">
         <a href="materi-tiu.html" aria-current="page">Materi &amp; Contoh</a>
         <a href="latihan-tiu.html">Latihan Soal</a>
         <a href="index.html#paket-skd">Paket SKD</a>
       </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Ganti ke mode gelap">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 1.5a6.5 6.5 0 1 0 6.5 6.5A5 5 0 0 1 8 1.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="theme-toggle-text">Gelap</span>
+      </button>
     </div>
   </header>
-  <main class="shell">
-    <header class="intro study-intro">
-      <p class="eyebrow">Tes Intelegensia Umum</p>
-      <h1>Materi &amp; Contoh TIU</h1>
-      <p>Pelajari 10 tipe soal TIU: cara membaca soal, membuat model, dan memeriksa jawaban. Ikuti pembahasan dari Paket 40 sebelum mengerjakan latihan sendiri.</p>
-    </header>
-    <nav class="section-nav" aria-label="Bagian materi TIU">
-      <ul>
-        <li><a href="#numerik">Numerik</a></li>
-        <li><a href="#verbal">Verbal</a></li>
-        <li><a href="#figural">Figural</a></li>
-        <li><a href="#sumber">Sumber</a></li>
-      </ul>
-    </nav>
 
-    <div class="study-content">
-      <aside class="study-note" aria-labelledby="cara-belajar">
-        <h2 id="cara-belajar">Cara belajar</h2>
-        <p>Mulai dari yang mudah dibayangkan, tulis modelnya, lalu ringkas setelah paham. Urutan <strong>konkret → abstrak → mencongak</strong> digunakan dalam pelatihan GASING (Gampang, Asyik, dan Menyenangkan). Panah logika, tabel slot, dan pelacakan gambar di halaman ini adalah <strong>adaptasi untuk TIU, bukan materi resmi GASING</strong>.</p>
-        <p>Tentukan apa yang diminta, buat model kecil, lalu cek dengan satuan, hitung balik, atau contoh lain. Belajar tanpa timer dulu. Catat jawaban benar, soal yang masih ditebak, dan langkah yang perlu diperbaiki. Mulai mencatat waktu setelah ketepatan stabil.</p>
-        <p>Penomoran di bawah mengikuti bank Paket 40–58: <strong>35 soal TIU per paket, nomor 31–65</strong>. Ini bank latihan, bukan soal resmi CAT.</p>
+  <main class="shell" id="konten-utama">
+    <header class="intro" id="atas">
+      <h1>Materi &amp; Contoh TIU Lengkap</h1>
+      <p>Panduan menyeluruh Tes Intelegensia Umum (TIU) berbasis alur belajar GASING: pahami model konkretnya, ringkas menjadi aturan sederhana, lalu latih mencongak. Setiap subpola dilengkapi contoh asli dari bank soal dan daftar jebakan umum.</p>
+      <ul class="intro-meta" aria-label="Cakupan panduan">
+        <li>Fondasi Hitung GASING</li>
+        <li class="meta-sep" aria-hidden="true">·</li>
+        <li>24 Subpola Numerik</li>
+        <li class="meta-sep" aria-hidden="true">·</li>
+        <li>4 Kelompok Verbal</li>
+        <li class="meta-sep" aria-hidden="true">·</li>
+        <li>Kamus 8 Transformasi Figural</li>
+      </ul>
+    </header>
+
+    <details class="mobile-toc" data-mobile-toc>
+      <summary>
+        <span>Daftar isi materi</span>
+        <span class="mobile-toc-hint">Buka / tutup</span>
+      </summary>
+      <nav class="mobile-toc-body" aria-label="Daftar isi cepat ponsel">
+        <div class="mobile-toc-grid">
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">Fondasi &amp; GASING</p>
+            <ul class="toc-list">
+              <li><a href="#gasing">Prinsip GASING &amp; peta TIU</a></li>
+              <li><a href="#dasar-hitung">Penjumlahan &amp; pengurangan cepat</a></li>
+              <li><a href="#kali-bagi">Perkalian bintang &amp; bagi tanpa rumah</a></li>
+              <li><a href="#kuadrat-pecahan">Kuadrat cepat &amp; pecahan-persen</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">Kemampuan Numerik</p>
+            <ul class="toc-list">
+              <li><a href="#berhitung">Berhitung (5 subpola)</a></li>
+              <li><a href="#deret-angka">Deret angka (6 subpola)</a></li>
+              <li><a href="#perbandingan-kuantitatif">Perbandingan &amp; Kecukupan Data</a></li>
+              <li><a href="#soal-cerita">Soal cerita (7 subpola)</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">Kemampuan Verbal</p>
+            <ul class="toc-list">
+              <li><a href="#analogi-verbal">Analogi kata &amp; kalimat</a></li>
+              <li><a href="#silogisme">Silogisme &amp; kamus panah</a></li>
+              <li><a href="#penalaran-induktif">Penalaran induktif</a></li>
+              <li><a href="#analitis">Penalaran analitis (5 subpola)</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">Figural &amp; Latihan</p>
+            <ul class="toc-list">
+              <li><a href="#kamus-figural">Koordinat 3×3 &amp; 8 transformasi</a></li>
+              <li><a href="#serial-figural">Serial figural (4 subpola)</a></li>
+              <li><a href="#analogi-figural">Analogi figural (4 subpola)</a></li>
+              <li><a href="#matriks-figural">Matriks &amp; ketidaksamaan figural</a></li>
+              <li><a href="#rencana-latihan">Rencana latihan &amp; cek AI</a></li>
+              <li><a href="#sumber">Sumber &amp; batas klaim</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </details>
+
+    <div class="workbook-layout">
+      <aside class="toc-sidebar" aria-label="Daftar isi materi TIU">
+        <p class="toc-sidebar-title">Daftar Isi</p>
+        <nav data-toc-nav>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">0 · Peta &amp; GASING</p>
+            <ul class="toc-list">
+              <li><a href="#gasing">Prinsip GASING &amp; peta TIU</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">1 · Fondasi Hitung</p>
+            <ul class="toc-list">
+              <li><a href="#dasar-hitung">Tambah &amp; kurang cepat</a></li>
+              <li><a href="#kali-bagi">Kali bintang &amp; bagi tanpa rumah</a></li>
+              <li><a href="#kuadrat-pecahan">Kuadrat &amp; pecahan-persen</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">2 · Kemampuan Numerik</p>
+            <ul class="toc-list">
+              <li><a href="#berhitung">Berhitung (5 subpola)</a></li>
+              <li><a href="#deret-angka">Deret angka (6 subpola)</a></li>
+              <li><a href="#perbandingan-kuantitatif">Perbandingan &amp; Kecukupan Data</a></li>
+              <li><a href="#soal-cerita">Soal cerita (7 subpola)</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">3 · Kemampuan Verbal</p>
+            <ul class="toc-list">
+              <li><a href="#analogi-verbal">Analogi kata &amp; kalimat</a></li>
+              <li><a href="#silogisme">Silogisme &amp; kamus panah</a></li>
+              <li><a href="#penalaran-induktif">Penalaran induktif</a></li>
+              <li><a href="#analitis">Penalaran analitis</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">4 · Kemampuan Figural</p>
+            <ul class="toc-list">
+              <li><a href="#kamus-figural">Koordinat &amp; 8 transformasi</a></li>
+              <li><a href="#serial-figural">Serial figural</a></li>
+              <li><a href="#analogi-figural">Analogi figural</a></li>
+              <li><a href="#matriks-figural">Matriks &amp; ketidaksamaan</a></li>
+            </ul>
+          </div>
+          <div class="toc-chapter">
+            <p class="toc-chapter-label">5 · Strategi &amp; Sumber</p>
+            <ul class="toc-list">
+              <li><a href="#rencana-latihan">Rencana latihan &amp; AI</a></li>
+              <li><a href="#sumber">Sumber &amp; batas klaim</a></li>
+            </ul>
+          </div>
+        </nav>
       </aside>
 
-      <section class="study-section" id="numerik" aria-labelledby="judul-numerik">
-        <header class="section-heading">
-          <p class="lesson-kicker">4 tipe · Nomor 41–54 di paket</p>
-          <h2 id="judul-numerik">Numerik</h2>
-          <p>Kenali nilai tempat, satuan, dan angka yang menjadi dasar perhitungan sebelum mencari jalan singkat.</p>
-        </header>
+      <div class="workbook-main">
+        <!-- =========================================================
+             BAGIAN 0: PETA MATERI & PENDEKATAN GASING
+        ========================================================== -->
+        <section class="study-section" id="gasing" aria-labelledby="judul-gasing">
+          <header class="section-heading">
+            <h2 id="judul-gasing">Metode GASING dan Peta Lengkap TIU SKD</h2>
+            <p class="chapter-meta">Bagian 0 · Cara berpikir dan urutan kerja sebelum mengerjakan soal</p>
+          </header>
 
-        <div class="study-note">
-          <h3>Dasar hitung: pemanasan lima menit</h3>
-          <ul>
-            <li><strong>Nilai tempat:</strong> 48 + 37 = 70 + 15 = 85. Jumlahkan kembali puluhan dan satuannya, jangan menempelkannya.</li>
-            <li><strong>Menuju angka bulat:</strong> 78 + 7 = 78 + 2 + 5 = 85. Ambil 2 dari 7 untuk mencapai 80 dulu.</li>
-            <li><strong>Pecahan dan persen:</strong> 10% berarti sepersepuluh; 25% = 1/4, 50% = 1/2, dan 75% = 3/4. Tanyakan selalu: “Persen dari nilai yang mana?”</li>
-            <li><strong>Pembulatan dan koreksi:</strong> 219 × 3 = 220 × 3 − 3 = 657. Tambahan 1 pada bilangan awal juga dikali 3. Coba langkah ini pada <a href="part40/index.html#soal-46">Paket 40 soal 46</a>.</li>
-          </ul>
-        </div>
-
-        <article class="lesson-card" id="berhitung">
-          <h3>Berhitung</h3>
-          <p>Untuk pecahan sisa, gambarkan bagian yang sama besar. Untuk persen bertahap, tulis nilai yang menjadi dasar pada setiap tahap.</p>
-          <div class="worked-example">
-            <p><strong>Pecahan sisa · <a href="part40/index.html#soal-43">Paket 40 soal 43</a></strong></p>
-            <p>Setelah 3/5 dari suatu bilangan diambil, sisanya 32. Berapa bilangan semula?</p>
+          <div class="lesson-block">
+            <h3>Apa yang kita ambil dari pendekatan GASING Prof. Yohanes Surya?</h3>
+            <p>Dalam diskusi <em>Endgame #291</em>, Prof. Yohanes Surya menekankan bahwa kesulitan berhitung umumnya bukan karena kurang pintar, melainkan karena <strong>mental block</strong> (rasa takut duluan) dan kebiasaan langsung menghafal rumus abstrak. Otak bersifat plastis: kemampuan berhitung dan menalar tumbuh ketika dilatih dari hal sederhana yang dipahami penuh, diulang rutin, lalu ditingkatkan bertahap.</p>
+            <p>Urutan belajar dalam GASING (Gampang, Asyik, dan Menyenangkan) memiliki tiga tahap berurutan:</p>
             <ol>
-              <li>Bayangkan lima kotak sama besar. Coret tiga; dua kotak tersisa bernilai 32.</li>
-              <li>Satu kotak bernilai 32 ÷ 2 = 16. Lima kotak berarti <strong>80 (A)</strong>.</li>
-              <li>Cek: 3/5 dari 80 adalah 48, dan 80 − 48 = 32.</li>
+              <li><strong>Tahap 1: Konkret (bayangkan bentuk nyatanya).</strong> Jangan langsung menuliskan persamaan aljabar jika masih ragu. Untuk pecahan 3/5, bayangkan 5 kotak sama besar. Untuk perbandingan dua barang, bayangkan semua barang seragam dulu. Untuk jadwal, gambar baris kursi atau kotak slot.</li>
+              <li><strong>Tahap 2: Abstrak (ringkas ke angka, panah, atau koordinat).</strong> Setelah mekanismenya terlihat jelas, ubah gambar tadi menjadi tulisan pendek: angka nilai tempat, panah logika <code>A → B</code>, tabel 2 kolom, atau koordinat petak <code>(baris, kolom)</code>.</li>
+              <li><strong>Tahap 3: Mencongak (hitung di luar kepala saat sudah lancar).</strong> Kecepatan bukan tujuan hari pertama, melainkan dampak dari pemahaman dasar yang kuat. Begitu paham cara memecah angka, banyak langkah perantara tidak perlu ditulis lagi di kertas buram.</li>
             </ol>
-          </div>
-          <div class="worked-example">
-            <p><strong>Persen bertahap · <a href="part40/index.html#soal-41">Paket 40 soal 41</a></strong></p>
-            <p>Nilai 6.500 turun 10%, lalu hasilnya naik 10%. Setelah dikurangi 650, nilainya 5.850. Kenaikan 10% dihitung dari <strong>5.850</strong>, jadi tambahkan 585, bukan 650. Hasil akhirnya <strong>6.435 (E)</strong>.</p>
-          </div>
-        </article>
 
-        <article class="lesson-card" id="deret-angka">
-          <h3>Deret Angka</h3>
-          <p>Catat selisih antarsuku. Jika belum tampak aturan, coba siklus operasi atau pisahkan jalur ganjil dan genap. Pola harus cocok di lebih dari satu perpindahan.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-47">Paket 40 soal 47</a></strong></p>
-            <p>Lengkapi deret: 5, 14, 29, 50, …, 110, 149.</p>
-            <ol>
-              <li>Selisih awal +9, +15, +21. Selisihnya sendiri bertambah 6 setiap langkah.</li>
-              <li>Langkah berikutnya +27, jadi 50 + 27 = <strong>77 (A)</strong>.</li>
-              <li>Lanjutkan untuk mengecek: 77 + 33 = 110 dan 110 + 39 = 149.</li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="lesson-card" id="perbandingan-kuantitatif">
-          <h3>Perbandingan Kuantitatif</h3>
-          <p>Samakan satuan dan dasar perbandingan. Untuk laju, bandingkan hasil per menit atau hasil dalam durasi yang sama; jumlah saja tidak cukup.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-50">Paket 40 soal 50</a></strong></p>
-            <p>P menghasilkan 330 unit dalam 33 menit; Q menghasilkan 481 unit dalam 48 menit. Siapa yang lajunya lebih tinggi?</p>
-            <ol>
-              <li>Laju P adalah 330 ÷ 33 = 10 unit per menit.</li>
-              <li>Dalam 48 menit, laju P setara 480 unit. Q mencapai 481 unit dalam waktu yang sama.</li>
-              <li><strong>Laju Q lebih besar (E)</strong>, tanpa perlu menghitung desimal 481 ÷ 48.</li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="lesson-card" id="soal-cerita">
-          <h3>Soal Cerita</h3>
-          <p>Tulis yang diketahui dan satuan yang diminta. Jika ada dua jenis barang, coba hitung seolah semua barang berjenis sama, lalu koreksi selisihnya.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-54">Paket 40 soal 54</a></strong></p>
-            <p>Ada 16 paket dengan isi total 75 unit. Paket kecil berisi 4 unit, paket besar 5 unit. Berapa paket besar?</p>
-            <ol>
-              <li>Jika semua paket kecil, totalnya 16 × 4 = 64 unit.</li>
-              <li>Selisih 75 − 64 = 11 unit. Setiap paket besar menambah satu unit, jadi ada <strong>11 paket besar (B)</strong>.</li>
-              <li>Cek 11 paket besar dan 5 paket kecil: 55 + 20 = 75 unit.</li>
-            </ol>
-          </div>
-        </article>
-        <a class="study-button" href="latihan-tiu.html#numerik">Kerjakan latihan numerik</a>
-      </section>
-
-      <section class="study-section" id="verbal" aria-labelledby="judul-verbal">
-        <header class="section-heading">
-          <p class="lesson-kicker">3 tipe · Nomor 31–40 di paket</p>
-          <h2 id="judul-verbal">Verbal</h2>
-          <p>Bedakan yang <strong>pasti</strong> menurut premis, yang <strong>mungkin</strong>, dan yang <strong>paling didukung</strong> oleh bukti.</p>
-        </header>
-
-        <article class="lesson-card" id="silogisme">
-          <h3>Silogisme</h3>
-          <p>Ringkas premis tanpa membalik maknanya. “A hanya jika B” berarti “jika A, maka B” (A → B), bukan kebalikannya. “Ada A yang B” tidak berarti semua A adalah B.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-31">Paket 40 soal 31</a></strong></p>
-            <p>Pengaduan yang dialihkan ke provinsi harus bernomor lacak. Pengaduan tanpa nomor lacak selesai di loket. K tidak selesai di loket.</p>
-            <ol>
-              <li>Andaikan K tidak punya nomor lacak. Menurut aturan, K harus selesai di loket. Ini bertentangan dengan fakta.</li>
-              <li>K pasti bernomor lacak. Tetapi aturan tidak mengatakan semua yang bernomor dialihkan, jadi <strong>belum diketahui apakah K dialihkan ke provinsi (E)</strong>.</li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="lesson-card" id="penalaran-induktif">
-          <h3>Penalaran Induktif</h3>
-          <p>Pisahkan apa yang diamati dari dugaan penyebabnya. Cari faktor lain yang ikut berubah dan jangan menarik kesimpulan lebih luas dari sampel.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-37">Paket 40 soal 37</a></strong></p>
-            <p>Barang terjual lebih cepat di empat kios yang memasang contoh pakai. Kios pembanding tanpa contoh juga menjual dengan harga lebih tinggi.</p>
-            <ol>
-              <li>Ada dua hal yang berbeda: pemakaian contoh dan harga.</li>
-              <li>Data belum memisahkan pengaruh keduanya. Pilihan yang didukung adalah <strong>kendalikan harga ketika menguji pengaruh contoh pakai (A)</strong>.</li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="lesson-card" id="analitis">
-          <h3>Analitis</h3>
-          <p>Isi posisi yang sudah pasti, lalu tulis aturan urutan. Satu susunan sah cukup untuk menunjukkan bahwa sesuatu mungkin; satu susunan yang menyangkalnya cukup untuk menggugurkan klaim “pasti”.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-39">Paket 40 soal 39</a></strong></p>
-            <p>Arsip ada di slot 3, tepat satu slot setelah Laporan. Bahan ada di slot 6. Kamera harus sebelum Arsip. Berapa slot berbeda yang mungkin untuk Kamera?</p>
-            <ol>
-              <li>Isi posisi tetap: 2 = Laporan, 3 = Arsip, 6 = Bahan.</li>
-              <li>Dari dua slot sebelum Arsip, slot 2 sudah terisi. Kamera hanya bisa di slot 1; dua modul yang lain dapat mengisi slot 4 dan 5.</li>
-              <li>Yang dihitung adalah posisi Kamera, bukan banyak jadwal: <strong>1 slot (D)</strong>.</li>
-            </ol>
-          </div>
-        </article>
-        <a class="study-button" href="latihan-tiu.html#verbal">Kerjakan latihan verbal</a>
-      </section>
-
-      <section class="study-section" id="figural" aria-labelledby="judul-figural">
-        <header class="section-heading">
-          <p class="lesson-kicker">3 tipe · Nomor 55–65 di paket</p>
-          <h2 id="judul-figural">Figural</h2>
-          <p>Lacak posisi dan jenis tanda secara terpisah. Pada panel 3 × 3, tulis koordinat (baris, kolom) dari kiri atas; lingkaran kosong berbeda dari petak tanpa tanda.</p>
-        </header>
-
-        <article class="lesson-card" id="serial-figural">
-          <h3>Serial Figural</h3>
-          <p>Catat perpindahan satu tanda dari panel ke panel. Jika ada lebih dari satu tanda, masing-masing bisa punya siklus sendiri.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-58">Paket 40 soal 58</a></strong></p>
-            <p>Di mana posisi kedua tanda pada panel 7?</p>
-            <div class="figure-sequence">
-              <figure><img src="part40/images/figural-76c0b59a398895ae8e6d.png" width="82" height="82" alt="Hitam di (1,1), lingkaran kosong di (1,2)." loading="lazy"><figcaption>Panel 1</figcaption></figure>
-              <figure><img src="part40/images/figural-5bd1eca0a5ce80032369.png" width="82" height="82" alt="Hitam di (1,3), lingkaran kosong di (3,2)." loading="lazy"><figcaption>Panel 2</figcaption></figure>
-              <figure><img src="part40/images/figural-1f850d9773196382a100.png" width="82" height="82" alt="Hitam di (3,3), lingkaran kosong di (2,3)." loading="lazy"><figcaption>Panel 3</figcaption></figure>
-              <figure><img src="part40/images/figural-f0f9246a68a1f6639d86.png" width="82" height="82" alt="Hitam di (3,1), lingkaran kosong di (1,2)." loading="lazy"><figcaption>Panel 4</figcaption></figure>
-              <figure><img src="part40/images/figural-a7d8d27eef39f3a91575.png" width="82" height="82" alt="Hitam di (1,1), lingkaran kosong di (3,2)." loading="lazy"><figcaption>Panel 5</figcaption></figure>
-              <figure><img src="part40/images/figural-47d11d2928cf8cd4a68c.png" width="82" height="82" alt="Hitam di (1,3), lingkaran kosong di (2,3)." loading="lazy"><figcaption>Panel 6</figcaption></figure>
+            <div class="mental-box">
+              <p class="mental-label">Batas penerapan yang jujur</p>
+              <p>Teknik hitung cepat dan mencongak GASING paling langsung diterapkan pada bagian <strong>Numerik</strong>. Untuk bagian <strong>Verbal</strong> (panah logika, tabel slot, filter bukti) dan <strong>Figural</strong> (koordinat 3×3 dan pelacakan satu ciri), panduan ini mengadaptasi semangat yang sama: mengubah hal rumit menjadi model kecil sebelum menjawab. Itu adalah adaptasi untuk TIU, bukan klaim materi resmi GASING.</p>
             </div>
+          </div>
+
+          <div class="lesson-block">
+            <h3>Satu alur kerja 4 langkah untuk semua soal TIU</h3>
+            <p>Setiap kali bertemu soal TIU jenis apa pun, jalankan empat langkah ini secara disiplin agar tetap tenang dan tidak terkecoh:</p>
             <ol>
-              <li>Hitam berjalan dua petak di tepi searah jarum jam: kiri atas → kanan atas → kanan bawah → kiri bawah.</li>
-              <li>Lingkaran kosong mengulang (1,2) → (3,2) → (2,3). Kedua pola cocok dengan panel 4–6.</li>
-              <li>Setelah panel 6, <strong>hitam di (3,3) dan lingkaran kosong di (1,2) (B)</strong>.</li>
+              <li><strong>Tentukan persis apa yang ditanya.</strong> Perhatikan kata kunci dan satuannya: <em>bilangan semula</em> atau <em>sisa</em>, <em>laju per menit</em> atau <em>jumlah total</em>, <em>pasti benar</em> atau <em>paling didukung bukti</em>, <em>minimum perjalanan</em> (bulatkan ke atas) atau <em>maksimum kit</em> (bulatkan ke bawah).</li>
+              <li><strong>Bangun model kecil sebelum menghitung.</strong> Gambar kotak pecahan, tulis baris selisih deret, ubah premis menjadi panah <code>A → B</code>, tulis slot <code>1:[ ] 2:[ ] ...</code>, atau catat posisi 2 tanda pada panel gambar.</li>
+              <li><strong>Hitung atau simpulkan langkah demi langkah.</strong> Pakai pemecahan angka (nilai tempat, pembulatan + koreksi, faktor bersama). Jika langkahnya panjang, tulis hasil antara di kertas buram; mencongak tidak boleh mengorbankan ketelitian.</li>
+              <li><strong>Cek balik sebelum memilih opsi.</strong> Masukkan jawaban kembali ke cerita soal, uji aturan deret pada 2 perpindahan berikutnya, cari contoh tandingan untuk silogisme, atau cek apakah gambar perlu tukar warna. Baru pilih opsi A sampai E.</li>
             </ol>
           </div>
-        </article>
 
-        <article class="lesson-card" id="analogi-figural">
-          <h3>Analogi Figural</h3>
-          <p>Cari perubahan dari panel pertama ke kedua, lalu terapkan pada panel ketiga. Uji minimal dua tanda: tanda di tengah saja tidak bisa menunjukkan arah rotasi.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-59">Paket 40 soal 59</a></strong></p>
-            <div class="figure-sequence">
-              <figure><img src="part40/images/figural-b3ecfb2487f01d1d7877.png" width="82" height="82" alt="Hitam di (2,1), (2,3), dan (3,3); lingkaran kosong di (3,1) dan (3,2)." loading="lazy"><figcaption>Panel 1</figcaption></figure>
-              <figure><img src="part40/images/figural-f56d4f4aaf742ec64d88.png" width="82" height="82" alt="Hitam di (1,1) dan (2,1); lingkaran kosong di (1,2), (3,1), dan (3,2)." loading="lazy"><figcaption>Panel 2</figcaption></figure>
-              <figure><img src="part40/images/figural-ce44b7c0b25adffcd8b1.png" width="82" height="82" alt="Hitam di (1,3) dan (3,2); lingkaran kosong di (2,3)." loading="lazy"><figcaption>Panel 3</figcaption></figure>
+          <div class="lesson-block">
+            <h3>Peta cakupan TIU di situs ini dan kisi-kisi SKD CPNS</h3>
+            <p>Acuan resmi materi adalah <a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=16">KepmenPANRB No. 674 Tahun 2026, Lampiran I F.1.b (hlm. 16–17)</a>. Di bank latihan situs ini, setiap paket memuat <strong>35 soal TIU pada nomor 31–65</strong>. Tabel berikut memetakan seluruh jenis soal di Paket 40–58 sekaligus tipe tambahan yang muncul di <a href="part39/index.html#tiu">Paket 39</a> dan ujian CPNS umumnya.</p>
+
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Peta cakupan tipe soal TIU">
+              <table class="study-table">
+                <thead>
+                  <tr>
+                    <th>Kelompok</th>
+                    <th>Tipe soal</th>
+                    <th>Lokasi di paket</th>
+                    <th>Subpola yang dibahas di panduan ini</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Numerik</strong></td>
+                    <td>Berhitung</td>
+                    <td>Paket 40–58 (4 soal)</td>
+                    <td>Operasi campuran &amp; faktor bersama, pecahan sisa &amp; distributif, persen bertahap, selisih kuadrat, rata-rata gabungan.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Numerik</strong></td>
+                    <td>Deret Angka</td>
+                    <td>Paket 40–58 (3 soal)</td>
+                    <td>Selisih bertingkat, berselang 2 jalur, siklus 2 operasi, siklus 3 operasi, rekursif (Fibonacci modifikasi), tanda plus-minus.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Numerik</strong></td>
+                    <td>Perbandingan Kuantitatif &amp; Kecukupan Data</td>
+                    <td>Paket 40–58 (3 soal) &amp; Paket 39 (#45–52)</td>
+                    <td>Laju produksi, konsentrasi/risiko pecahan, diskon tunggal vs bertahap, titik impas biaya, perubahan luas, Kecukupan Data (1)/(2).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Numerik</strong></td>
+                    <td>Soal Cerita</td>
+                    <td>Paket 40–58 (4 soal) &amp; Paket 39 (#53–54)</td>
+                    <td>Dua jenis paket, kerja bertahap/bersama, bahan pembatas (bulat bawah), perjalanan minimum (bulat atas), jadwal KPK berfase, campuran kadar, senilai vs berbalik nilai.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Verbal</strong></td>
+                    <td>Analogi Verbal</td>
+                    <td>Paket 39 (#34–36) &amp; kisi-kisi CPNS</td>
+                    <td>Analogi pasangan kata (kalimat jembatan) dan analogi kalimat (kesetaraan struktur dan fungsi).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Verbal</strong></td>
+                    <td>Silogisme</td>
+                    <td>Paket 40–58 (3 soal) &amp; Paket 39 (#31–33)</td>
+                    <td>Rantai implikasi, kontraposisi (balik + ingkari), eliminasi disjungsi ("atau"), pengecualian (tidak ada + sebagian), saksi eksistensial (semua + ada).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Verbal</strong></td>
+                    <td>Penalaran Induktif</td>
+                    <td>Paket 40–58 (4 soal)</td>
+                    <td>Variabel pengganggu (confounder), bias sampel, beda jumlah laporan vs kejadian nyata, pola bersyarat.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Verbal</strong></td>
+                    <td>Analitis</td>
+                    <td>Paket 40–58 (3 soal) &amp; Paket 39 (#55–56)</td>
+                    <td>Urutan slot garis, pemilihan tim bersyarat (cabang), ketergantungan tugas (jalur terpanjang), penugasan tabel matriks, posisi melingkar.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Figural</strong></td>
+                    <td>Serial, Analogi, Matriks, Ketidaksamaan</td>
+                    <td>Paket 40–58 (11 soal) &amp; Paket 39 (#57–65)</td>
+                    <td>Kamus 8 transformasi 3×3, lintasan terpisah, pencerminan bergantian, geser tembus tepi, akumulasi, aturan lokal baris, 2 transformasi terpisah, 6 operasi matriks, transformasi matriks, ketidaksamaan bentuk/jumlah/rotasi.</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
-            <ol>
-              <li>Panel 1 diputar 90° searah jarum jam, lalu lingkaran hitam dan lingkaran kosong bertukar jenis.</li>
-              <li>Cek dua jejak: lingkaran kosong (3,1) menjadi hitam (1,1), dan hitam (2,1) menjadi lingkaran kosong (1,2).</li>
-              <li>Pada panel 3, dua tanda hitam menjadi lingkaran kosong di (3,3) dan (2,1). Lingkaran kosong menjadi hitam di (3,2). Hasilnya <strong>A</strong>; opsi C hanya memutar tanpa menukar jenis.</li>
-            </ol>
           </div>
-        </article>
+        </section>
 
-        <article class="lesson-card" id="matriks-figural">
-          <h3>Matriks Figural</h3>
-          <p>Uji aturan pada dua baris atau kolom lengkap sebelum mengisi panel yang hilang. Jika gambar tampak ditumpuk, periksa petak yang sama pada kedua panel.</p>
-          <div class="worked-example">
-            <p><strong>Contoh · <a href="part40/index.html#soal-62">Paket 40 soal 62</a></strong></p>
-            <figure>
-              <img src="part40/images/figural-34c349552a64e0d0ad70.png" width="272" height="272" alt="Matriks sembilan panel; dua baris lengkap dan satu tanda tanya pada panel kanan bawah." loading="lazy">
-              <figcaption>Temukan panel yang mengisi kanan bawah.</figcaption>
-            </figure>
-            <details>
-              <summary>Baca posisi petak hitam pada matriks</summary>
-              <div class="explanation">
-                <p>Koordinat dihitung dari kiri atas tiap panel kecil, bukan dari kiri atas matriks.</p>
+        <!-- =========================================================
+             BAGIAN 1: FONDASI HITUNG CEPAT GASING
+        ========================================================== -->
+        <section class="study-section" id="dasar-hitung" aria-labelledby="judul-dasar-hitung">
+          <header class="section-heading">
+            <h2 id="judul-dasar-hitung">Fondasi Hitung Cepat GASING</h2>
+            <p class="chapter-meta">Bagian 1 · Pemanasan wajib sebelum masuk soal numerik</p>
+            <p>Cara susun ke bawah dari kanan ke kiri cocok untuk kertas, tetapi lambat untuk mencongak. GASING membalik kebiasaan itu: hitung dari nilai tempat terbesar (kiri ke kanan), pecah ke angka bulat, dan kenali pola angka.</p>
+          </header>
+
+          <div class="lesson-block" id="tambah-kurang">
+            <h3>1.1 Penjumlahan dari Depan (Kiri ke Kanan) dan Pasangan 10</h3>
+            <p>Syarat paling dasar agar bisa mencongak cepat adalah hafal refleks <strong>pasangan angka yang berjumlah 10</strong>: <code>1+9</code>, <code>2+8</code>, <code>3+7</code>, <code>4+6</code>, dan <code>5+5</code>. Setelah itu, latih penjumlahan dua angka 1 digit yang hasilnya antara 11 sampai 18 (misalnya <code>8+7=15</code>, <code>9+6=15</code>, <code>7+6=13</code>).</p>
+            <p>Saat menjumlahkan dari kiri ke kanan, baca puluhan atau ratusannya lebih dulu. Jika penjumlahan di sebelah kanan menghasilkan 10 atau lebih, <strong>tambahkan 1 ke angka di kirinya</strong>, lalu ambil angka satuannya.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh A: Penjumlahan 2 digit (48 + 37)</span>
+              </div>
+              <ol>
+                <li>Jumlahkan puluhannya di depan: <code>40 + 30 = 70</code>.</li>
+                <li>Jumlahkan satuannya: <code>8 + 7 = 15</code> (lebih dari 10, artinya 1 puluhan dan 5 satuan).</li>
+                <li>Gabungkan: <code>70 + 15 = 85</code>. (Atau cara cepat: simpan 1 ke depan sehingga <code>7</code> menjadi <code>8</code>, belakangnya <code>5</code> → <strong>85</strong>).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh B: Penjumlahan 3 digit (478 + 365)</span>
+              </div>
+              <ol>
+                <li>Ratusan (depan): <code>4 + 3 = 7</code> (sementara 7 ratusan).</li>
+                <li>Puluhan (tengah): <code>7 + 6 = 13</code>. Karena lebih dari 10, tambahkan <code>1</code> ke ratusan (<code>7 → 8</code>), sisakan <code>3</code> di puluhan. Sementara terbaca <code>83_</code>.</li>
+                <li>Satuan (belakang): <code>8 + 5 = 13</code>. Tambahkan <code>1</code> ke puluhan (<code>3 → 4</code>), sisakan <code>3</code> di satuan.</li>
+                <li>Hasil langsung terbaca dari kiri ke kanan: <strong>843</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Trik Melengkapi ke Angka Bulat</span>
+              </div>
+              <p>Jika salah satu angka hampir bulat (akhiran 7, 8, atau 9), pinjam sedikit dari lawannya agar jadi kelipatan 10 atau 100:</p>
+              <ul>
+                <li><code>78 + 7</code>: 78 butuh <code>2</code> untuk jadi 80. Pecah 7 menjadi <code>2 + 5</code>, jadi <code>80 + 5 = 85</code>.</li>
+                <li><code>196 + 48</code>: 196 butuh <code>4</code> untuk jadi 200. Ambil 4 dari 48 (sisa 44), jadi <code>200 + 44 = 244</code>.</li>
+              </ul>
+            </div>
+
+            <h4>1.2 Pengurangan Cepat Tanpa Bingung "Meminjam"</h4>
+            <p>Banyak kesalahan hitung di TIU terjadi karena lupa sudah meminjam 1 pada pengurangan susun. Gunakan dua teknik GASING yang jauh lebih aman di kepala:</p>
+            <div class="compare-grid">
+              <div class="compare-panel">
+                <h4>Cara 1: Lompat ke angka bulat (jarak)</h4>
+                <p>Hitung <code>632 − 278</code> dengan bertanya: butuh berapa langkah dari 278 untuk sampai 632?</p>
                 <ul>
-                  <li>Baris pertama: panel kiri (1,1), (2,1), (2,2), (2,3), (3,2); panel tengah (1,2), (2,2), (3,1), (3,2), (3,3); panel kanan (2,2), (3,2).</li>
-                  <li>Baris kedua: panel kiri (1,1), (1,2), (1,3); panel tengah (1,3), (2,2), (2,3), (3,3); panel kanan (1,3).</li>
-                  <li>Baris ketiga: panel kiri (1,1), (1,3), (2,1), (3,1); panel tengah (1,1), (1,2), (1,3), (2,1), (2,3); panel kanan belum diketahui.</li>
+                  <li><code>278 → 300</code> naik <strong>22</strong></li>
+                  <li><code>300 → 600</code> naik <strong>300</strong></li>
+                  <li><code>600 → 632</code> naik <strong>32</strong></li>
+                  <li>Total: <code>300 + 22 + 32 = 354</code>.</li>
                 </ul>
               </div>
-            </details>
+              <div class="compare-panel">
+                <h4>Cara 2: Geser bersama (khusus angka nol)</h4>
+                <p>Selisih dua bilangan tidak berubah jika keduanya dikurangi atau ditambah angka yang sama.</p>
+                <ul>
+                  <li><code>500 − 167</code>: kurangi 1 keduanya menjadi <code>499 − 166</code>.</li>
+                  <li>Kurangi tiap digit tanpa meminjam: <code>4−1=3</code>, <code>9−6=3</code>, <code>9−6=3</code> → <strong>333</strong>.</li>
+                  <li><code>1.000 − 438 = 999 − 437 = 562</code>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lesson-block" id="kali-bagi">
+            <h3>1.3 Perkalian Cepat: Metode Bintang (Silang) dan Pembulatan + Koreksi</h3>
+            <p>Dalam GASING, perkalian 2 digit × 2 digit dilakukan dari kiri ke kanan dengan pola <strong>Depan → Silang → Belakang</strong> (sering disebut Metode Bintang). Cara ini mengelompokkan nilai tempat ratusan, puluhan, dan satuan dalam satu alur.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh A: Metode Bintang (23 × 41)</span>
+              </div>
+              <ol>
+                <li><strong>Depan × Depan (ratusan):</strong> <code>2 × 4 = 8</code> (nilainya 800).</li>
+                <li><strong>Silang Luar + Silang Dalam (puluhan):</strong> <code>(2 × 1) + (3 × 4) = 2 + 12 = 14</code> (nilainya 140).</li>
+                <li><strong>Belakang × Belakang (satuan):</strong> <code>3 × 1 = 3</code>.</li>
+                <li><strong>Gabungkan dari kiri ke kanan:</strong> <code>8</code> ditambah <code>1</code> dari puluhan = <code>9</code>; sisa puluhan <code>4</code>; satuan <code>3</code> → <strong>943</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh B: Metode Bintang dengan simpanan ganda (34 × 26)</span>
+              </div>
+              <ol>
+                <li>Depan × Depan: <code>3 × 2 = 6</code> (600).</li>
+                <li>Silang: <code>(3 × 6) + (4 × 2) = 18 + 8 = 26</code> (260). Gabung dengan 600 menjadi <code>860</code>.</li>
+                <li>Belakang × Belakang: <code>4 × 6 = 24</code>.</li>
+                <li>Total: <code>860 + 24 = 884</code>. (Menjumlahkan nilai tempat utuh <code>600 + 260 + 24</code> sering lebih anti-keliru daripada menghafal geser digit).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Alternatif lebih cepat untuk TIU: Pembulatan + Koreksi</span>
+              </div>
+              <p>Metode bintang tidak perlu dipaksakan jika salah satu angka dekat dengan kelipatan 10 atau 100. Bulatkan dulu, kalikan, lalu koreksi selisihnya:</p>
+              <ul>
+                <li><code>219 × 3</code> = <code>(220 − 1) × 3</code> = <code>660 − 3</code> = <strong>657</strong>. (Langsung terpakai pada <a href="part40/index.html#soal-46">Paket 40 soal 46</a>).</li>
+                <li><code>49 × 16</code> = <code>(50 − 1) × 16</code> = <code>800 − 16</code> = <strong>784</strong>.</li>
+                <li><code>28 × 11</code> = <code>28 × 10 + 28</code> = <code>280 + 28</code> = <strong>308</strong>.</li>
+                <li><strong>Trik pengali khusus:</strong> kali <code>5</code> = kali 10 lalu bagi 2 (<code>46 × 5 = 460 ÷ 2 = 230</code>); kali <code>25</code> = kali 100 lalu bagi 4 (<code>32 × 25 = 3.200 ÷ 4 = 800</code>).</li>
+              </ul>
+            </div>
+
+            <h4>1.4 Pembagian Tanpa "Rumah" (Porogapit)</h4>
+            <p>Alih-alih menggambar rumah porogapit panjang ke bawah, bagi langsung dari angka paling kiri dan <strong>tempelkan sisanya ke angka tepat di sebelah kanannya</strong>.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh A: Pembagian biasa (744 ÷ 6)</span>
+              </div>
+              <ol>
+                <li>Angka depan: <code>7 ÷ 6 = 1</code>, sisa <strong>1</strong>.</li>
+                <li>Gabungkan sisa <code>1</code> dengan digit kedua (<code>4</code>) menjadi <code>14</code>. Bagi: <code>14 ÷ 6 = 2</code>, sisa <strong>2</strong>.</li>
+                <li>Gabungkan sisa <code>2</code> dengan digit terakhir (<code>4</code>) menjadi <code>24</code>. Bagi: <code>24 ÷ 6 = 4</code>, sisa 0.</li>
+                <li>Baca hasil dari depan: <strong>124</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh B: Menyederhanakan pembagi besar (420 ÷ 15)</span>
+              </div>
+              <p>Jika pembagi terasa kaku (seperti 15, 25, 35, atau 45), kalikan kedua bilangan dengan 2 agar pembaginya jadi puluhan bulat:</p>
+              <p><code>420 ÷ 15</code> = <code>(420 × 2) ÷ (15 × 2)</code> = <code>840 ÷ 30</code> = <code>84 ÷ 3</code> = <strong>28</strong>.</p>
+            </div>
+
+            <div class="trap-box">
+              <p class="trap-label">Jebakan umum saat hitung cepat</p>
+              <ul>
+                <li><strong>Lupa mengalikan koreksi:</strong> <code>219 × 3</code> bukan <code>660 − 1</code>, melainkan <code>660 − 3</code>, karena angka 1 yang ditambahkan ikut dikalikan 3.</li>
+                <li><strong>Melewatkan angka 0 di tengah pembagian:</strong> Pada <code>618 ÷ 6</code>, langkah pertama <code>6 ÷ 6 = 1</code>, langkah kedua <code>1 ÷ 6 = 0</code> sisa <code>1</code> (jangan langsung lompat ke 18!), langkah ketiga <code>18 ÷ 6 = 3</code>. Hasil benar <strong>103</strong>, bukan 13.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="lesson-block" id="kuadrat-pecahan">
+            <h3>1.5 Pengkuadratan Cepat dan Peta Wajib Pecahan-Desimal-Persen</h3>
+            <p>Dalam demo podcast Prof. Yohanes Surya, siswa bisa mengkuadratkan bilangan 1 sampai 100 dalam hitungan detik bukan karena menghafal 100 hasil, melainkan karena memakai <strong>3 pola patokan</strong> berikut:</p>
+
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Pola pengkuadratan cepat GASING">
+              <table class="study-table">
+                <thead>
+                  <tr>
+                    <th>Pola angka</th>
+                    <th>Cara kerja GASING</th>
+                    <th>Contoh langkah demi langkah</th>
+                    <th>Catatan penting</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Berakhiran 5</strong><br>(15², 35², 75²)</td>
+                    <td>Kalikan puluhannya dengan kakak tingkatnya <code>n × (n + 1)</code>, lalu tempel <code>25</code> di belakang.</td>
+                    <td><code>75²</code>: <code>7 × 8 = 56</code>, tempel <code>25</code> → <strong>5.625</strong>.<br><code>45²</code>: <code>4 × 5 = 20</code>, tempel <code>25</code> → <strong>2.025</strong>.</td>
+                    <td>Berlaku untuk semua akhiran 5 karena <code>(10n+5)² = 100n(n+1) + 25</code>.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Dekat 100</strong><br>(91²–99², 101²–109²)</td>
+                    <td>Cari selisih terhadap 100 (misal <code>d</code>). Bagian depan = <code>angka ± d</code>; bagian belakang = <code>d²</code> (wajib 2 digit).</td>
+                    <td><code>97²</code> (kurang 3): <code>97 − 3 = 94</code>, <code>3² = 09</code> → <strong>9.409</strong>.<br><code>104²</code> (lebih 4): <code>104 + 4 = 108</code>, <code>4² = 16</code> → <strong>10.816</strong>.</td>
+                    <td>Jika <code>d²</code> hanya 1 digit (misal 3²=9), wajib tulis <code>09</code>. Jika 3 digit (misal 12²=144), simpan 1 ke depan.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Dekat 50</strong><br>(41²–59²)</td>
+                    <td>Pakai patokan <strong>25</strong> (asalnya dari <code>50² = 2.500</code>). Bagian depan = <code>25 ± selisih</code>; bagian belakang = <code>selisih²</code> (2 digit).</td>
+                    <td><code>58²</code> (+8): <code>25 + 8 = 33</code>, <code>8² = 64</code> → <strong>3.364</strong>.<br><code>41²</code> (−9): <code>25 − 9 = 16</code>, <code>9² = 81</code> → <strong>1.681</strong>.</td>
+                    <td>Untuk <code>62²</code> (+12): <code>25+12=37</code>, <code>12²=144</code> → tambahkan 1 ke 37 jadi <strong>3.844</strong>.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Peta wajib Pecahan, Desimal, dan Persen (modal utama TIU Numerik)</h4>
+            <p>Untuk soal CPNS, keahlian yang paling sering menghemat waktu bukanlah kuadrat besar, melainkan <strong>mengubah persen menjadi pecahan sederhana</strong> dan memakai <strong>tangga persen (10% · 5% · 1%)</strong>. Kuasai pasangan berikut di luar kepala:</p>
+
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Tabel konversi pecahan, desimal, dan persen">
+              <table class="study-table">
+                <thead>
+                  <tr>
+                    <th>Pecahan</th>
+                    <th>Desimal</th>
+                    <th>Persen</th>
+                    <th>Cara mencongak cepat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>1/2</code></td><td>0,5</td><td>50%</td><td>Bagi 2</td></tr>
+                  <tr><td><code>1/4</code> · <code>3/4</code></td><td>0,25 · 0,75</td><td>25% · 75%</td><td>Bagi 4 · atau utuh dikurangi seperempatnya</td></tr>
+                  <tr><td><code>1/5</code> · <code>2/5</code> · <code>3/5</code> · <code>4/5</code></td><td>0,2 · 0,4 · 0,6 · 0,8</td><td>20% · 40% · 60% · 80%</td><td>Bagi 5 (atau bagi 10 lalu kali 2)</td></tr>
+                  <tr><td><code>1/8</code> · <code>3/8</code> · <code>5/8</code> · <code>7/8</code></td><td>0,125 · 0,375 · 0,625 · 0,875</td><td>12,5% · 37,5% · 62,5% · 87,5%</td><td>Setengah dari <code>1/4</code>; sangat sering muncul di TIU</td></tr>
+                  <tr><td><code>1/3</code> · <code>2/3</code></td><td>0,333… · 0,667…</td><td>33,33% · 66,67%</td><td>Bagi 3; jika melihat 33,3% langsung bagi 3</td></tr>
+                  <tr><td><code>1/6</code> · <code>1/10</code> · <code>1/20</code></td><td>0,167… · 0,1 · 0,05</td><td>16,67% · 10% · 5%</td><td><code>10%</code> geser koma 1 kiri; <code>5%</code> setengah dari 10%</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="mental-box">
+              <p class="mental-label">Tangga Persen (10% · 5% · 1%)</p>
+              <p>Untuk menghitung persen sembarang tanpa menulis pecahan per 100, bangun dari 10%, 5%, dan 1%. Contoh: berapa <strong>15% dari 6.400</strong>? Hitung <code>10% = 640</code>, lalu <code>5% = setengah dari 640 = 320</code>. Jumlahkan: <code>640 + 320 = 960</code>. Contoh lain: berapa <strong>35% dari 400</strong>? <code>10% = 40</code>, maka <code>30% = 120</code>, ditambah <code>5% = 20</code> → <strong>140</strong>.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             BAGIAN 2: KEMAMPUAN NUMERIK
+        ========================================================== -->
+        <section class="study-section" id="numerik" aria-labelledby="judul-numerik">
+          <header class="section-heading">
+            <h2 id="judul-numerik">Kemampuan Numerik</h2>
+            <p class="chapter-meta">Bagian 2 · 14 soal di Paket 40–58 (nomor 41–54) + Kecukupan Data Paket 39</p>
+            <p>Semua subpola numerik di bank soal dipetakan satu per satu di bawah ini. Fokusnya: kenali struktur soalnya, buat model sederhana, lalu pakai hitung cepat GASING.</p>
+          </header>
+
+          <!-- 2.1 BERHITUNG -->
+          <div class="lesson-block" id="berhitung">
+            <h3>2.1 Berhitung (5 Subpola Lengkap)</h3>
+            <p>Soal berhitung TIU dirancang untuk menguji ketelitian dan kecerdikan menyederhanakan operasi, bukan ketekunan menghitung angka raksasa. Sebelum mengalikan atau membagi secara langsung, cek apakah ada <strong>faktor bersama</strong>, <strong>pecahan yang habis dibagi</strong>, atau <strong>pola selisih kuadrat</strong>.</p>
+
+            <h4>Subpola A: Operasi campuran dan mengeluarkan faktor bersama</h4>
+            <p>Ingat urutan operasi: kerjakan dalam kurung terlebih dahulu, lalu kali/bagi dari kiri ke kanan, terakhir tambah/kurang. Jika muncul perkalian berulang dengan angka yang sama, <strong>keluarkan angka yang sama itu dulu</strong> (sifat distributif).</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 1: Operasi campuran</span>
+                <span class="example-source"><a href="part46/index.html#soal-44">Paket 46 soal 44</a></span>
+              </div>
+              <p>Hitung nilai <code>(120 + 60) ÷ 12 × 3 − 6</code>.</p>
+              <ol>
+                <li>Dalam kurung dulu: <code>120 + 60 = 180</code>. (Atau bagi masing-masing dengan 12: <code>120÷12 = 10</code> dan <code>60÷12 = 5</code>, jumlahnya <code>15</code>).</li>
+                <li>Kali lalu kurang: <code>15 × 3 = 45</code>, lalu <code>45 − 6 = </code><strong>39 (A)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 2: Faktor bersama</span>
+                <span class="example-source"><a href="part43/index.html#soal-42">Paket 43 soal 42</a></span>
+              </div>
+              <p>Diketahui <code>x = 26 × 11</code> dan <code>y = 26 × 14</code>. Hitung <code>2y − 2x</code>.</p>
+              <ol>
+                <li>Jangan hitung <code>26 × 11</code> dan <code>26 × 14</code> secara terpisah. Keluarkan angka <code>2</code> dan faktor bersama <code>26</code>.</li>
+                <li><code>2y − 2x = 2 × (y − x) = 2 × 26 × (14 − 11)</code>.</li>
+                <li>Hitung dari yang termudah: <code>14 − 11 = 3</code>, lalu <code>2 × 3 = 6</code>, terakhir <code>26 × 6 = (20×6) + (6×6) = 120 + 36 = </code><strong>156 (B)</strong>.</li>
+              </ol>
+            </div>
+
+            <h4>Subpola B: Pecahan sisa dan pecahan distributif</h4>
+            <p>Untuk soal pecahan, pakai <strong>model kotak sama besar</strong> (konkret) agar tidak bingung membedakan "bagian yang diambil" dengan "bagian yang tersisa".</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 3: Pecahan sisa</span>
+                <span class="example-source"><a href="part40/index.html#soal-43">Paket 40 soal 43</a></span>
+              </div>
+              <p>Setelah 3/5 dari suatu bilangan dikurangi dari bilangan itu, hasilnya 32. Berapa bilangan semula?</p>
+              <div class="model-box">
+                <pre>5 kotak utuh:  [× diambil] [× diambil] [× diambil] [ sisa ] [ sisa ]
+                                                   \______ 32 ______/</pre>
+              </div>
+              <ol>
+                <li>Bilangan semula dibagi menjadi 5 kotak sama besar. Tiga kotak diambil, sehingga tersisa <strong>2 kotak</strong>.</li>
+                <li>Dua kotak bernilai 32, jadi satu kotak = <code>32 ÷ 2 = 16</code>.</li>
+                <li>Bilangan semula adalah 5 kotak = <code>5 × 16 = </code><strong>80 (A)</strong>.</li>
+                <li><strong>Cek balik:</strong> 3/5 dari 80 adalah <code>3 × 16 = 48</code>. Sisa: <code>80 − 48 = 32</code> (cocok).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 4: Pecahan distributif</span>
+                <span class="example-source"><a href="part40/index.html#soal-44">Paket 40 soal 44</a></span>
+              </div>
+              <p>Tentukan nilai <code>(1 − 1/4) × 56 + (1 − 1/9) × 126</code>.</p>
+              <ol>
+                <li>Baca <code>(1 − 1/4) × 56</code> secara konkret: "56 utuh, dikurangi seperempatnya". Seperempat dari 56 adalah <code>56 ÷ 4 = 14</code>.</li>
+                <li>Baca <code>(1 − 1/9) × 126</code>: "126 utuh, dikurangi sepersembilannya". Sepersembilan dari 126 adalah <code>126 ÷ 9 = 14</code>.</li>
+                <li>Gabungkan: <code>(56 + 126) − (14 + 14) = 182 − 28 = </code><strong>154 (C)</strong>. Jauh lebih singkat daripada mengalikan <code>3/4 × 56</code> dan <code>8/9 × 126</code>.</li>
+              </ol>
+            </div>
+
+            <h4>Subpola C: Persen bertahap (naik dan turun berantai)</h4>
+            <p>Setiap perubahan persen selalu dihitung dari <strong>nilai terakhir saat itu</strong>, bukan dari nilai paling awal. Karena itu, turun 10% lalu naik 10% <strong>tidak</strong> kembali ke angka semula.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 5: Persen bertahap</span>
+                <span class="example-source"><a href="part40/index.html#soal-41">Paket 40 soal 41</a></span>
+              </div>
+              <p>Suatu nilai semula 6.500. Nilai turun 10%, kemudian hasilnya naik 10%. Berapa nilai akhirnya?</p>
+              <ol>
+                <li><strong>Tahap 1 (turun 10% dari 6.500):</strong> 10% dari 6.500 = <code>650</code>. Saldo baru = <code>6.500 − 650 = 5.850</code>.</li>
+                <li><strong>Tahap 2 (naik 10% dari 5.850):</strong> 10% dari 5.850 = <code>585</code> (bukan 650).</li>
+                <li>Nilai akhir = <code>5.850 + 585 = </code><strong>6.435 (E)</strong>.</li>
+              </ol>
+              <div class="mental-box">
+                <p class="mental-label">Ringkas mencongak</p>
+                <p>Perubahan bersihnya adalah <code>−650 + 585 = −65</code>. Jadi hasil akhirnya tepat 65 di bawah 6.500, yaitu <code>6.435</code>. (Pola umum untuk turun <code>p%</code> lalu naik <code>p%</code>: selalu turun <code>(p/10)²%</code>; di sini turun 1% dari 6.500 = 65).</p>
+              </div>
+            </div>
+
+            <h4>Subpola D: Selisih kuadrat (a² − b²)</h4>
+            <p>Jangan pernah menghitung dua kuadrat besar satu per satu. Bayangkan persegi besar ukuran <code>a × a</code> yang pojoknya dipotong persegi kecil <code>b × b</code>. Sisa daerahnya dapat dibelah menjadi dua pita yang jika disambung membentuk satu persegi panjang berukuran <code>(a − b) × (a + b)</code>.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 6: Selisih kuadrat</span>
+                <span class="example-source"><a href="part40/index.html#soal-42">Paket 40 soal 42</a></span>
+              </div>
+              <p>Berapakah hasil <code>44² − 24²</code>? Gunakan tanda hasil yang tepat.</p>
+              <ol>
+                <li>Cari selisihnya: <code>44 − 24 = 20</code>.</li>
+                <li>Cari jumlahnya: <code>44 + 24 = 68</code>.</li>
+                <li>Kalikan: <code>20 × 68 = 2 × 680 = </code><strong>1.360 (B)</strong>.</li>
+              </ol>
+              <p><strong>Perhatian tanda:</strong> Jika soal membalik urutan menjadi <code>24² − 44²</code>, maka <code>24 − 44 = −20</code> sehingga hasilnya negatif (<code>−1.360</code>). Selalu cek apakah angka depan lebih kecil dari angka belakang.</p>
+            </div>
+
+            <h4>Subpola E: Rata-rata gabungan (metode patokan / keseimbangan)</h4>
+            <p>Cara lama mengalikan total nilai kelompok pertama dan kedua lalu membagi jumlah total sering menghasilkan angka ribuan. Dengan metode <strong>patokan (keseimbangan)</strong>, kita cukup menghitung <em>kelebihan</em> kelompok baru terhadap rata-rata awal, lalu membaginya rata ke seluruh anggota.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 7: Rata-rata gabungan</span>
+                <span class="example-source"><a href="part42/index.html#soal-43">Paket 42 soal 43</a></span>
+              </div>
+              <p>Rata-rata 4 angka pertama adalah 58. Setelah ditambah 8 angka dengan rata-rata 82, berapa rata-rata gabungan?</p>
+              <ol>
+                <li>Jadikan <strong>58</strong> sebagai garis patokan. Total semua anggota sekarang adalah <code>4 + 8 = 12</code> angka.</li>
+                <li>Kelompok tambahan (8 angka) rata-ratanya <code>82</code>, berarti setiap anggotanya membawa kelebihan <code>82 − 58 = 24</code> di atas patokan.</li>
+                <li>Total kelebihan yang dibawa kelompok tambahan = <code>8 × 24</code>. Bagikan kelebihan ini merata ke <strong>semua 12 angka</strong>: kenaikan rata-rata = <code>(8 × 24) ÷ 12 = 8 × 2 = 16</code>.</li>
+                <li>Rata-rata gabungan = <code>58 + 16 = </code><strong>74 (C)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="trap-box">
+              <p class="trap-label">Jebakan umum Berhitung</p>
+              <ul>
+                <li><strong>Merata-ratakan dua rata-rata mentah:</strong> Pada contoh 7, mengambil <code>(58 + 82) ÷ 2 = 70</code> adalah salah karena jumlah anggotanya tidak sama (4 angka vs 8 angka).</li>
+                <li><strong>Menjumlahkan persen langsung:</strong> Turun 30% lalu naik 10% bukan berarti turun 20%. Selalu hitung persentase tahap kedua dari saldo hasil tahap pertama.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2.2 DERET ANGKA -->
+          <div class="lesson-block" id="deret-angka">
+            <h3>2.2 Deret Angka (6 Subpola Lengkap + Alur Deteksi 15 Detik)</h3>
+            <p>Soal deret menguji kepekaan mengenali aturan perubahan antarbilangan. Aturan emasnya: <strong>sebuah pola baru boleh dipercaya jika cocok pada minimal dua perpindahan berturut-turut</strong> (dan cocok pula dengan angka di sebelah kanan tanda tanya bila ada).</p>
+
+            <div class="mental-box">
+              <p class="mental-label">Alur deteksi cepat 15 detik saat bertemu deret asing</p>
+              <ol>
+                <li><strong>Cek tanda:</strong> apakah positif dan negatif bergantian? Jika ya, pisahkan pola tanda dari pola angkanya (Subpola 6).</li>
+                <li><strong>Cek selisih 1 langkah:</strong> tulis selisih antarsuku di bawah deret. Jika selisihnya belum konstan, cek selisih tingkat kedua (Subpola 1).</li>
+                <li><strong>Cek naik-turun atau lonjakan aneh:</strong> coba pisahkan posisi ganjil (1, 3, 5, 7) dan posisi genap (2, 4, 6, 8) (Subpola 2).</li>
+                <li><strong>Cek angka membesar cepat lalu turun sedikit:</strong> uji siklus 2 operasi (misal <code>×, −</code>) atau 3 operasi (misal <code>+, ×, −</code>) (Subpola 3 &amp; 4).</li>
+                <li><strong>Cek penjumlahan 2 suku berdekatan:</strong> apakah suku ke-3 dekat dengan hasil <code>suku 1 + suku 2</code>? Uji pola Fibonacci modifikasi (Subpola 5).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 1: Deret bertingkat (selisih berubah teratur)</span>
+                <span class="example-source"><a href="part40/index.html#soal-47">Paket 40 soal 47</a></span>
+              </div>
+              <p>Tentukan bilangan yang kosong: <code>5, 14, 29, 50, …, 110, 149</code>.</p>
+              <div class="model-box">
+                <pre>Deret     :  5    14    29    50    [?]    110    149
+Selisih 1 :    +9   +15   +21   (+27)  (+33)  (+39)
+Selisih 2 :      +6    +6    +6     +6     +6</pre>
+              </div>
+              <ol>
+                <li>Selisih tingkat pertama adalah <code>+9, +15, +21</code>. Tiap langkah selisihnya naik <code>+6</code>.</li>
+                <li>Maka selisih berikutnya adalah <code>21 + 6 = +27</code>, sehingga suku ke-5 = <code>50 + 27 = </code><strong>77 (A)</strong>.</li>
+                <li><strong>Wajib cek ke kanan:</strong> <code>77 + 33 = 110</code> dan <code>110 + 39 = 149</code> (cocok 100%).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 2: Deret berselang 2 jalur (ganjil-genap)</span>
+                <span class="example-source"><a href="part45/index.html#soal-45">Paket 45 soal 45</a></span>
+              </div>
+              <p>Tentukan suku ke-8: <code>6, 19, 11, 57, 16, 171, 21, …</code></p>
+              <ol>
+                <li>Tandai posisi yang ditanya: suku ke-8 berada pada <strong>jalur genap</strong>.</li>
+                <li>Pisahkan jalur ganjil (posisi 1, 3, 5, 7): <code>6 → 11 → 16 → 21</code> (selalu <code>+5</code>).</li>
+                <li>Pisahkan jalur genap (posisi 2, 4, 6, 8): <code>19 → 57 → 171 → …</code> (selalu <code>×3</code>).</li>
+                <li>Hitung <code>171 × 3</code> dengan memecah nilai tempat: <code>(170 × 3) + (1 × 3) = 510 + 3 = </code><strong>513 (E)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 3: Siklus 2 operasi bergantian</span>
+                <span class="example-source"><a href="part42/index.html#soal-47">Paket 42 soal 47</a></span>
+              </div>
+              <p>Dua operasi berulang bergantian: <code>21, 63, 57, 171, 165, 495, …</code></p>
+              <ol>
+                <li>Amati transisi: <code>21 → 63</code> (<code>×3</code>), <code>63 → 57</code> (<code>−6</code>), <code>57 → 171</code> (<code>×3</code>), <code>171 → 165</code> (<code>−6</code>), <code>165 → 495</code> (<code>×3</code>).</li>
+                <li>Karena operasi terakhir adalah <code>×3</code>, giliran berikutnya adalah <code>−6</code>.</li>
+                <li>Hasil: <code>495 − 6 = </code><strong>489 (D)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 4: Siklus 3 operasi berulang</span>
+                <span class="example-source"><a href="part40/index.html#soal-46">Paket 40 soal 46</a></span>
+              </div>
+              <p>Tiga operasi berulang dengan urutan sama: <code>19, 23, 69, 68, 72, 216, 215, 219, …</code></p>
+              <ol>
+                <li>Catat tiga langkah pertama: <code>19 → 23</code> (<code>+4</code>), <code>23 → 69</code> (<code>×3</code>), <code>69 → 68</code> (<code>−1</code>).</li>
+                <li>Uji siklus <code>(+4, ×3, −1)</code> di blok kedua: <code>68 + 4 = 72</code>, <code>72 × 3 = 216</code>, <code>216 − 1 = 215</code> (cocok).</li>
+                <li>Blok ketiga: <code>215 + 4 = 219</code>. Giliran berikutnya adalah <code>×3</code>.</li>
+                <li>Pakai pembulatan GASING: <code>219 × 3 = (220 × 3) − 3 = 660 − 3 = </code><strong>657 (D)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 5: Rekursif / Fibonacci modifikasi</span>
+                <span class="example-source"><a href="part40/index.html#soal-45">Paket 40 soal 45</a></span>
+              </div>
+              <p>Suku ke-3 dan seterusnya memakai dua suku sebelumnya: <code>12, 6, 17, 22, 38, 59, …</code></p>
+              <ol>
+                <li>Coba jumlahkan dua suku awal: <code>12 + 6 = 18</code>, sedangkan suku ke-3 adalah <code>17</code> (kurang 1).</li>
+                <li>Uji aturan <code>suku(n−2) + suku(n−1) − 1</code> pada langkah berikutnya: <code>6 + 17 − 1 = 22</code>, <code>17 + 22 − 1 = 38</code>, <code>22 + 38 − 1 = 59</code>. Cocok semua.</li>
+                <li>Suku berikutnya: <code>38 + 59 − 1 = 38 + 58 = 90 + 6 = </code><strong>96 (C)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 6: Tanda plus-minus berganti</span>
+                <span class="example-source"><a href="part43/index.html#soal-46">Paket 43 soal 46</a></span>
+              </div>
+              <p>Tentukan suku berikutnya: <code>12, −19, 26, −33, 40, −47, …</code></p>
+              <ol>
+                <li><strong>Pola tanda:</strong> <code>+, −, +, −, +, −</code> → berikutnya pasti <strong>positif (+)</strong>.</li>
+                <li><strong>Pola nilai mutlak (abaikan tanda dulu):</strong> <code>12, 19, 26, 33, 40, 47</code> → selalu <code>+7</code>.</li>
+                <li>Maka angka berikutnya <code>47 + 7 = 54</code> dengan tanda positif → <strong>54 (C)</strong>.</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- 2.3 PERBANDINGAN KUANTITATIF & KECUKUPAN DATA -->
+          <div class="lesson-block" id="perbandingan-kuantitatif">
+            <h3>2.3 Perbandingan Kuantitatif &amp; Kecukupan Data (6 Subpola Lengkap)</h3>
+            <p>Kunci perbandingan kuantitatif adalah <strong>tidak perlu selalu mencari nilai desimal persis</strong>. Yang dibutuhkan hanyalah menyamakan dasar pembanding (waktu sama, penyebut sama, patokan 50%, atau selisih langsung) sehingga mana yang lebih besar langsung terlihat.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 1: Perbandingan laju pada durasi berbeda</span>
+                <span class="example-source"><a href="part40/index.html#soal-50">Paket 40 soal 50</a></span>
+              </div>
+              <p>Tim P menghasilkan 330 unit dalam 33 menit. Tim Q menghasilkan 481 unit dalam 48 menit. Bandingkan laju rata-rata per menit.</p>
+              <ol>
+                <li>Cari laju P yang bulat: <code>330 ÷ 33 = 10</code> unit/menit.</li>
+                <li>Samakan durasi ke 48 menit: dengan laju 10 unit/menit, P menghasilkan <code>48 × 10 = 480</code> unit.</li>
+                <li>Q menghasilkan <code>481</code> unit dalam 48 menit yang sama, jadi <strong>Q lebih besar (E)</strong> tanpa perlu membagi <code>481 ÷ 48</code>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 2: Konsentrasi dan proporsi risiko</span>
+                <span class="example-source"><a href="part40/index.html#soal-48">P40 #48</a> · <a href="part42/index.html#soal-50">P42 #50</a></span>
+              </div>
+              <p><em>Kasus A (P40 #48):</em> Larutan P memakai 18 mL zat terlarut dalam 54 mL larutan; Q memakai 24 mL dalam 56 mL larutan.</p>
+              <ol>
+                <li>Sederhanakan pecahan dulu: <code>P = 18/54 = 1/3</code> dan <code>Q = 24/56 = 3/7</code> (bagi 8).</li>
+                <li>Kali silang ke atas (karena penyebut positif): <code>P → 1 × 7 = 7</code> vs <code>Q → 3 × 3 = 9</code>. Karena 9 &gt; 7, <strong>Q lebih pekat (B)</strong>.</li>
+              </ol>
+              <p><em>Kasus B (P42 #50):</em> P menemukan 110 kesalahan pada 220 unit; Q menemukan 117 kesalahan pada 260 unit. Pakai patokan <strong>setengah (50%)</strong>: P tepat <code>110/220 = 50%</code>, sedangkan setengah dari 260 adalah 130, jadi <code>117/260</code> pasti di bawah 50%. Tanpa hitung rumit, <strong>risiko di P lebih tinggi (B)</strong>.</p>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 3: Diskon tunggal vs diskon bertahap</span>
+                <span class="example-source"><a href="part43/index.html#soal-50">Paket 43 soal 50</a></span>
+              </div>
+              <p>Rencana A mengurangi anggaran 16.400 sebesar 40%. Rencana B mengurangi 25%, lalu mengurangi saldo hasilnya 15%. Berapa selisih saldo B di atas saldo A?</p>
+              <ol>
+                <li>Pahami mengapa saldo B lebih besar: pada rencana A, potongan 15% diambil dari <em>anggaran penuh</em>. Pada rencana B, potongan 15% hanya diambil dari <em>sisa 75%</em>, sehingga bagian 25% yang sudah dipotong di awal tidak ikut kena potongan 15%.</li>
+                <li>Artinya, penghematan saldo B tepat sebesar <strong>25% × 15% × 16.400</strong>.</li>
+                <li>Hitung mencongak dengan pecahan: <code>25% = 1/4</code>, jadi <code>1/4 × 16.400 = 4.100</code>. Lalu ambil 15% dari 4.100 memakai tangga persen: <code>10% = 410</code>, <code>5% = 205</code> → <code>410 + 205 = </code><strong>615 (E)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 4: Titik impas dua skema biaya</span>
+                <span class="example-source"><a href="part40/index.html#soal-49">Paket 40 soal 49</a></span>
+              </div>
+              <p>Paket P tanpa biaya awal, Rp13.000/unit. Paket Q biaya awal Rp72.000 ditambah Rp9.000/unit. Berapa unit agar total biaya keduanya sama?</p>
+              <ol>
+                <li>Di awal, Q kalah mahal <code>Rp72.000</code>.</li>
+                <li>Namun setiap membeli 1 unit, Q lebih hemat <code>13.000 − 9.000 = Rp4.000</code>.</li>
+                <li>Agar ketertinggalan Rp72.000 terkejar pas, butuh <code>72 ÷ 4 = </code><strong>18 unit (A)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 5: Perubahan luas persegi panjang (panjang +k, lebar −k)</span>
+                <span class="example-source"><a href="part43/index.html#soal-49">Paket 43 soal 49</a></span>
+              </div>
+              <p>Persegi panjang P berukuran 19 m × 17 m. Persegi panjang Q lebih panjang 3 m (22 m) dan lebih sempit 3 m (14 m). Berapa selisih luas P di atas Q?</p>
+              <ol>
+                <li><strong>Cara langsung:</strong> Luas P = <code>19 × 17 = (20×17) − 17 = 340 − 17 = 323</code> m². Luas Q = <code>22 × 14 = (20×14) + (2×14) = 280 + 28 = 308</code> m². Selisih = <code>323 − 308 = </code><strong>15 m² (E)</strong>.</li>
+                <li><strong>Pola aljabar ringkas:</strong> Jika sisi panjang <code>p</code> ditambah <code>k</code> dan sisi pendek <code>l</code> dikurangi <code>k</code>, luas selalu <strong>berkurang</strong> sebesar <code>k × (p − l) + k²</code>. Uji: <code>3 × (19 − 17) + 3² = 6 + 9 = 15</code> m². Semakin jauh selisih panjang dan lebar (semakin pipih), semakin kecil luasnya walaupun keliling tetap sama.</li>
+              </ol>
+            </div>
+
+            <h4>Subpola 6: Kecukupan Data (Data Sufficiency, muncul di Paket 39)</h4>
+            <p>Pada tipe ini, Anda <strong>tidak diminta mencari angka akhir saja</strong>, melainkan menilai apakah Pernyataan (1) dan Pernyataan (2) cukup untuk memberikan <strong>satu jawaban pasti yang tunggal</strong>. Opsi A–E selalu berpola baku:</p>
+            <ul>
+              <li><strong>A:</strong> (1) SAJA cukup, (2) saja tidak cukup.</li>
+              <li><strong>B:</strong> (2) SAJA cukup, (1) saja tidak cukup.</li>
+              <li><strong>C:</strong> (1) dan (2) BERSAMA-SAMA cukup, tetapi masing-masing sendiri tidak cukup.</li>
+              <li><strong>D:</strong> (1) SAJA cukup ATAU (2) SAJA cukup (masing-masing mandiri cukup).</li>
+              <li><strong>E:</strong> (1) dan (2) bersama-sama pun TIDAK cukup.</li>
+            </ul>
+            <p><strong>Prosedur anti-salah:</strong> Tutup Pernyataan (2) dulu dan uji (1) sendirian. Lalu <em>lupakan informasi dari (1)</em>, tutup (1), dan uji (2) sendirian. Hanya gabungkan keduanya jika masing-masing sendirian belum cukup.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh Kecukupan Data: Jebakan kelipatan &amp; pertanyaan Ya/Tidak</span>
+                <span class="example-source"><a href="part39/index.html#soal-46">P39 #46</a> · <a href="part39/index.html#soal-49">P39 #49</a></span>
+              </div>
+              <ul>
+                <li><strong>Jebakan persamaan kelipatan (P39 #46):</strong> Diketahui <code>2x + 3y = 12</code>, ditanya <code>x + y</code>. Pernyataan (1) <code>4x + 6y = 24</code> hanyalah 2 kali persamaan awal; pernyataan (2) <code>x = 6 − (3/2)y</code> hanyalah penataan ulang persamaan awal. Tidak ada informasi baru, sehingga nilai <code>x</code> dan <code>y</code> tetap tak tunggal → <strong>E (tidak cukup)</strong>.</li>
+                <li><strong>Jebakan pertanyaan Ya/Tidak (P39 #49):</strong> Ditanya apakah waktu mengosongkan kolam menjadi <em>kurang dari 6 jam</em> jika ditambah 5 pompa. Dari (1) diketahui 15 pompa perlu 10 jam, maka 20 pompa perlu <code>(15 × 10) ÷ 20 = 7,5 jam</code>. Karena 7,5 jam pasti <strong>TIDAK</strong> kurang dari 6 jam, pertanyaan sudah terjawab dengan pasti. Jawaban pasti "Tidak" tetap berarti <strong>CUKUP</strong> → <strong>A</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2.4 SOAL CERITA -->
+          <div class="lesson-block" id="soal-cerita">
+            <h3>2.4 Soal Cerita (7 Subpola Lengkap)</h3>
+            <p>Jangan biarkan kalimat panjang membuat panik. Setiap soal cerita di bank TIU sebenarnya hanyalah salah satu dari 7 model konkret di bawah ini. Terjemahkan kalimat ke modelnya dulu, baru hitung.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 1: Dua jenis barang (Metode "Andaikan Semua Sama")</span>
+                <span class="example-source"><a href="part40/index.html#soal-54">Paket 40 soal 54</a></span>
+              </div>
+              <p>Ada 16 paket terdiri dari paket kecil (4 unit) dan paket besar (5 unit). Total isinya 75 unit. Berapa paket besar?</p>
+              <ol>
+                <li>Bayangkan <strong>semua 16 paket adalah paket kecil</strong>. Total isinya <code>16 × 4 = 64</code> unit.</li>
+                <li>Bandingkan dengan total asli: kurang <code>75 − 64 = 11</code> unit.</li>
+                <li>Setiap kali satu paket kecil ditukar menjadi paket besar, isi bertambah <code>5 − 4 = 1</code> unit.</li>
+                <li>Jadi jumlah paket besar = <code>11 ÷ 1 = </code><strong>11 paket besar (B)</strong>. (Cek: <code>11×5 + 5×4 = 55 + 20 = 75</code>).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 2: Kerja bertahap dan kerja bersama</span>
+                <span class="example-source"><a href="part40/index.html#soal-52">P40 #52</a> · <a href="part42/index.html#soal-53">P42 #53</a></span>
+              </div>
+              <p>Buat tabel singkat <code>Tahap | Waktu | Laju | Hasil</code>. Jika dua mesin bekerja bersama, <strong>jumlahkan lajunya</strong> (bukan waktunya).</p>
+              <p><em>Contoh (P42 #53):</em> Mesin P (14 unit/jam) bekerja sendiri 7 jam, lalu dibantu mesin Q (5 unit/jam) hingga total 174 unit. Berapa jam sejak awal?</p>
+              <ol>
+                <li>Tahap 1 (P sendiri): <code>7 jam × 14 = 98</code> unit.</li>
+                <li>Sisa pekerjaan: <code>174 − 98 = 76</code> unit.</li>
+                <li>Tahap 2 (P + Q bersama): laju gabungan = <code>14 + 5 = 19</code> unit/jam. Waktu tambahan = <code>76 ÷ 19 = 4</code> jam.</li>
+                <li>Baca yang diminta: "sejak awal", jadi jumlahkan kedua tahap: <code>7 + 4 = </code><strong>11 jam (B)</strong>. (Pada <a href="part40/index.html#soal-52">P40 #52</a> polanya sama: 4 jam @8 = 32 paket, sisa 420 ÷ 15 = 28 jam, total 32 jam).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 3: Bahan pembatas (Maksimum kit lengkap)</span>
+                <span class="example-source"><a href="part40/index.html#soal-51">Paket 40 soal 51</a></span>
+              </div>
+              <p>Stok: 228 perekat, 265 segel, 103 m selang. Satu kit butuh 5 perekat, 6 segel, 3 m selang. Maksimum kit lengkap?</p>
+              <ol>
+                <li>Bagi tiap stok dengan kebutuhan per kit, <strong>bulatkan ke BAWAH</strong> (sisa bahan tidak bisa membentuk kit lengkap):</li>
+                <li>Perekat: <code>228 ÷ 5 = 45</code> sisa 3 → maksimal 45 kit.</li>
+                <li>Segel: <code>265 ÷ 6 = 44</code> sisa 1 → maksimal 44 kit.</li>
+                <li>Selang: <code>103 ÷ 3 = 34</code> sisa 1 → maksimal 34 kit.</li>
+                <li>Ambil nilai <strong>terkecil</strong> (bahan yang habis duluan): <strong>34 kit (E)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 4: Kapasitas perjalanan minimum</span>
+                <span class="example-source"><a href="part48/index.html#soal-53">Paket 48 soal 53</a></span>
+              </div>
+              <p>Harus membawa 268 berkas utama dan 18 berkas cadangan (boleh dicampur). Satu peti maksimal 28 berkas, satu perjalanan satu peti. Berapa perjalanan minimum?</p>
+              <ol>
+                <li>Gabungkan semua berkas (karena boleh dicampur): <code>268 + 18 = 286</code> berkas.</li>
+                <li>Cek kelipatan 28: <code>10 peti = 280</code> berkas. Masih tersisa 6 berkas.</li>
+                <li>Karena semua berkas harus terbawa, sisa 6 berkas tetap butuh 1 perjalanan tambahan (<strong>bulatkan ke ATAS</strong>) → <strong>11 perjalanan (C)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 5: Jadwal berulang dengan selisih awal (KPK berfase)</span>
+                <span class="example-source"><a href="part43/index.html#soal-53">Paket 43 soal 53</a></span>
+              </div>
+              <p>Pemantauan P mulai menit 0 tiap 4 menit; Q mulai menit 3 tiap 5 menit. Kapan pertama kali berjalan bersama setelah menit 0?</p>
+              <ol>
+                <li>Jangan langsung mencari KPK(4, 5) = 20 karena waktu mulainya berbeda (Q mulai di menit 3, bukan 0).</li>
+                <li>Tulis jadwal P (kelipatan 4): <code>4, 8, 12, 16, ...</code></li>
+                <li>Tulis jadwal Q (mulai 3, tambah 5): <code>3, 8, 13, 18, ...</code></li>
+                <li>Angka pertama yang muncul di kedua baris adalah menit <strong>8 (A)</strong>. (Cek cepat: <code>8 − 3 = 5</code> habis dibagi 5).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 6: Campuran konsentrasi (Metode Jungkat-Jungkit)</span>
+                <span class="example-source"><a href="part40/index.html#soal-53">Paket 40 soal 53</a></span>
+              </div>
+              <p>Siapkan 74 liter campuran 40% dari larutan 29% dan 51%. Berapa liter larutan 51% yang diperlukan?</p>
+              <ol>
+                <li>Ukur jarak masing-masing kadar ke target 40%: dari <code>29%</code> ke <code>40%</code> jaraknya <strong>11</strong>; dari <code>51%</code> ke <code>40%</code> jaraknya juga <strong>11</strong>.</li>
+                <li>Karena jaraknya sama (1 : 1), kedua larutan harus dicampur sama banyak: <code>74 ÷ 2 = </code><strong>37 liter (B)</strong>.</li>
+                <li><strong>Prinsip umum jika jarak tidak sama:</strong> perbandingan volume adalah <strong>kebalikan</strong> perbandingan jaraknya (seperti jungkat-jungkit: beban lebih berat harus lebih dekat ke titik tumpu). Misal target 30% dari 20% (jarak 10) dan 50% (jarak 20), maka rasio jarak 1 : 2 sehingga volume larutan 20% harus 2 bagian dan larutan 50% hanya 1 bagian.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 7: Perbandingan senilai vs berbalik nilai</span>
+                <span class="example-source"><a href="part39/index.html#soal-53">P39 #53</a> · <a href="part39/index.html#soal-52">P39 #52</a></span>
+              </div>
+              <div class="compare-grid">
+                <div class="compare-panel">
+                  <h4>Senilai (searah: naik → naik)</h4>
+                  <p><strong>P39 #53:</strong> Baterai naik dari 10% ke 30% (naik 20%) mengunduh 1.500 MB. Jika naik dari 10% ke 70% (naik 60%), berapa MB?</p>
+                  <p>Kenaikan 60% adalah <code>3×</code> dari kenaikan 20%, jadi hasilnya <code>3 × 1.500 = </code><strong>4.500 MB (B)</strong>. Awas: bandingkan <em>kenaikannya</em> (20% vs 60%), bukan angka mentah 30% vs 70%.</p>
+                </div>
+                <div class="compare-panel">
+                  <h4>Berbalik nilai (terbalik: naik → turun)</h4>
+                  <p><strong>P39 #52:</strong> 6 pekerja selesai 20 hari. Jika 10 pekerja mengerjakan tugas sama, berapa hari?</p>
+                  <p>Pakai konsep <strong>beban kerja tetap</strong>: <code>6 × 20 = 120</code> hari-orang. Dengan 10 pekerja, waktunya <code>120 ÷ 10 = </code><strong>12 hari</strong>. Konsep ini jauh lebih mudah diingat daripada menghafal rumus kali silang terbalik.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-actions">
+              <a class="study-button" href="latihan-tiu.html#numerik">Kerjakan latihan Numerik (4 soal)</a>
+              <a class="study-button study-button-secondary" href="#atas">Kembali ke atas</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             BAGIAN 3: KEMAMPUAN VERBAL
+        ========================================================== -->
+        <section class="study-section" id="verbal" aria-labelledby="judul-verbal">
+          <header class="section-heading">
+            <h2 id="judul-verbal">Kemampuan Verbal</h2>
+            <p class="chapter-meta">Bagian 3 · 10 soal di Paket 40–58 (nomor 31–40) + Analogi &amp; Melingkar Paket 39</p>
+            <p>Dalam soal verbal TIU, kata-kata yang tampak mirip sering punya arti logika yang sangat berbeda. Latih diri membedakan antara yang <strong>pasti benar</strong> (Silogisme), yang <strong>paling didukung bukti</strong> (Induktif), dan yang <strong>memenuhi aturan posisi</strong> (Analitis).</p>
+          </header>
+
+          <!-- 3.1 ANALOGI VERBAL -->
+          <div class="lesson-block" id="analogi-verbal">
+            <h3>3.1 Analogi Verbal: Pasangan Kata dan Analogi Kalimat</h3>
+            <p>Analogi verbal menguji kemampuan menemukan <strong>hubungan yang persis sama</strong> antara dua konsep atau dua kalimat. Tipe ini hadir pada kisi-kisi resmi CPNS dan muncul di <a href="part39/index.html#soal-34">Paket 39 soal 34–36</a>.</p>
+            <p><strong>Teknik "Kalimat Jembatan":</strong> Hubungkan kata kiri dan kanan dalam satu kalimat pendek yang spesifik dan searah (jangan membalik urutan kiri ke kanan). Lalu masukkan setiap opsi ke kalimat jembatan yang persis sama.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 1: Analogi pasangan kata</span>
+                <span class="example-source"><a href="part39/index.html#soal-34">Paket 39 soal 34</a></span>
+              </div>
+              <p><code>GANDUM : ROTI = …</code> (Opsi: A. Padi : Petani · B. Sapi : Susu · C. Kapas : Pakaian · D. Karet : Getah · E. Kayu : Hutan)</p>
+              <ol>
+                <li>Buat kalimat jembatan yang spesifik: "<strong>Gandum</strong> adalah bahan baku alami yang <em>diolah manusia</em> untuk membuat <strong>roti</strong>."</li>
+                <li>Uji tiap opsi: Sapi menghasilkan susu secara alami (bukan diolah jadi susu); Karet menghasilkan getah; Kayu berasal dari hutan (arah terbalik).</li>
+                <li>Yang cocok persis adalah "<strong>Kapas</strong> adalah bahan baku alami yang diolah untuk membuat <strong>pakaian</strong>" → <strong>C</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh 2: Analogi kalimat</span>
+                <span class="example-source"><a href="part39/index.html#soal-36">Paket 39 soal 36</a></span>
+              </div>
+              <p><em>"Gajah liar memiliki belalai panjang dan gading keras untuk mencari makan."</em> Hubungan pada kalimat tersebut sama dengan?</p>
+              <ol>
+                <li>Bedah strukturnya menjadi kotak-kotak: <code>[Hewan] memiliki [bagian tubuh 1 + sifat] dan [bagian tubuh 2 + sifat] untuk [tujuan: mencari makan]</code>.</li>
+                <li>Bandingkan bagian akhir (tujuan) pada opsi: opsi A bertujuan <em>menakuti musuh</em>, opsi B bertujuan <em>melindungi sarang</em>, sedangkan opsi C <em>"Burung pelatuk memiliki paruh runcing dan cakar kuat untuk mencari serangga"</em> punya struktur sekaligus tujuan (mencari makanan) yang sejajar → <strong>C</strong>.</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- 3.2 SILOGISME -->
+          <div class="lesson-block" id="silogisme">
+            <h3>3.2 Silogisme / Penalaran Logis (Kamus Panah + 5 Pola Utama)</h3>
+            <p>Dalam silogisme, anggap semua premis adalah <strong>aturan mutlak di dunia soal</strong>, abaikan pengetahuan umum dari luar. Ubah kalimat panjang menjadi simbol panah agar arah hubungannya tidak pernah terbalik.</p>
+
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Kamus simbol panah logika silogisme">
+              <table class="study-table">
+                <thead>
+                  <tr>
+                    <th>Kalimat pada soal</th>
+                    <th>Model panah / simbol</th>
+                    <th>Arti yang sah (setara)</th>
+                    <th>Kesimpulan yang SALAH (jebakan)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Semua A adalah B / Setiap A wajib B</td>
+                    <td><code>A → B</code></td>
+                    <td>Kontraposisi: <code>bukan B → bukan A</code></td>
+                    <td><code>B → A</code> (dibalik) atau <code>bukan A → bukan B</code></td>
+                  </tr>
+                  <tr>
+                    <td>A <strong>hanya jika</strong> B</td>
+                    <td><code>A → B</code></td>
+                    <td>B adalah syarat wajib agar A terjadi</td>
+                    <td>Mengira <code>B → A</code> (punya syarat belum tentu terjadi A)</td>
+                  </tr>
+                  <tr>
+                    <td>Tidak ada A yang B</td>
+                    <td><code>A → bukan B</code></td>
+                    <td>Saling lepas: <code>B → bukan A</code> juga benar</td>
+                    <td>Mengira semua yang <code>bukan A</code> pasti <code>B</code></td>
+                  </tr>
+                  <tr>
+                    <td>Ada / Sebagian / Beberapa A yang B</td>
+                    <td><code>∃x (A dan B)</code></td>
+                    <td>Ada minimal 1 contoh nyata yang punya sifat A sekaligus B</td>
+                    <td>Mengira <strong>semua</strong> A adalah B, atau mengira pasti ada A yang <em>bukan</em> B</td>
+                  </tr>
+                  <tr>
+                    <td>Harus A <strong>atau</strong> B</td>
+                    <td><code>A ∨ B</code></td>
+                    <td>Jika <code>bukan A</code> maka pasti <code>B</code> (dan sebaliknya)</td>
+                    <td>Mengira jika A terjadi maka B pasti tidak terjadi</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Pola 1: Rantai implikasi searah</span>
+                <span class="example-source"><a href="part40/index.html#soal-33">Paket 40 soal 33</a></span>
+              </div>
+              <p>Setiap entri rilis publik telah disamarkan identitasnya (<code>R → S</code>). Setiap entri yang disamarkan diambil pada jam sibuk (<code>S → J</code>).</p>
+              <p><strong>Model:</strong> <code>R → S → J</code>. Sambungkan ujung ke ujung searah panah: <strong>setiap entri rilis publik diambil pada jam sibuk (C)</strong>. Jangan membalik menjadi <code>J → R</code>.</p>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Pola 2: Kontraposisi (balik panah sambil ingkari)</span>
+                <span class="example-source"><a href="part40/index.html#soal-31">P40 #31</a> · <a href="part40/index.html#soal-32">P40 #32</a></span>
+              </div>
+              <p><em>Kasus A (P40 #31):</em> Dialihkan ke provinsi → bernomor lacak (<code>P → N</code>). Tanpa nomor lacak → selesai di loket (<code>¬N → L</code>). Fakta: K tidak selesai di loket (<code>¬L</code>).</p>
+              <ol>
+                <li>Dari premis kedua (<code>¬N → L</code>), balik sambil ingkari: <code>¬L → N</code>. Karena K tidak selesai di loket, <strong>K pasti punya nomor lacak (N)</strong>.</li>
+                <li>Apakah K pasti dialihkan ke provinsi? Cek premis pertama: <code>P → N</code>. Punya <code>N</code> tidak boleh dibalik ke <code>P</code>. Jadi <strong>K punya nomor lacak, tetapi tujuan pengalihannya belum diketahui (E)</strong>.</li>
+              </ol>
+              <p><em>Kasus B (P40 #32):</em> Izin tanpa pendamping hanya jika sertifikasi aktif (<code>I → A</code>). Tidak lulus evaluasi → sertifikasi tidak aktif (<code>¬L → ¬A</code>, setara <code>A → L</code>). Ari dapat izin (<code>I</code>) → aktif (<code>A</code>) → <strong>tidak gagal evaluasi (D)</strong>.</p>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Pola 3: Eliminasi "Atau" (Disjungsi)</span>
+                <span class="example-source"><a href="part49/index.html#soal-31">Paket 49 soal 31</a></span>
+              </div>
+              <p>Setiap tiket darurat harus disetujui kepala regu ATAU mendapat kode pengganti. Tiket berkode pengganti tercatat di buku cadangan. Tiket Z darurat dan tidak tercatat di buku cadangan.</p>
+              <ol>
+                <li>Tidak tercatat di buku cadangan → pasti <strong>tidak</strong> mendapat kode pengganti.</li>
+                <li>Karena Z tetap tiket darurat dan satu jalur ("kode pengganti") tertutup, satu-satunya jalur tersisa harus terjadi: <strong>kepala regu menyetujui tiket Z (B)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Pola 4: Pengecualian (Semua + Tidak ada + Sebagian)</span>
+                <span class="example-source"><a href="part42/index.html#soal-32">Paket 42 soal 32</a></span>
+              </div>
+              <p>Semua proposal data pribadi dinilai komite etik (<code>DP → KE</code>). Tidak ada proposal jalur cepat yang dinilai komite etik (<code>JC → ¬KE</code>). Beberapa proposal pelatihan masuk jalur cepat.</p>
+              <ol>
+                <li>Ambil contoh konkret: sebutlah <strong>Proposal X</strong> adalah proposal pelatihan yang masuk jalur cepat.</li>
+                <li>Karena X masuk jalur cepat, X tidak dinilai komite etik (<code>¬KE</code>).</li>
+                <li>Karena syarat memakai data pribadi adalah dinilai komite etik, X pasti <strong>tidak memuat data pribadi</strong>.</li>
+                <li>Simpulan hanya berlaku untuk sebagian yang seperti X, bukan semuanya: <strong>beberapa proposal pelatihan tidak memuat penggunaan data pribadi (E)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Pola 5: Saksi eksistensial (Semua + Ada)</span>
+              </div>
+              <p>Jika diketahui "Setiap A adalah B" (<code>A → B</code>) dan "Ada objek yang A sekaligus C", langsung bayangkan satu objek nyata bernama <strong>Si X</strong>. Si X punya sifat A dan C. Karena semua A wajib punya sifat B, Si X otomatis punya sifat B dan C. Kesimpulan yang pasti: <strong>"Ada objek yang B dan C"</strong> (tidak boleh digeneralisasi menjadi "Semua B adalah C").</p>
+            </div>
+
+            <div class="trap-box">
+              <p class="trap-label">4 jebakan terbesar Silogisme</p>
+              <ul>
+                <li><strong>Membalik panah:</strong> Dari "Semua A adalah B", tidak boleh disimpulkan "Semua B adalah A".</li>
+                <li><strong>Mengingkari bagian depan:</strong> Dari "Jika hujan maka jalan basah", lalu faktanya "tidak hujan", jalan belum tentu kering (bisa saja disiram).</li>
+                <li><strong>Melompat dari "Sebagian" ke "Semua":</strong> Jika satu premis memakai kata <em>ada / sebagian / beberapa</em>, kesimpulan umumnya juga terbatas pada <em>ada / sebagian</em>.</li>
+                <li><strong>Salah arti "Sebagian":</strong> Dalam logika formal, "Sebagian A adalah B" artinya <em>minimal satu A adalah B</em> (bisa saja semuanya). Jangan otomatis menyimpulkan "Sebagian A bukan B".</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3.3 PENALARAN INDUKTIF -->
+          <div class="lesson-block" id="penalaran-induktif">
+            <h3>3.3 Penalaran Induktif / Berbasis Bukti (4 Pola Bukti)</h3>
+            <p>Berbeda dengan silogisme yang mencari kepastian mutlak, penalaran induktif menyajikan <strong>catatan pengamatan terbatas</strong> di lapangan lalu menanyakan kesimpulan atau langkah uji berikutnya yang <strong>paling proporsional</strong> (tidak melebih-lebihkan data).</p>
+
+            <div class="mental-box">
+              <p class="mental-label">Filter cepat: 4 bendera merah opsi yang langsung bisa dicoret</p>
+              <ol>
+                <li><strong>Bahasa ekstrem / mutlak:</strong> kata seperti <em>pasti, selalu, semua wilayah, satu-satunya penyebab, menjamin, menghapus seluruh kesalahan</em> hampir selalu melampaui data pengamatan.</li>
+                <li><strong>Mengabaikan faktor pengganggu:</strong> menyimpulkan faktor X adalah penyebab padahal faktor Y juga ikut berbeda di kelompok pembanding.</li>
+                <li><strong>Melompat dari sampel sempit:</strong> menyimpulkan berlaku bagi semua orang/desa padahal sampelnya hanya diambil dari kondisi tertentu.</li>
+                <li><strong>Menolak bukti yang ada:</strong> opsi yang mengatakan "tidak ada alasan memilih hipotesis mana pun" atau "observasi langsung harus dibuang" biasanya terlalu pasif atau bertentangan dengan data.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">4 pola bukti yang sering muncul di bank soal</span>
+              </div>
+              <ul>
+                <li><strong>Pola 1 (Variabel pengganggu / confounder · <a href="part40/index.html#soal-37">Paket 40 soal 37</a>):</strong> Barang laku lebih cepat di 4 kios yang memasang contoh pakai, tetapi kios tanpa contoh juga memasang <em>harga lebih tinggi</em>. Karena dua hal berbeda sekaligus (contoh pakai dan harga), kita tidak bisa memisahkan pengaruhnya. Jawaban tepat: <strong>harga perlu dikendalikan saat menguji pengaruh contoh pakai (A)</strong>.</li>
+                <li><strong>Pola 2 (Bias pemilihan sampel · <a href="part40/index.html#soal-35">Paket 40 soal 35</a>):</strong> Desa yang dipilih hanya karena internetnya stabil menyukai layanan video; satu desa berinternet lemah memilih pesan suara. Jawaban tepat: <strong>sertakan desa dengan mutu sambungan beragam sebelum menyimpulkan seluruh wilayah (E)</strong>.</li>
+                <li><strong>Pola 3 (Jumlah laporan vs kejadian nyata · <a href="part43/index.html#soal-37">Paket 43 soal 37</a>):</strong> Laporan pelanggaran parkir melonjak setelah kanal aduan daring aktif, tetapi observasi langsung di jalan mencatat jumlah pelanggaran stabil. Jawaban tepat: <strong>kenaikan laporan bisa mencerminkan pelaporan yang lebih mudah, sehingga laporan harus dibedakan dari kejadian nyata (C)</strong>.</li>
+                <li><strong>Pola 4 (Faktor pembeda tunggal · <a href="part40/index.html#soal-36">Paket 40 soal 36</a>):</strong> Dari 5 rumah kaca dengan penyiraman sama, semai layu hanya pada 2 rumah yang ventilasi atapnya terkunci. Karena penyiraman sudah disamakan, <strong>ventilasi terkunci adalah dugaan yang lebih kuat daripada penyiraman (C)</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3.4 ANALITIS -->
+          <div class="lesson-block" id="analitis">
+            <h3>3.4 Penalaran Analitis (5 Subpola Lengkap)</h3>
+            <p>Soal analitis menumpuk banyak syarat sekaligus. Jangan mencoba menyimpannya di ingatan semata. Buat <strong>papan model tertulis</strong> (slot, cabang, grafik panah, matriks, atau lingkaran), lalu selalu mulai dari syarat yang <strong>paling pasti dan paling membatasi</strong>.</p>
+            <p>Bedakan dua jenis pertanyaan: untuk pertanyaan <strong>"mungkin"</strong>, cukup temukan <em>satu</em> susunan sah untuk membuktikan opsi benar. Untuk pertanyaan <strong>"pasti"</strong>, cukup temukan <em>satu</em> susunan sah yang menyangkal opsi untuk mencoretnya.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 1: Urutan slot garis</span>
+                <span class="example-source"><a href="part40/index.html#soal-39">Paket 40 soal 39</a></span>
+              </div>
+              <p>6 modul pada slot 1–6. Arsip di slot 3, tepat 1 slot sesudah Laporan. Bahan di slot 6. Kamera harus sebelum Arsip. Berapa slot berbeda yang mungkin untuk Kamera?</p>
+              <div class="model-box">
+                <pre>Slot:  1:[ ? ]   2:[Laporan]   3:[Arsip]   4:[   ]   5:[   ]   6:[Bahan]</pre>
+              </div>
+              <ol>
+                <li>Isi posisi yang terkunci dulu: <code>3 = Arsip</code>, <code>2 = Laporan</code> (karena 3 − 1), dan <code>6 = Bahan</code>.</li>
+                <li>Syarat Kamera: sebelum Arsip (berarti slot 1 atau 2). Slot 2 sudah terisi Laporan, jadi Kamera hanya punya <strong>1 slot</strong>, yaitu slot 1.</li>
+                <li>Cek yang ditanya: "berapa slot berbeda untuk Kamera", bukan berapa total jadwal lengkap → <strong>1 (D)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 2: Pemilihan tim bersyarat (Teknik Pecah 2 Cabang)</span>
+                <span class="example-source"><a href="part43/index.html#soal-39">Paket 43 soal 39</a></span>
+              </div>
+              <p>Pilih 3 orang dari Eka, Gina, Ayu, Citra, Laras, Jamil. Syarat: (1) Eka → Gina; (2) Ayu &amp; Citra masuk bersama atau sama-sama absen; (3) Laras &amp; Gina tidak boleh satu tim; (4) Jamil tidak boleh ikut. Berapa susunan sah?</p>
+              <ol>
+                <li>Coret yang pasti keluar dulu: <strong>Jamil gugur</strong>. Tersisa 5 calon: Eka, Gina, Ayu, Citra, Laras.</li>
+                <li>Pecah masalah lewat syarat pasangan <strong>Ayu + Citra</strong> menjadi tepat 2 cabang:
+                  <ul>
+                    <li><strong>Cabang 1 (Ayu &amp; Citra MASUK):</strong> Sudah 2 orang, butuh 1 orang lagi dari {Eka, Gina, Laras}. Eka tidak bisa masuk sendirian karena wajib membawa Gina (jadi 4 orang). Jadi orang ke-3 bisa <strong>Gina</strong> atau <strong>Laras</strong> → <strong>2 tim sah</strong>: {Ayu, Citra, Gina} dan {Ayu, Citra, Laras}.</li>
+                    <li><strong>Cabang 2 (Ayu &amp; Citra ABSEN):</strong> Tersisa tepat 3 orang {Eka, Gina, Laras}. Namun Gina dan Laras dilarang satu tim → <strong>0 tim sah</strong>.</li>
+                  </ul>
+                </li>
+                <li>Total susunan yang memenuhi syarat: <code>2 + 0 = </code><strong>2 (B)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 3: Ketergantungan tugas / Jalur terpanjang</span>
+                <span class="example-source"><a href="part40/index.html#soal-38">Paket 40 soal 38</a></span>
+              </div>
+              <p>6 tugas masing-masing 1 sesi, boleh paralel kecuali yang saling menunggu. Siapkan daftar → Beri kode &amp; Kirim formulir; Beri kode → Uji sampel; Kirim formulir → Rekam hasil; Rekam hasil → Beri kode; Cocokkan daftar menunggu Uji sampel &amp; Rekam hasil. Kapan Cocokkan daftar paling cepat mulai?</p>
+              <ol>
+                <li>Gambar panah ketergantungan lalu cari <strong>rantai panah terpanjang</strong> dari awal ke tugas akhir (karena tugas akhir harus menunggu rantai paling lambat selesai):</li>
+                <li>Rantai terpanjangnya: <code>Siapkan daftar (1) → Kirim formulir (2) → Rekam hasil (3) → Beri kode (4) → Uji sampel (5) → Cocokkan daftar (6)</code>.</li>
+                <li>Paling cepat dimulai pada <strong>Sesi 6 (E)</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 4: Penugasan peran dengan tabel matriks (efek domino)</span>
+              </div>
+              <p>Saat ada 4 orang dan 4 peran berbeda (misalnya setiap orang hanya boleh mengisi 2 peran tertentu, lalu 1 peran dilarang bagi si C):</p>
+              <ol>
+                <li>Buat daftar singkat calon tiap orang: misal <code>A: (x, y)</code>, <code>B: (y, z)</code>, <code>C: (x, w)</code>, <code>D: (z, w)</code>.</li>
+                <li>Mulai dari orang yang terkena larangan. Jika C dilarang <code>x</code>, maka <code>C</code> langsung terkunci di <code>w</code>.</li>
+                <li>Ikuti efek dominonya: karena <code>w</code> sudah dipakai C, maka <code>D</code> (yang hanya bisa <code>z</code> atau <code>w</code>) terkunci di <code>z</code>; lalu <code>B</code> terkunci di <code>y</code>; dan <code>A</code> di <code>x</code>.</li>
+              </ol>
+              <p class="source-note">Catatan mutu bank soal: pada <a href="part40/index.html#soal-40">Paket 40 soal 40</a>, pembahasannya benar menunjukkan Nita mengisi komunikasi (D), tetapi kunci tercetak C. Jika menemui soal sejenis, selalu percaya pada verifikasi tabel syaratnya.</p>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 5: Posisi duduk melingkar</span>
+                <span class="example-source"><a href="part39/index.html#soal-55">Paket 39 soal 55</a></span>
+              </div>
+              <p>6 orang (A–F) duduk melingkar: A berhadapan dengan D; B terpisah satu kursi dari A; C tidak di sebelah F; E tepat di sebelah kanan D; F di sebelah B.</p>
+              <ol>
+                <li>Gambar lingkaran dengan 6 titik kursi (seperti jam 12, 2, 4, 6, 8, 10).</li>
+                <li>Pasang pasangan berhadapan dulu: taruh <strong>A di jam 12</strong> dan <strong>D di jam 6</strong>.</li>
+                <li><strong>Kunci arah kanan/kiri meja bundar:</strong> bayangkan diri Anda duduk di kursi D sambil <em>menghadap ke tengah meja</em> (menghadap ke atas menuju A). Maka kanan D ada di <strong>jam 4</strong> (sehingga E di jam 4).</li>
+                <li>Lanjutkan mengisi B (terpisah 1 kursi dari A → jam 4 sudah diisi E, maka B di <strong>jam 8</strong>), F di sebelah B (jam 10), dan sisa satu kursi untuk C (jam 2). Dari situ tetangga kiri/kanan siapa pun langsung terbaca jelas.</li>
+              </ol>
+            </div>
+
+            <div class="section-actions">
+              <a class="study-button" href="latihan-tiu.html#verbal">Kerjakan latihan Verbal (3 soal)</a>
+              <a class="study-button study-button-secondary" href="#atas">Kembali ke atas</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             BAGIAN 4: KEMAMPUAN FIGURAL
+        ========================================================== -->
+        <section class="study-section" id="figural" aria-labelledby="judul-figural">
+          <header class="section-heading">
+            <h2 id="judul-figural">Kemampuan Figural</h2>
+            <p class="chapter-meta">Bagian 4 · 11 soal di Paket 40–58 (nomor 55–65) + Pola non-grid &amp; Ketidaksamaan Paket 39</p>
+            <p>Kesalahan paling sering di figural adalah melihat seluruh gambar sekaligus hingga mata terasa lelah. Cara yang lebih tenang dan akurat: <strong>pecah gambar menjadi satu ciri dulu</strong> (posisi satu tanda, jenis warna, atau satu baris), temukan aturannya, lalu gabungkan.</p>
+          </header>
+
+          <!-- 4.1 KAMUS KOORDINAT & 8 TRANSFORMASI -->
+          <div class="lesson-block" id="kamus-figural">
+            <h3>4.1 Dasar Membaca Panel 3×3 dan Kamus 8 Transformasi</h3>
+            <p>Pada seluruh soal figural Paket 40–58, setiap panel adalah papan 3×3. Baca posisi dengan format <code>(baris, kolom)</code> dari kiri atas: baris 1 paling atas, baris 3 paling bawah; kolom 1 paling kiri, kolom 3 paling kanan. Bedakan tegas tiga kondisi petak: <strong>lingkaran hitam (●)</strong>, <strong>lingkaran kosong (○)</strong>, dan <strong>petak kosong tanpa tanda</strong>.</p>
+
+            <div class="model-box">
+              <pre>Peta koordinat papan 3×3:
+  (1,1) sudut kiri atas   |  (1,2) tepi atas   |  (1,3) sudut kanan atas
+  (2,1) tepi kiri         |  (2,2) TENGAH      |  (2,3) tepi kanan
+  (3,1) sudut kiri bawah  |  (3,2) tepi bawah  |  (3,3) sudut kanan bawah</pre>
+            </div>
+
+            <p><strong>Aturan Emas Pelacakan:</strong> Jangan pernah menyimpulkan rotasi atau pencerminan hanya dari petak tengah <code>(2,2)</code>, karena petak tengah selalu diam di tempat saat papan diputar atau dicerminkan. Lacak <strong>minimal 2 tanda di posisi berbeda</strong> (ideal: 1 sudut dan 1 tepi) untuk memastikan aturan dengan yakin.</p>
+
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Kamus 8 transformasi papan 3 kali 3">
+              <table class="study-table">
+                <thead>
+                  <tr>
+                    <th>Nama transformasi</th>
+                    <th>Cara membayangkan</th>
+                    <th>Sudut (1,1) pindah ke</th>
+                    <th>Tepi (1,2) pindah ke</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Putar 90° searah jarum jam</strong></td>
+                    <td>Tepi atas jatuh ke kanan</td>
+                    <td><code>(1,3)</code> kanan atas</td>
+                    <td><code>(2,3)</code> tepi kanan</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Putar 180°</strong></td>
+                    <td>Terbalik penuh ke seberang diagonal</td>
+                    <td><code>(3,3)</code> kanan bawah</td>
+                    <td><code>(3,2)</code> tepi bawah</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Putar 90° berlawanan jarum jam</strong></td>
+                    <td>Tepi atas jatuh ke kiri</td>
+                    <td><code>(3,1)</code> kiri bawah</td>
+                    <td><code>(2,1)</code> tepi kiri</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cermin kiri-kanan</strong></td>
+                    <td>Lipat secara vertikal di kolom tengah</td>
+                    <td><code>(1,3)</code> kanan atas</td>
+                    <td><code>(1,2)</code> tetap</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cermin atas-bawah</strong></td>
+                    <td>Lipat secara mendatar di baris tengah</td>
+                    <td><code>(3,1)</code> kiri bawah</td>
+                    <td><code>(3,2)</code> tepi bawah</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cermin diagonal \ (kiri atas ke kanan bawah)</strong></td>
+                    <td>Baris dan kolom bertukar tempat <code>(r,c) → (c,r)</code>; diagonal <code>(1,1)-(2,2)-(3,3)</code> tetap</td>
+                    <td><code>(1,1)</code> tetap</td>
+                    <td><code>(2,1)</code> tepi kiri</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cermin diagonal / (kanan atas ke kiri bawah)</strong></td>
+                    <td>Diagonal <code>(1,3)-(2,2)-(3,1)</code> tetap; sudut <code>(1,1)</code> dan <code>(3,3)</code> bertukar</td>
+                    <td><code>(3,3)</code> kanan bawah</td>
+                    <td><code>(2,3)</code> tepi kanan</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Geser siklis (tembus tepi)</strong></td>
+                    <td>Semua petak digeser serentak; yang keluar di atas masuk dari bawah, keluar di kanan masuk dari kiri</td>
+                    <td>Geser atas-kanan → <code>(3,2)</code></td>
+                    <td>Geser atas-kanan → <code>(3,3)</code></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 4.2 SERIAL FIGURAL -->
+          <div class="lesson-block" id="serial-figural">
+            <h3>4.2 Serial Figural (4 Subpola Lengkap)</h3>
+            <p>Serial figural meminta kita menentukan panel berikutnya dari deretan gambar. Ada tepat 4 jenis pola serial di bank Paket 40–58:</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 1: Dua lintasan terpisah</span>
+                <span class="example-source"><a href="part40/index.html#soal-58">Paket 40 soal 58</a></span>
+              </div>
+              <p>Lingkaran hitam bergerak tetap di tepi, sedangkan lingkaran kosong mengulang siklusnya sendiri. Cari panel 7.</p>
+              <div class="figure-sequence">
+                <figure><img src="part40/images/figural-76c0b59a398895ae8e6d.png" width="82" height="82" alt="Panel 1: hitam di (1,1), lingkaran kosong di (1,2)." loading="lazy" decoding="async"><figcaption>Panel 1</figcaption></figure>
+                <figure><img src="part40/images/figural-5bd1eca0a5ce80032369.png" width="82" height="82" alt="Panel 2: hitam di (1,3), lingkaran kosong di (3,2)." loading="lazy" decoding="async"><figcaption>Panel 2</figcaption></figure>
+                <figure><img src="part40/images/figural-1f850d9773196382a100.png" width="82" height="82" alt="Panel 3: hitam di (3,3), lingkaran kosong di (2,3)." loading="lazy" decoding="async"><figcaption>Panel 3</figcaption></figure>
+                <figure><img src="part40/images/figural-f0f9246a68a1f6639d86.png" width="82" height="82" alt="Panel 4: hitam di (3,1), lingkaran kosong di (1,2)." loading="lazy" decoding="async"><figcaption>Panel 4</figcaption></figure>
+                <figure><img src="part40/images/figural-a7d8d27eef39f3a91575.png" width="82" height="82" alt="Panel 5: hitam di (1,1), lingkaran kosong di (3,2)." loading="lazy" decoding="async"><figcaption>Panel 5</figcaption></figure>
+                <figure><img src="part40/images/figural-47d11d2928cf8cd4a68c.png" width="82" height="82" alt="Panel 6: hitam di (1,3), lingkaran kosong di (2,3)." loading="lazy" decoding="async"><figcaption>Panel 6</figcaption></figure>
+                <figure><img src="part40/images/figural-fea1fc83e6f5b56c7809.png" width="82" height="82" alt="Panel jawaban B: hitam di (3,3), lingkaran kosong di (1,2)." loading="lazy" decoding="async"><figcaption>Hasil (B)</figcaption></figure>
+              </div>
+              <ol>
+                <li>Lacak <strong>● (hitam)</strong> saja: <code>(1,1) → (1,3) → (3,3) → (3,1) → (1,1) → (1,3)</code>. Maju 2 petak searah jarum jam di tepi. Setelah <code>(1,3)</code> pasti ke <strong>(3,3)</strong>.</li>
+                <li>Lacak <strong>○ (kosong)</strong> saja: <code>(1,2) → (3,2) → (2,3)</code> lalu berulang di panel 4–6. Setelah <code>(2,3)</code> kembali ke <strong>(1,2)</strong>.</li>
+                <li>Gabungkan: hitam di (3,3) dan kosong di (1,2) → <strong>B</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 2: Dua pencerminan bergantian + tukar jenis langkah genap</span>
+                <span class="example-source"><a href="part40/index.html#soal-56">Paket 40 soal 56</a></span>
+              </div>
+              <p>Langkah 1 mengubah panel 1 → 2. Tiap langkah genap, ● dan ○ saling bertukar. Cari panel 6.</p>
+              <div class="figure-sequence">
+                <figure><img src="part40/images/figural-7170f25e7599f4be8b90.png" width="82" height="82" alt="Panel 1: baris 2 hitam, hitam, kosong; baris 3 kosong, hitam, hitam." loading="lazy" decoding="async"><figcaption>Panel 1</figcaption></figure>
+                <figure><img src="part40/images/figural-f16cdd223307690776eb.png" width="82" height="82" alt="Panel 2: baris 1 hitam, kosong; baris 2 hitam, hitam; baris 3 tengah hitam." loading="lazy" decoding="async"><figcaption>Panel 2</figcaption></figure>
+                <figure><img src="part40/images/figural-b45636f7e2d8fafbe5ef.png" width="82" height="82" alt="Panel 3: pertukaran jenis dan cermin atas-bawah." loading="lazy" decoding="async"><figcaption>Panel 3</figcaption></figure>
+                <figure><img src="part40/images/figural-7e0514b1f8d47daef82a.png" width="82" height="82" alt="Panel 4." loading="lazy" decoding="async"><figcaption>Panel 4</figcaption></figure>
+                <figure><img src="part40/images/figural-e68d1f95b2de1787b579.png" width="82" height="82" alt="Panel 5: baris 1 hitam, hitam, kosong; baris 2 kosong, hitam, hitam." loading="lazy" decoding="async"><figcaption>Panel 5</figcaption></figure>
+                <figure><img src="part40/images/figural-8d226e52def7ce249032.png" width="82" height="82" alt="Panel jawaban D: hasil cermin diagonal miring tanpa tukar jenis." loading="lazy" decoding="async"><figcaption>Hasil (D)</figcaption></figure>
+              </div>
+              <ol>
+                <li><strong>Hitung nomor langkahnya dulu (bukan nomor panel):</strong> Panel 5 → 6 adalah <strong>Langkah 5 (GANJIL)</strong>. Artinya, kita hanya perlu aturan langkah ganjil (tanpa tukar warna).</li>
+                <li>Lihat panel 1 → 2 (Langkah 1, ganjil): ○ di <code>(2,3)</code> pindah ke <code>(1,2)</code>; ● di <code>(3,3)</code> pindah ke <code>(1,1)</code>. Menurut kamus, itu <strong>cermin diagonal / (kanan atas ke kiri bawah)</strong>.</li>
+                <li>Terapkan cermin diagonal / pada panel 5 tanpa menukar warna: ○ di <code>(2,1)</code> pindah ke <code>(3,2)</code>; ● di <code>(1,1)</code> pindah ke <code>(3,3)</code> → langsung cocok dengan opsi <strong>D</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 3: Geser diagonal tembus tepi + tukar jenis genap</span>
+                <span class="example-source"><a href="part40/index.html#soal-55">Paket 40 soal 55</a></span>
+              </div>
+              <p>Semua lingkaran digeser 1 petak diagonal (tembus tepi). Tiap langkah genap jenis bertukar. Cari panel 5.</p>
+              <div class="figure-sequence">
+                <figure><img src="part40/images/figural-7212350d7c908d1fee10.png" width="82" height="82" alt="Panel 1: kosong di (1,1), (3,2), (3,3); hitam di (2,2), (2,3)." loading="lazy" decoding="async"><figcaption>Panel 1</figcaption></figure>
+                <figure><img src="part40/images/figural-58b65f702e7000a02ec0.png" width="82" height="82" alt="Panel 2: hasil geser 1 atas 1 kanan." loading="lazy" decoding="async"><figcaption>Panel 2</figcaption></figure>
+                <figure><img src="part40/images/figural-815b807490638bcdd4d7.png" width="82" height="82" alt="Panel 3: geser lagi dan tukar jenis." loading="lazy" decoding="async"><figcaption>Panel 3</figcaption></figure>
+                <figure><img src="part40/images/figural-2bbb87908f97e4dfd178.png" width="82" height="82" alt="Panel 4: hitam di (1,1), (3,2), (3,3); kosong di (2,2), (2,3)." loading="lazy" decoding="async"><figcaption>Panel 4</figcaption></figure>
+                <figure><img src="part40/images/figural-58b65f702e7000a02ec0.png" width="82" height="82" alt="Panel jawaban B." loading="lazy" decoding="async"><figcaption>Hasil (B)</figcaption></figure>
+              </div>
+              <ol>
+                <li>Lacak tanda hitam yang jumlahnya sedikit (hanya 2 buah di panel 1): <code>(2,2)</code> dan <code>(2,3)</code> berpindah di panel 2 menjadi <code>(1,3)</code> dan <code>(1,1)</code>. Arahnya: <strong>1 baris ke atas, 1 kolom ke kanan</strong> (kolom 3 tembus kembali ke kolom 1).</li>
+                <li>Panel 4 → 5 adalah <strong>Langkah 4 (GENAP)</strong>: geser 1 atas 1 kanan, lalu <strong>tukar ● ↔ ○</strong>.</li>
+                <li>Lacak dua ○ di panel 4 yaitu <code>(2,2)</code> dan <code>(2,3)</code>: geser menjadi <code>(1,3)</code> dan <code>(1,1)</code>, lalu berubah jadi <strong>● (hitam)</strong>. Hanya satu opsi yang punya ● di (1,1) dan (1,3) beserta ○ di (2,1), (2,3), (3,2) → <strong>B</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 4: Akumulasi mengikuti lintasan</span>
+                <span class="example-source"><a href="part40/index.html#soal-57">Paket 40 soal 57</a></span>
+              </div>
+              <p>Hitam bertambah satu setiap panel mengikuti rute: <code>(3,2) → (3,3) → (2,3) → (2,2) → (2,1) → (1,1) → (1,2) → (1,3)</code>. Lingkaran kosong tetap.</p>
+              <div class="figure-sequence">
+                <figure><img src="part40/images/figural-4fcc92846369c5b9b546.png" width="82" height="82" alt="Panel 1: 3 hitam sampai (2,3)." loading="lazy" decoding="async"><figcaption>Panel 1</figcaption></figure>
+                <figure><img src="part40/images/figural-aedae6f76913eb4c53f1.png" width="82" height="82" alt="Panel 2: 4 hitam sampai (2,2)." loading="lazy" decoding="async"><figcaption>Panel 2</figcaption></figure>
+                <figure><img src="part40/images/figural-eb35740da86ba4309f3f.png" width="82" height="82" alt="Panel 3: 5 hitam sampai (2,1)." loading="lazy" decoding="async"><figcaption>Panel 3</figcaption></figure>
+                <figure><img src="part40/images/figural-74bcbd0ae7f1118057e9.png" width="82" height="82" alt="Panel 4: 6 hitam sampai (1,1)." loading="lazy" decoding="async"><figcaption>Panel 4</figcaption></figure>
+                <figure><img src="part40/images/figural-b6a02f9e89244cb01037.png" width="82" height="82" alt="Panel jawaban D: bertambah hitam di (1,2)." loading="lazy" decoding="async"><figcaption>Hasil (D)</figcaption></figure>
+              </div>
+              <p><strong>Cara kilat:</strong> Tidak perlu mengecek panel 1–3 secara rinci. Langsung lihat panel terakhir (Panel 4): petak terakhir yang sudah terisi adalah <code>(1,1)</code>. Petak berikutnya di rute adalah <strong>(1,2)</strong>. Pastikan semua titik lama dan ○ tidak berubah → <strong>D</strong>.</p>
+            </div>
+          </div>
+
+          <!-- 4.3 ANALOGI FIGURAL -->
+          <div class="lesson-block" id="analogi-figural">
+            <h3>4.3 Analogi Figural (4 Subpola Lengkap)</h3>
+            <p>Temukan aturan perubahan dari Panel 1 → Panel 2, lalu terapkan aturan yang persis sama pada Panel 3 untuk menemukan Panel 4.</p>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 1: Transformasi global + opsional tukar jenis</span>
+                <span class="example-source"><a href="part40/index.html#soal-59">Paket 40 soal 59</a></span>
+              </div>
+              <div class="figure-sequence">
+                <figure><img src="part40/images/figural-b3ecfb2487f01d1d7877.png" width="82" height="82" alt="Panel 1: hitam di (2,1), (2,3), (3,3); kosong di (3,1), (3,2)." loading="lazy" decoding="async"><figcaption>Panel 1</figcaption></figure>
+                <figure><img src="part40/images/figural-f56d4f4aaf742ec64d88.png" width="82" height="82" alt="Panel 2: hitam di (1,1), (2,1); kosong di (1,2), (3,1), (3,2)." loading="lazy" decoding="async"><figcaption>Panel 2</figcaption></figure>
+                <figure><img src="part40/images/figural-ce44b7c0b25adffcd8b1.png" width="82" height="82" alt="Panel 3: hitam di (1,3), (3,2); kosong di (2,3)." loading="lazy" decoding="async"><figcaption>Panel 3</figcaption></figure>
+                <figure><img src="part40/images/figural-209abf787226f0d8adde.png" width="82" height="82" alt="Panel jawaban A: kosong di (2,1), (3,3); hitam di (3,2)." loading="lazy" decoding="async"><figcaption>Hasil (A)</figcaption></figure>
+              </div>
+              <ol>
+                <li>Cek jumlah tanda dulu: Panel 1 punya 3 ● dan 2 ○; Panel 2 punya 2 ● dan 3 ○. Jumlahnya bertukar, artinya <strong>pasti ada tukar jenis ● ↔ ○</strong>.</li>
+                <li>Cek posisi dua tanda: ○ di <code>(3,1)</code> menjadi ● di <code>(1,1)</code>; ● di <code>(2,1)</code> menjadi ○ di <code>(1,2)</code>. Itu adalah <strong>putar 90° searah jarum jam</strong>.</li>
+                <li>Terapkan ke Panel 3: ○ di <code>(2,3)</code> diputar 90° searah jarum jam ke <code>(3,2)</code> lalu berubah jadi ●; dua ● di <code>(1,3)</code> dan <code>(3,2)</code> menjadi ○ di <code>(3,3)</code> dan <code>(2,1)</code> → <strong>A</strong>. (Opsi C adalah jebakan yang memutar benar tapi lupa menukar jenis).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 2: Aturan lokal pada satu baris tertentu</span>
+                <span class="example-source"><a href="part40/index.html#soal-60">Paket 40 soal 60</a></span>
+              </div>
+              <div class="figure-sequence">
+                <figure><img src="part40/images/figural-9fb8e1db44a3a567c097.png" width="82" height="82" alt="Panel 1: baris 2 ada kosong di tengah." loading="lazy" decoding="async"><figcaption>Panel 1</figcaption></figure>
+                <figure><img src="part40/images/figural-98e2263cc2ef69e6dd3d.png" width="82" height="82" alt="Panel 2: baris 2 kosong di tengah berubah jadi hitam." loading="lazy" decoding="async"><figcaption>Panel 2</figcaption></figure>
+                <figure><img src="part40/images/figural-32ddb35721dd2e44fc61.png" width="82" height="82" alt="Panel 3: baris 2 ada kosong di kiri." loading="lazy" decoding="async"><figcaption>Panel 3</figcaption></figure>
+                <figure><img src="part40/images/figural-c36297f5f5a6e88f113b.png" width="82" height="82" alt="Panel jawaban D: kosong baris 2 menjadi hitam." loading="lazy" decoding="async"><figcaption>Hasil (D)</figcaption></figure>
+              </div>
+              <p>Bandingkan Panel 1 dan Panel 2 baris demi baris: baris 1 dan baris 3 sama persis. Hanya <strong>lingkaran kosong (○) pada baris 2</strong> yang berubah menjadi hitam (●). Terapkan pada Panel 3: ubah ○ di <code>(2,1)</code> menjadi ●, biarkan seluruh tanda lain tetap → <strong>D</strong>.</p>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 3: Dua aturan posisi berbeda untuk ● dan ○</span>
+                <span class="example-source"><a href="part40/index.html#soal-61">Paket 40 soal 61</a></span>
+              </div>
+              <div class="figure-sequence">
+                <figure><img src="part40/images/figural-654d845b99c586473068.png" width="82" height="82" alt="Panel 1: hitam di (2,2), (2,3); kosong di (1,1), (1,2), (3,3)." loading="lazy" decoding="async"><figcaption>Panel 1</figcaption></figure>
+                <figure><img src="part40/images/figural-21b3c0e03fcf081f38a6.png" width="82" height="82" alt="Panel 2: hitam di (2,2), (3,2); kosong di (1,3), (2,3), (3,1)." loading="lazy" decoding="async"><figcaption>Panel 2</figcaption></figure>
+                <figure><img src="part40/images/figural-a9ee5f7e1de06fb829b3.png" width="82" height="82" alt="Panel 3: hitam di (1,1), (1,3), (2,2); kosong di (2,1), (2,3)." loading="lazy" decoding="async"><figcaption>Panel 3</figcaption></figure>
+                <figure><img src="part40/images/figural-3a127cf8613f199ddf0b.png" width="82" height="82" alt="Panel jawaban C." loading="lazy" decoding="async"><figcaption>Hasil (C)</figcaption></figure>
+              </div>
+              <ol>
+                <li>Bayangkan papan dipisah menjadi dua lembar transparan: <strong>lembar ●</strong> dan <strong>lembar ○</strong>.</li>
+                <li><strong>Lembar ●:</strong> dari <code>(2,2), (2,3)</code> ke <code>(2,2), (3,2)</code>. Baris dan kolom bertukar → <strong>cermin diagonal \</strong>. Pada Panel 3, hitam <code>(1,1), (1,3), (2,2)</code> dicerminkan diagonal \ menjadi <code>(1,1), (3,1), (2,2)</code>.</li>
+                <li><strong>Lembar ○:</strong> dari <code>(1,1), (1,2), (3,3)</code> ke <code>(1,3), (2,3), (3,1)</code> → <strong>putar 90° searah jarum jam</strong>. Pada Panel 3, kosong <code>(2,1), (2,3)</code> diputar 90° searah jarum jam menjadi <code>(1,2), (3,2)</code>.</li>
+                <li>Tumpuk kembali kedua lembar → <strong>C</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Subpola 4: Analogi bentuk, ukuran, dan warna non-grid</span>
+                <span class="example-source"><a href="part39/index.html#soal-59">Paket 39 soal 59–60</a></span>
+              </div>
+              <p>Pada soal gambar bebas (non-grid) seperti di Paket 39, periksa perubahan dari 4 aspek berurutan: <strong>jumlah objek</strong> (bertambah/berkurang), <strong>ukuran</strong> (objek tengah diperbesar sementara pinggir tetap, P39 #59), <strong>warna/arsiran</strong> (objek tertentu berganti warna sementara objek lain tetap, P39 #60), dan <strong>rotasi</strong>.</p>
+            </div>
+          </div>
+
+          <!-- 4.4 MATRIKS & KETIDAKSAMAAN FIGURAL -->
+          <div class="lesson-block" id="matriks-figural">
+            <h3>4.4 Matriks Figural dan Ketidaksamaan Figural</h3>
+            <p>Pada matriks 3×3 (8 panel diketahui, 1 panel tanda tanya di kanan bawah), selalu uji aturan pada <strong>dua baris lengkap terlebih dahulu</strong>. Jika tidak ada aturan yang cocok per baris, segera cek <strong>per kolom</strong>.</p>
+
+            <h4>Kamus 6 Operasi Logika Per Petak (Tumpuk 2 Panel → Panel 3)</h4>
+            <p>Bayangkan Panel 1 dan Panel 2 pada satu baris (atau kolom) ditumpuk persis di posisi petak yang sama untuk menghasilkan Panel 3. Ini seluruh 6 aturan yang dipakai di bank soal:</p>
+
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Tabel 6 operasi logika per petak matriks figural">
+              <table class="study-table">
+                <thead>
+                  <tr>
+                    <th>Nama aturan</th>
+                    <th>Kapan petak Panel 3 menjadi HITAM?</th>
+                    <th>Ciri visual cepat untuk mengenalinya</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Irisan (Keduanya hitam)</strong></td><td>Hanya jika Panel 1 hitam <strong>DAN</strong> Panel 2 hitam</td><td>Panel 3 biasanya jauh lebih sedikit petak hitamnya</td></tr>
+                  <tr><td><strong>Gabungan (Minimal satu)</strong></td><td>Jika Panel 1 hitam <strong>ATAU</strong> Panel 2 hitam (atau keduanya)</td><td>Panel 3 biasanya paling ramai / penuh</td></tr>
+                  <tr><td><strong>Tepat satu (XOR)</strong></td><td>Jika hanya satu yang hitam; jika keduanya hitam malah <strong>hilang</strong></td><td>Petak yang tumpang tindih saling menghapus</td></tr>
+                  <tr><td><strong>Hanya Panel 1 (1 − 2)</strong></td><td>Jika Panel 1 hitam dan Panel 2 kosong</td><td>Panel 2 bertindak sebagai "penghapus" Panel 1</td></tr>
+                  <tr><td><strong>Hanya Panel 2 (2 − 1)</strong></td><td>Jika Panel 1 kosong dan Panel 2 hitam</td><td>Panel 1 bertindak sebagai "penghapus" Panel 2</td></tr>
+                  <tr><td><strong>Status sama (XNOR)</strong></td><td>Jika keduanya sama-sama hitam ATAU sama-sama kosong</td><td>Petak yang sama-sama kosong di Panel 1 &amp; 2 justru jadi hitam</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh Matriks 1: Operasi per petak</span>
+                <span class="example-source"><a href="part40/index.html#soal-62">Paket 40 soal 62</a></span>
+              </div>
+              <div class="figure-sequence">
+                <figure>
+                  <img src="part40/images/figural-34c349552a64e0d0ad70.png" width="272" height="272" alt="Matriks sembilan panel; dua baris lengkap dan tanda tanya di kanan bawah." loading="lazy" decoding="async">
+                  <figcaption>Matriks soal (P40 #62)</figcaption>
+                </figure>
+                <figure>
+                  <img src="part40/images/figural-b257e406ebd845cc86ea.png" width="82" height="82" alt="Panel jawaban E: hitam di (1,1), (1,3), dan (2,1)." loading="lazy" decoding="async">
+                  <figcaption>Hasil (E)</figcaption>
+                </figure>
+              </div>
+              <ol>
+                <li>Lihat baris 1: Panel 3 hanya punya 2 petak hitam di <code>(2,2)</code> dan <code>(3,2)</code>. Cek Panel 1 dan Panel 2: tepat dua petak itulah yang <strong>sama-sama hitam di keduanya</strong> (aturan Irisan).</li>
+                <li>Uji di baris 2: petak yang sama-sama hitam di Panel 1 dan Panel 2 hanya <code>(1,3)</code>. Cocok persis dengan Panel 3 baris 2.</li>
+                <li>Terapkan di baris 3: petak yang sama-sama hitam di Panel 1 dan Panel 2 adalah <strong>(1,1), (1,3), dan (2,1)</strong> → <strong>E</strong>.</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh Matriks 2: Transformasi berantai + balik warna</span>
+                <span class="example-source"><a href="part40/index.html#soal-63">Paket 40 soal 63</a></span>
+              </div>
+              <div class="figure-sequence">
+                <figure>
+                  <img src="part40/images/figural-6808779db706a85e2627.png" width="272" height="272" alt="Matriks transformasi berantai; tanda tanya di kanan bawah." loading="lazy" decoding="async">
+                  <figcaption>Matriks soal (P40 #63)</figcaption>
+                </figure>
+                <figure>
+                  <img src="part40/images/figural-39e83ce907567082cba5.png" width="82" height="82" alt="Panel jawaban D: hitam di (3,1) dan (3,2)." loading="lazy" decoding="async">
+                  <figcaption>Hasil (D)</figcaption>
+                </figure>
+              </div>
+              <ol>
+                <li>Lihat baris 2 (paling mudah dibaca karena Panel 1 hanya punya 2 petak hitam): Panel 1 punya 2 hitam di <code>(1,3)</code> dan <code>(3,1)</code>. Panel 2 punya <strong>7 hitam</strong> (hanya 2 petak yang <em>kosong</em>, yaitu <code>(1,1)</code> dan <code>(3,3)</code>).</li>
+                <li>Jumlah petak hitam berubah <code>2 → 7 → 2</code> (total 9 petak). Itu tanda pasti adanya <strong>pembalikan hitam ↔ kosong (invert)</strong> di tiap langkah.</li>
+                <li>Lacak posisi 2 petak kosong di Panel 2 yaitu <code>(1,1)</code> dan <code>(3,3)</code>: berasal dari <code>(1,3)</code> dan <code>(3,1)</code> yang <strong>diputar 90° berlawanan arah jarum jam</strong>.</li>
+                <li>Terapkan ke Panel 2 baris 3: Panel 2 baris 3 hanya punya <strong>2 petak kosong</strong>, yaitu <code>(1,1)</code> dan <code>(2,1)</code>. Putar keduanya 90° berlawanan arah jarum jam menjadi <code>(3,1)</code> dan <code>(3,2)</code>, lalu balik menjadi <strong>hitam</strong> (7 petak lainnya jadi kosong) → <strong>D</strong>. (Trik cepat: lacak warna yang jumlahnya lebih sedikit).</li>
+              </ol>
+            </div>
+
+            <div class="worked-example">
+              <div class="example-head">
+                <span class="example-title">Contoh Matriks 3 &amp; Ketidaksamaan Figural</span>
+                <span class="example-source"><a href="part39/index.html#soal-61">Paket 39 soal 61–63</a></span>
+              </div>
+              <ul>
+                <li><strong>Matriks jumlah elemen (P39 #63):</strong> Tidak semua matriks berupa tumpang tindih posisi. Cek jumlah objek per kotak: pada P39 #63, banyak lingkaran hitam di baris 1 ditambah baris 2 menghasilkan baris 3 (<code>5 + 8 = 13</code> → <strong>B</strong>).</li>
+                <li><strong>Ketidaksamaan Figural (cari 1 gambar berbeda dari 5 opsi):</strong> Cek 4 kriteria dari yang paling cepat:
+                  <ol>
+                    <li><em>Jumlah objek/sisi/titik:</em> Pada <a href="part39/index.html#soal-61">P39 #61</a>, opsi A, C, D, E berisi 3 objek sedangkan opsi B berisi 4 objek → <strong>B</strong>.</li>
+                    <li><em>Keutuhan / sifat bangun:</em> Pada <a href="part39/index.html#soal-62">P39 #62</a>, opsi A satu-satunya lingkaran utuh sementara 4 lainnya memiliki celah → <strong>A</strong>.</li>
+                    <li><em>Rotasi vs Pencerminan:</em> Empat gambar sama persis bila diputar searah/berlawanan jarum jam, sedangkan 1 gambar hasil pencerminan (terbalik kanan-kirinya). Untuk mengecek cepat, bayangkan huruf "F" atau panah pada gambar lalu putar di kepala; yang berubah orientasi tangan kanan/kirinya adalah gambar yang berbeda.</li>
+                    <li><em>Arsiran dan posisi relatif:</em> Misalnya titik hitam selalu di luar kurva pada 4 opsi, tetapi di dalam kurva pada 1 opsi.</li>
+                  </ol>
+                </li>
+              </ul>
+            </div>
+
+            <div class="section-actions">
+              <a class="study-button" href="latihan-tiu.html#figural">Kerjakan latihan Figural (3 soal)</a>
+              <a class="study-button study-button-secondary" href="#atas">Kembali ke atas</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             BAGIAN 5: RENCANA LATIHAN & CARA PAKAI AI
+        ========================================================== -->
+        <section class="study-section" id="rencana-latihan" aria-labelledby="judul-rencana">
+          <header class="section-heading">
+            <h2 id="judul-rencana">Rencana Latihan Bertahap dan Cara Pakai AI</h2>
+            <p class="chapter-meta">Bagian 5 · Dari paham menjadi cepat dan stabil</p>
+            <p>Memahami materi adalah langkah pertama. Agar kecepatan muncul tanpa rasa panik saat hari ujian, ikuti empat tahap latihan bertingkat berikut.</p>
+          </header>
+
+          <div class="lesson-block">
+            <h3>4 tahap latihan ala GASING untuk persiapan SKD</h3>
             <ol>
-              <li>Bayangkan dua panel kiri tiap baris ditumpuk. Pertahankan hanya petak yang <strong>hitam di kedua panel</strong>.</li>
-              <li>Baris pertama menyisakan (2,2) dan (3,2). Baris kedua hanya menyisakan (1,3). Keduanya cocok dengan panel di kanan.</li>
-              <li>Baris ketiga menyisakan <strong>(1,1), (1,3), dan (2,1) (E)</strong>.</li>
+              <li><strong>Tahap 1: Pemanasan mencongak 5 menit setiap hari.</strong> Sebelum membuka soal TIU, lakukan pemanasan ringan tanpa kertas: 5 penjumlahan kiri-ke-kanan (seperti <code>67+48</code>, <code>385+249</code>), 5 persen tangga (seperti 15% dari 2.400, 35% dari 600), dan 5 pembulatan perkalian (seperti <code>198×4</code>, <code>49×12</code>). Ini melatih kelenturan memori kerja tanpa tekanan.</li>
+              <li><strong>Tahap 2: Latihan akurasi TANPA timer.</strong> Mulai dari <a href="latihan-tiu.html">Latihan Soal TIU (10 soal)</a>, lalu lanjutkan ke bagian TIU Paket 42–45. Tulis model singkat untuk setiap soal. Jangan cuma mencatat skor: catat <em>jenis kesalahannya</em> (salah baca permintaan, salah membuat model, salah hitung, atau lupa cek balik) serta tandai soal yang benar karena tebakan.</li>
+              <li><strong>Tahap 3: Pengulangan terarah dan mulai pakai timer.</strong> Setelah akurasi stabil di atas 80% pada dua paket berbeda, coba latihan dengan target <strong>60–90 detik per soal</strong> pada putaran pertama. Terapkan aturan <strong>skip-return</strong>: jika dalam 45 detik model belum terbentuk (terutama soal analitis panjang atau matriks rumit), tandai lalu lewati dulu. Amankan soal cepat (Berhitung, Deret, Silogisme singkat, Serial akumulasi) terlebih dahulu.</li>
+              <li><strong>Tahap 4: Simulasi penuh 35 soal TIU.</strong> Sisakan paket-paket akhir seperti <a href="part57/index.html#tiu">Paket 57</a> dan <a href="part58/index.html#tiu">Paket 58</a> untuk simulasi utuh tanpa membuka pembahasan sama sekali sampai selesai, lalu evaluasi ketepatan dan waktu totalnya.</li>
             </ol>
           </div>
-        </article>
-        <a class="study-button" href="latihan-tiu.html#figural">Kerjakan latihan figural</a>
-      </section>
 
-      <aside class="study-note" id="sumber" aria-labelledby="judul-sumber">
-        <h2 id="judul-sumber">Sumber dan batas klaim</h2>
-        <p>Acuan cakupan TIU: <a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=16">KepmenPANRB No. 674 Tahun 2026, Lampiran I F.1.b (PDF, hlm. 16–17)</a>. Nama tipe dan nomor soal mengikuti pengelompokan bank latihan situs ini.</p>
-        <p>Yohanes Surya dan Gita Wirjawan membahas GASING dalam <a href="https://www.youtube.com/watch?v=GMUUhX2D9rg">Endgame #291</a>. Waktu berikut adalah perkiraan dari takarir. Setelah tanda pisah, ada saran penerapannya untuk TIU:</p>
-        <ul>
-          <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=1004s">16:44–17:53 · Mencongak dan kepercayaan diri</a> — biasakan hitungan dasar sebelum mengejar kecepatan.</li>
-          <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=1423s">23:43–24:05 · Kecemasan terhadap matematika</a> — mulai tanpa timer dan periksa langkah yang keliru.</li>
-          <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=2898s">48:18–48:33 · Mencari dan membayangkan pola</a> — ucapkan aturan, lalu uji dengan data lain.</li>
-          <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=3983s">1:06:23–1:07:08 · Cek logika dengan AI</a> — jika memakai AI, minta satu petunjuk setelah mencoba sendiri.</li>
-        </ul>
-        <p><a href="https://mathline.unwir.ac.id/index.php/Mathline/article/view/1237">Studi pelatihan guru oleh Simamora dkk.</a> menjelaskan peralihan dari konkret ke abstrak dan mencongak. Dalam refleksi peserta, tuntutan menghitung cepat dan lantang bisa memunculkan kembali kecemasan. Itu alasan untuk mendahulukan ketepatan, bukan jaminan hasil latihan TIU.</p>
-        <p>Pada <a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=2580s">sekitar 43:00–44:30</a>, Surya menceritakan pengalaman di Papua dan menyebut skor dari 70-an ke 146; itu bukan hasil penelitian. Ia menyebut murid mengerjakan soal-soal SAT, bukan melaporkan hasil ujian SAT resmi. Cerita itu bukan bukti bahwa GASING menaikkan IQ. Ukur kemajuan TIU dari <strong>ketepatan, kejelasan alasan, dan waktu menjawab</strong>.</p>
-      </aside>
+          <div class="lesson-block">
+            <h3>Menggunakan AI sebagai pelatih logika, bukan mesin kunci jawaban</h3>
+            <p>Dalam podcast <em>Endgame #291</em> (sekitar menit 1:06:24), Prof. Yohanes Surya mengingatkan bahwa memakai AI untuk langsung meminta jawaban akhir justru mematikan latihan berpikir. Sebaliknya, gunakan AI untuk <strong>mengoreksi alur logika Anda</strong> setelah Anda mencoba sendiri.</p>
+            <div class="model-box">
+              <pre>Contoh format pesan ke AI / tutor saat belajar:
+"Paket 41 no. 42 | Pilihan saya: ___
+Langkah saya: ___
+Bagian yang saya ragukan: ___
+Jangan bocorkan kunci jawaban dulu. Tunjukkan langkah pertama
+yang keliru atau perlu saya periksa, lalu beri satu petunjuk saja."</pre>
+            </div>
+            <div class="section-actions">
+              <a class="study-button" href="latihan-tiu.html">Mulai Latihan Soal TIU (10 soal)</a>
+              <a class="study-button study-button-secondary" href="index.html#paket-skd">Buka Paket SKD Lengkap</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             SUMBER DAN BATAS KLAIM
+        ========================================================== -->
+        <aside class="study-note" id="sumber" aria-labelledby="judul-sumber">
+          <h2 id="judul-sumber">Sumber dan batas klaim</h2>
+          <p>Acuan cakupan TIU: <a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=16">KepmenPANRB No. 674 Tahun 2026, Lampiran I F.1.b (PDF, hlm. 16–17)</a>. Bank soal Paket 40–58 adalah paket latihan mandiri yang disusun mengikuti cakupan tersebut (bukan soal resmi CAT BKN), sedangkan Paket 39 memuat soal latihan Privat Al Faiz yang disertakan dengan izin.</p>
+          <p>Prinsip GASING pada halaman ini merujuk pada diskusi Prof. Yohanes Surya dan Gita Wirjawan dalam <a href="https://www.youtube.com/watch?v=GMUUhX2D9rg">Endgame #291</a> (waktu perkiraan dari takarir):</p>
+          <ul>
+            <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=1004s">16:44–17:53 (Mencongak dan kepercayaan diri)</a>: biasakan fondasi hitung kecil secara rutin sebelum mengejar kecepatan.</li>
+            <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=1423s">23:43–24:05 (Membongkar kecemasan matematika)</a>: mulai tanpa tekanan timer dan perbaiki langkah yang meleset tanpa menghakimi kemampuan diri.</li>
+            <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=2898s">48:18–48:33 (Mencari dan membayangkan pola)</a>: rumuskan aturan dalam satu kalimat jelas lalu uji pada data lain.</li>
+            <li><a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=3983s">1:06:23–1:07:08 (Cek logika dengan AI)</a>: kerjakan sendiri dulu, lalu minta AI memeriksa alur berpikir dan memberi petunjuk.</li>
+          </ul>
+          <p><a href="https://mathline.unwir.ac.id/index.php/Mathline/article/view/1237">Studi pelatihan guru oleh Simamora dkk.</a> menjelaskan peralihan konkret ke abstrak dan mencongak. Dalam refleksi peserta, tuntutan menghitung cepat dan lantang terlalu dini dapat memunculkan kembali kecemasan, sehingga panduan ini mendahulukan ketepatan sebelum timer.</p>
+          <p>Pada <a href="https://www.youtube.com/watch?v=GMUUhX2D9rg&amp;t=2580s">sekitar 43:00–44:30</a>, Prof. Yohanes menceritakan pengalaman membina anak-anak Papua dan menyebut kenaikan skor IQ dari 70-an ke 146 serta latihan mengerjakan soal-soal SAT. Beliau sendiri menyatakan itu adalah pengalaman lapangan, bukan penelitian formal ataupun laporan skor tes SAT resmi. Dalam persiapan SKD ini, fokus kita bukan janji kenaikan skor IQ, melainkan kemajuan yang terukur pada <strong>ketepatan jawaban, kejelasan alasan, dan kestabilan waktu mengerjakan TIU</strong>.</p>
+        </aside>
+      </div>
     </div>
+
+    <footer class="site-footer">
+      <p>Try Out SKD · <a href="#atas">Kembali ke atas</a> · <a href="latihan-tiu.html">Latihan Soal TIU</a> · <a href="index.html">Daftar Paket SKD</a></p>
+    </footer>
   </main>
 </body>
 </html>

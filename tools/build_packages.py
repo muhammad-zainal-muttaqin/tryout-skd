@@ -205,6 +205,44 @@ def section(directory, code, title, rows):
 </section>"""
 
 
+FONTS_HEAD = """  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">"""
+
+
+def masthead_html(*, root_prefix="", active=None):
+    def cur(name):
+        return ' aria-current="page"' if active == name else ""
+    return f"""  <a class="skip-link" href="#konten-utama">Langsung ke isi</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="site-name" href="{root_prefix}index.html"{cur("home")}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <rect x="2" y="2" width="5" height="5" rx="1" fill="currentColor"/>
+            <rect x="9" y="2" width="5" height="5" rx="1" fill="currentColor" opacity=".55"/>
+            <rect x="2" y="9" width="5" height="5" rx="1" fill="currentColor" opacity=".55"/>
+            <rect x="9" y="9" width="5" height="5" rx="1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Try Out SKD</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="{root_prefix}materi-tiu.html"{cur("materi")}>Materi &amp; Contoh</a>
+        <a href="{root_prefix}latihan-tiu.html"{cur("latihan")}>Latihan Soal</a>
+        <a href="{root_prefix}index.html#paket-skd"{cur("paket")}>Paket SKD</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Ganti ke mode gelap">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 1.5a6.5 6.5 0 1 0 6.5 6.5A5 5 0 0 1 8 1.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="theme-toggle-text">Gelap</span>
+      </button>
+    </div>
+  </header>"""
+
+
 def package_html(number, directory, rows):
     sections = "\n".join(section(directory, code, title, [row for row in rows if row["bagian"] == code])
                          for code, (title, _) in PARTS.items())
@@ -214,25 +252,25 @@ def package_html(number, directory, rows):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paket {number} — Soal dan Pembahasan SKD</title>
+  <title>Paket {number}: Soal dan Pembahasan SKD | Try Out SKD</title>
+{FONTS_HEAD}
   <link rel="stylesheet" href="../style.css">
+  <script src="../theme.js"></script>
 </head>
 <body>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="site-name" href="../index.html">Try Out SKD · Daftar paket</a>
-    </div>
-  </header>
-  <main class="shell">
+{masthead_html(root_prefix="../", active="paket")}
+  <main class="shell" id="konten-utama">
     <header class="intro">
       <h1>Paket {number}</h1>
-      <p>110 soal latihan SKD CPNS 2026 dan pembahasan</p>
-      <p>Acuan materi <a href="{REGULATION}">KepmenPANRB No. 674 Tahun 2026</a></p>
+      <p>110 soal latihan SKD CPNS 2026 dan pembahasan. Acuan materi <a href="{REGULATION}">KepmenPANRB No. 674 Tahun 2026</a>.</p>
     </header>
-    <nav class="section-nav" id="bagian" aria-label="Bagian Paket {number}">
+    <nav class="section-nav" id="bagian" aria-label="Bagian Paket {number}" style="margin-top: 1.25rem;">
       <ul>{links}</ul>
     </nav>
     <div class="reading-column">{sections}</div>
+    <footer class="site-footer">
+      <p>Try Out SKD · <a href="#bagian">Kembali ke atas</a> · <a href="../materi-tiu.html">Materi &amp; Contoh TIU</a> · <a href="../index.html">Daftar Paket SKD</a></p>
+    </footer>
   </main>
 </body>
 </html>
@@ -306,32 +344,25 @@ def practice_html(rows):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Latihan Soal TIU — Try Out SKD</title>
+  <meta name="description" content="Latihan 10 soal TIU interaktif mencakup Numerik, Verbal, dan Figural tanpa membuka kunci otomatis.">
+  <title>Latihan Soal TIU | Try Out SKD</title>
+{FONTS_HEAD}
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
   <script src="latihan-tiu.js" defer></script>
 </head>
 <body>
-  <header class="masthead">
-    <div class="shell masthead-inner study-masthead">
-      <a class="site-name" href="index.html">Try Out SKD</a>
-      <nav class="site-nav" aria-label="Menu utama">
-        <a href="materi-tiu.html">Materi &amp; Contoh</a>
-        <a href="latihan-tiu.html" aria-current="page">Latihan Soal</a>
-        <a href="index.html#paket-skd">Paket SKD</a>
-      </nav>
-    </div>
-  </header>
-  <main class="shell" data-practice>
-    <header class="intro study-intro">
-      <p class="eyebrow">Belajar TIU · 02</p>
+{masthead_html(root_prefix="", active="latihan")}
+  <main class="shell" id="konten-utama" data-practice>
+    <header class="intro">
       <h1>Latihan Soal TIU</h1>
       <p>{len(selection)} soal dari Paket {DRILL_PACKAGE}: satu untuk tiap tipe TIU. Kerjakan tanpa timer dan catat alasan Anda sebelum memeriksa jawaban.</p>
     </header>
-    <div class="study-content">
+    <div class="study-content" style="margin-top: 1.25rem;">
       <nav class="section-nav" id="bagian-latihan" aria-label="Bagian latihan TIU"><ul>{''.join(nav)}</ul></nav>
       <div class="practice-progress" hidden>
         <div>
-          <p class="eyebrow">Progres latihan</p>
+          <p class="practice-progress-label">Progres latihan</p>
           <p class="practice-score"></p>
           <progress class="practice-meter" max="{len(selection)}" value="0" aria-label="Jumlah soal yang sudah diperiksa"></progress>
         </div>
@@ -341,9 +372,12 @@ def practice_html(rows):
 {chr(10).join(sections)}
       <aside class="study-note practice-end" aria-label="Langkah setelah berlatih">
         <p><strong>Ingin membahas cara Anda?</strong> Catat nomor latihan dan alasan memilih jawaban. Jika buntu, catat langkah terakhir yang sudah Anda pahami.</p>
-        <p><a href="part42/index.html#tiu">Lanjut ke 35 soal TIU Paket 42</a> · <a href="#bagian-latihan">Kembali ke daftar bagian</a></p>
+        <p><a href="part42/index.html#tiu">Lanjut ke 35 soal TIU Paket 42</a> · <a href="materi-tiu.html">Kembali ke Materi &amp; Contoh</a> · <a href="#bagian-latihan">Ke atas</a></p>
       </aside>
     </div>
+    <footer class="site-footer">
+      <p>Try Out SKD · <a href="materi-tiu.html">Materi &amp; Contoh TIU</a> · <a href="index.html">Daftar Paket SKD</a></p>
+    </footer>
   </main>
 </body>
 </html>
@@ -352,7 +386,7 @@ def practice_html(rows):
 
 def card(number):
     return f"""      <a class="package-card" href="part{number}/index.html">
-        <h2>Paket {number}</h2>
+        <h3>Paket {number}</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>"""
@@ -361,7 +395,7 @@ def card(number):
 def index_html(numbers):
     original = (ROOT / "index.html").read_text(encoding="utf-8")
     cards = "\n".join(card(number) for number in numbers)
-    pattern = r'(<section aria-label="Daftar paket" class="package-list">\n).*?(    </section>)'
+    pattern = r'(<section aria-label="Daftar paket" class="package-list">\n).*?( +</section>)'
     updated, count = re.subn(pattern, lambda match: match[1] + cards + "\n" + match[2], original, flags=re.S)
     require(count == 1, "Bagian daftar paket tidak ditemukan atau tidak unik")
     return updated
@@ -384,7 +418,7 @@ def public_site(numbers):
     directory.mkdir()
     (directory / ".generated-skd-site").touch()
     (directory / "index.html").write_text(index_html(numbers), encoding="utf-8", newline="\n")
-    for name in ("style.css", "materi-tiu.html", "latihan-tiu.html", "latihan-tiu.js"):
+    for name in ("style.css", "theme.js", "study-ui.js", "materi-tiu.html", "latihan-tiu.html", "latihan-tiu.js"):
         shutil.copyfile(ROOT / name, directory / name)
     for number in numbers:
         source = ROOT / f"part{number}"

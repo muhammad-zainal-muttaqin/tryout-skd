@@ -3,150 +3,201 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Try Out SKD — Materi TIU dan Paket Latihan</title>
+  <meta name="description" content="Ruang belajar mandiri SKD CPNS 2026: panduan lengkap TIU metode GASING, latihan soal interaktif, dan 20 paket try out TWK, TIU, TKP.">
+  <title>Try Out SKD: Materi TIU dan Paket Latihan</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#konten-utama">Langsung ke isi</a>
   <header class="masthead">
-    <div class="shell masthead-inner study-masthead">
-      <a class="site-name" href="index.html" aria-current="page">Try Out SKD</a>
+    <div class="shell masthead-inner">
+      <a class="site-name" href="index.html" aria-current="page">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <rect x="2" y="2" width="5" height="5" rx="1" fill="currentColor"/>
+            <rect x="9" y="2" width="5" height="5" rx="1" fill="currentColor" opacity=".55"/>
+            <rect x="2" y="9" width="5" height="5" rx="1" fill="currentColor" opacity=".55"/>
+            <rect x="9" y="9" width="5" height="5" rx="1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Try Out SKD</span>
+      </a>
       <nav class="site-nav" aria-label="Menu utama">
         <a href="materi-tiu.html">Materi &amp; Contoh</a>
         <a href="latihan-tiu.html">Latihan Soal</a>
         <a href="#paket-skd">Paket SKD</a>
       </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Ganti ke mode gelap">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 1.5a6.5 6.5 0 1 0 6.5 6.5A5 5 0 0 1 8 1.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="theme-toggle-text">Gelap</span>
+      </button>
     </div>
   </header>
-  <main class="shell">
-    <header class="intro study-intro">
-      <h1>Persiapan SKD</h1>
-      <p>Pelajari cara menjawab TIU, coba soal tanpa melihat kunci, atau buka paket SKD lengkap.</p>
+
+  <main class="shell" id="konten-utama">
+    <header class="intro">
+      <h1>Persiapan SKD CPNS 2026</h1>
+      <p>Pahami cara berpikir tiap tipe soal TIU dengan alur GASING, uji kemampuan tanpa bocoran kunci, lalu kerjakan 20 paket latihan TWK, TIU, dan TKP secara mandiri.</p>
+      <ul class="intro-meta" aria-label="Ringkasan isi situs">
+        <li>20 paket (Paket 39–58)</li>
+        <li class="meta-sep" aria-hidden="true">·</li>
+        <li>110 soal per paket</li>
+        <li class="meta-sep" aria-hidden="true">·</li>
+        <li>Bisa dibuka offline</li>
+      </ul>
     </header>
+
     <section class="study-entry" aria-labelledby="judul-belajar-tiu">
       <header class="section-heading">
-        <h2 id="judul-belajar-tiu">Belajar TIU</h2>
+        <h2 id="judul-belajar-tiu">Jalur belajar TIU</h2>
+        <p>Mulai dari panduan materi untuk membangun model penyelesaian, lalu pindah ke latihan interaktif per tipe soal.</p>
       </header>
-      <div class="study-grid">
-        <a class="package-card study-card" href="materi-tiu.html">
-          <span class="eyebrow">01 · Pelajari caranya</span>
-          <h3>Materi &amp; Contoh TIU</h3>
-          <p>Kenali 10 tipe soal. Ikuti cara membuat model, menemukan pola, dan mencongak lewat contoh yang dibahas.</p>
-          <span class="card-action">Buka materi <span aria-hidden="true">→</span></span>
+      <div class="study-tracks">
+        <a class="track-card track-card-primary" href="materi-tiu.html">
+          <p class="track-step">Langkah 1 · Pahami pola &amp; contoh</p>
+          <h3>Materi &amp; Contoh TIU Lengkap</h3>
+          <p>Panduan fondasi hitung cepat GASING, 24 subpola Numerik, 4 kelompok Verbal, serta kamus 8 transformasi dan seluruh tipe Figural. Setiap pola disertai contoh asli dan daftar jebakan.</p>
+          <ul class="track-list" aria-label="Cakupan materi">
+            <li>Fondasi GASING</li>
+            <li>· Numerik &amp; Kecukupan Data</li>
+            <li>· Verbal &amp; Analogi</li>
+            <li>· Figural &amp; Matriks</li>
+          </ul>
+          <span class="card-action">Buka panduan materi</span>
         </a>
-        <a class="package-card study-card" href="latihan-tiu.html">
-          <span class="eyebrow">02 · Coba sendiri</span>
+        <a class="track-card" href="latihan-tiu.html">
+          <p class="track-step">Langkah 2 · Uji tanpa melihat kunci</p>
           <h3>Latihan Soal TIU</h3>
-          <p>Kerjakan 10 soal pilihan: numerik, verbal, dan figural. Periksa jawaban per soal setelah mencoba.</p>
-          <span class="card-action">Mulai latihan <span aria-hidden="true">→</span></span>
+          <p>10 soal pilihan dari Paket 41 yang mewakili semua tipe Numerik, Verbal, dan Figural. Periksa jawaban tiap soal dan buka pembahasan hanya saat diperlukan.</p>
+          <ul class="track-list" aria-label="Isi latihan">
+            <li>4 Numerik</li>
+            <li>· 3 Verbal</li>
+            <li>· 3 Figural</li>
+          </ul>
+          <span class="card-action">Mulai latihan soal</span>
         </a>
       </div>
     </section>
-    <header class="section-heading packages-heading" id="paket-skd">
-      <h2>Paket SKD lengkap</h2>
-      <p>Setiap paket memuat soal TWK, TIU, dan TKP. Buka pembahasan per soal setelah mengerjakan.</p>
-    </header>
-    <section aria-label="Daftar paket" class="package-list">
+
+    <section class="packages-section" id="paket-skd" aria-labelledby="judul-paket-skd">
+      <header class="section-heading">
+        <h2 id="judul-paket-skd">Paket SKD lengkap</h2>
+        <p>Setiap paket berisi 30 TWK, 35 TIU, dan 45 TKP. Pembahasan dan kunci jawaban tertutup per soal agar bisa dipakai latihan mandiri.</p>
+      </header>
+      <section aria-label="Daftar paket" class="package-list">
       <a class="package-card" href="part39/index.html">
-        <h2>Paket 39</h2>
+        <h3>Paket 39</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part40/index.html">
-        <h2>Paket 40</h2>
+        <h3>Paket 40</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part41/index.html">
-        <h2>Paket 41</h2>
+        <h3>Paket 41</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part42/index.html">
-        <h2>Paket 42</h2>
+        <h3>Paket 42</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part43/index.html">
-        <h2>Paket 43</h2>
+        <h3>Paket 43</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part44/index.html">
-        <h2>Paket 44</h2>
+        <h3>Paket 44</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part45/index.html">
-        <h2>Paket 45</h2>
+        <h3>Paket 45</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part46/index.html">
-        <h2>Paket 46</h2>
+        <h3>Paket 46</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part47/index.html">
-        <h2>Paket 47</h2>
+        <h3>Paket 47</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part48/index.html">
-        <h2>Paket 48</h2>
+        <h3>Paket 48</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part49/index.html">
-        <h2>Paket 49</h2>
+        <h3>Paket 49</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part50/index.html">
-        <h2>Paket 50</h2>
+        <h3>Paket 50</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part51/index.html">
-        <h2>Paket 51</h2>
+        <h3>Paket 51</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part52/index.html">
-        <h2>Paket 52</h2>
+        <h3>Paket 52</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part53/index.html">
-        <h2>Paket 53</h2>
+        <h3>Paket 53</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part54/index.html">
-        <h2>Paket 54</h2>
+        <h3>Paket 54</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part55/index.html">
-        <h2>Paket 55</h2>
+        <h3>Paket 55</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part56/index.html">
-        <h2>Paket 56</h2>
+        <h3>Paket 56</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part57/index.html">
-        <h2>Paket 57</h2>
+        <h3>Paket 57</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
       <a class="package-card" href="part58/index.html">
-        <h2>Paket 58</h2>
+        <h3>Paket 58</h3>
         <p>110 soal · TWK, TIU, dan TKP</p>
         <span class="card-action">Buka paket</span>
       </a>
+      </section>
     </section>
+
+    <footer class="site-footer">
+      <p>Try Out SKD · Acuan cakupan: <a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=15">KepmenPANRB No. 674 Tahun 2026</a> · Paket 40–58 disusun sebagai latihan mandiri.</p>
+    </footer>
   </main>
 </body>
 </html>
