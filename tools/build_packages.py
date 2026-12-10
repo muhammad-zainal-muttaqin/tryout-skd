@@ -229,9 +229,11 @@ def masthead_html(*, root_prefix="", active=None):
         <span>Try Out SKD</span>
       </a>
       <nav class="site-nav" aria-label="Menu utama">
-        <a href="{root_prefix}materi-tiu.html"{cur("materi")}>Materi &amp; Contoh</a>
-        <a href="{root_prefix}latihan-tiu.html"{cur("latihan")}>Latihan Soal</a>
-        <a href="{root_prefix}index.html#paket-skd"{cur("paket")}>Paket SKD</a>
+        <a href="{root_prefix}materi-twk.html"{cur("twk")}>TWK</a>
+        <a href="{root_prefix}materi-tiu.html"{cur("materi")}>TIU</a>
+        <a href="{root_prefix}materi-tkp.html"{cur("tkp")}>TKP</a>
+        <a href="{root_prefix}latihan-tiu.html"{cur("latihan")}>Latihan</a>
+        <a href="{root_prefix}index.html#paket-skd"{cur("paket")}>Paket</a>
       </nav>
       <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Ganti ke mode gelap">
         <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -415,7 +417,7 @@ def public_site(numbers):
     directory.mkdir()
     (directory / ".generated-skd-site").touch()
     (directory / "index.html").write_text(index_html(numbers), encoding="utf-8", newline="\n")
-    for name in ("style.css", "theme.js", "study-ui.js", "materi-tiu.html", "latihan-tiu.html", "latihan-tiu.js"):
+    for name in ("style.css", "theme.js", "study-ui.js", "materi-twk.html", "materi-tiu.html", "materi-tkp.html", "latihan-tiu.html", "latihan-tiu.js"):
         shutil.copyfile(ROOT / name, directory / name)
     for number in numbers:
         source = ROOT / f"part{number}"

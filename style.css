@@ -354,9 +354,48 @@ code {
 
 .study-tracks {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-  gap: 1.15rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .9rem;
   align-items: stretch;
+}
+
+.drill-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1.25rem;
+  margin-top: .9rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+}
+
+.drill-strip:hover {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+  color: var(--ink);
+}
+
+.drill-strip h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.drill-strip p {
+  margin: .15rem 0 0;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+.drill-strip-cta {
+  font-weight: 700;
+  color: var(--brand);
+  font-size: .95rem;
 }
 
 .track-card {
@@ -820,8 +859,9 @@ code {
   background: var(--surface-subtle);
 }
 
-.compare-panel h4 {
+.compare-panel h3, .compare-panel h4 {
   margin: 0 0 .45rem;
+  font-family: var(--font-body);
   font-size: .98rem;
   color: var(--brand);
 }
@@ -847,6 +887,49 @@ code {
   gap: .65rem;
   margin-top: 1.5rem;
 }
+
+/* TKP 5-4-3-2-1 score breakdown & pills */
+.score-breakdown {
+  list-style: none;
+  padding-left: 0 !important;
+  margin: .75rem 0 0;
+  display: grid;
+  gap: .55rem;
+}
+
+.score-breakdown li {
+  margin-top: 0 !important;
+  padding: .6rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  line-height: 1.55;
+}
+
+.score-breakdown em {
+  color: var(--muted);
+  font-style: normal;
+}
+
+.score-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 1.65rem;
+  padding: .1rem .45rem;
+  margin-right: .35rem;
+  border-radius: 4px;
+  font-size: .82rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.score-5 { background: var(--ok-bg); color: var(--ok-ink); }
+.score-4 { background: var(--brand-soft); color: var(--brand); }
+.score-3 { background: var(--surface-subtle); color: var(--ink); }
+.score-2 { background: var(--highlight-bg); color: var(--highlight-ink); }
+.score-1 { background: var(--trap-bg); color: var(--trap-ink); }
 
 /* ==========================================================================
    Questions, Packages (Paket 39–58), and Interactive Practice (Latihan TIU)
@@ -1114,7 +1197,7 @@ details:not(.mobile-toc) > summary:hover {
   .workbook-main { max-width: 100%; }
 }
 
-@media (max-width: 48rem) {
+@media (max-width: 52rem) {
   .study-tracks {
     grid-template-columns: minmax(0, 1fr);
   }
