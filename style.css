@@ -315,37 +315,25 @@ code {
    Intro / Page Header
    ========================================================================== */
 .intro {
-  padding-block: clamp(1.4rem, 3.6vw, 2.35rem) clamp(1rem, 2.5vw, 1.5rem);
+  padding-block: clamp(1.35rem, 3.2vw, 2.1rem) clamp(.9rem, 2.2vw, 1.35rem);
   border-bottom: 1px solid var(--line);
 }
 
+.intro-compact {
+  padding-block: clamp(1.15rem, 2.6vw, 1.75rem) clamp(.85rem, 2vw, 1.15rem);
+}
+
 .intro p {
-  margin: .75rem 0 0;
+  margin: .45rem 0 0;
   max-width: 64ch;
   color: var(--muted);
-  font-size: clamp(1rem, 1.7vw, 1.12rem);
-  line-height: 1.65;
+  font-size: 1rem;
+  line-height: 1.55;
 }
 
-.intro-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem 1.25rem;
-  margin-top: 1rem;
-  padding: 0;
-  list-style: none;
-  color: var(--muted);
-  font-size: .9rem;
-  font-variant-numeric: tabular-nums;
+.section-label {
+  margin: 0 0 .9rem;
 }
-
-.intro-meta li {
-  display: inline-flex;
-  align-items: center;
-  gap: .4rem;
-}
-
-.meta-sep { color: var(--line-strong); }
 
 /* ==========================================================================
    Homepage: Study Entry + Package Directory
@@ -399,104 +387,59 @@ code {
   border-color: var(--brand);
 }
 
-.track-step {
-  font-size: .84rem;
-  font-weight: 700;
-  color: var(--highlight-ink);
-  font-variant-numeric: tabular-nums;
-  margin: 0 0 .4rem;
-}
-
-.track-card:not(.track-card-primary) .track-step {
-  color: var(--brand);
-}
-
 .track-card h3 {
   margin: 0;
-  font-size: clamp(1.35rem, 2.5vw, 1.7rem);
-  line-height: 1.2;
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  line-height: 1.22;
 }
 
 .track-card p {
-  margin: .65rem 0 0;
+  margin: .45rem 0 0;
   color: var(--muted);
-  max-width: 52ch;
+  max-width: 48ch;
 }
 
-.track-card-primary p { color: var(--ink); opacity: .9; }
-
-.track-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem .75rem;
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0 0;
-  font-size: .88rem;
-  color: var(--muted);
-}
-
-.track-card-primary .track-list { color: var(--highlight-ink); }
-
-.card-action {
-  display: inline-flex;
-  align-items: center;
-  gap: .35rem;
-  margin-top: auto;
-  padding-top: 1.25rem;
-  color: var(--brand);
-  font-weight: 700;
-  font-size: .96rem;
-}
-.track-card:hover .card-action { text-decoration: underline; }
+.track-card-primary p { color: var(--ink); opacity: .88; }
 
 .packages-section {
-  margin-top: 2.75rem;
-  padding-top: 2rem;
+  margin-top: 2.25rem;
+  padding-top: 1.75rem;
   border-top: 1px solid var(--line);
   scroll-margin-block-start: calc(var(--header-h) + 1rem);
 }
 
 .package-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr));
-  gap: .8rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.75rem), 1fr));
+  gap: .65rem;
 }
 
 .package-card {
   display: flex;
-  flex-direction: column;
-  padding: 1.05rem 1.15rem;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 3.35rem;
+  padding: .75rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--surface);
   color: var(--ink);
   text-decoration: none;
-  transition: border-color .15s ease, background-color .15s ease;
+  font-variant-numeric: tabular-nums;
+  transition: border-color .12s ease, background-color .12s ease;
 }
 
 .package-card:hover {
   border-color: var(--brand);
   background: var(--brand-soft);
-  color: var(--ink);
+  color: var(--brand);
 }
 
 .package-card h3, .package-card h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.18rem;
-  line-height: 1.25;
-}
-
-.package-card p {
-  margin: .3rem 0 0;
-  font-size: .88rem;
-  color: var(--muted);
-}
-
-.package-card .card-action {
-  padding-top: .85rem;
-  font-size: .9rem;
+  font-size: 1.06rem;
+  line-height: 1.2;
 }
 
 /* ==========================================================================
@@ -667,11 +610,11 @@ code {
 .mobile-toc summary::-webkit-details-marker { display: none; }
 .mobile-toc summary:hover { background: var(--surface-subtle); border-radius: inherit; }
 
-.mobile-toc-hint {
-  font-size: .86rem;
-  font-weight: 600;
+.toc-chevron {
   color: var(--brand);
+  transition: transform .15s ease;
 }
+.mobile-toc[open] .toc-chevron { transform: rotate(180deg); }
 
 .mobile-toc-body {
   padding: .5rem 1rem 1rem;

@@ -260,9 +260,9 @@ def package_html(number, directory, rows):
 <body>
 {masthead_html(root_prefix="../", active="paket")}
   <main class="shell" id="konten-utama">
-    <header class="intro">
+    <header class="intro intro-compact">
       <h1>Paket {number}</h1>
-      <p>110 soal latihan SKD CPNS 2026 dan pembahasan. Acuan materi <a href="{REGULATION}">KepmenPANRB No. 674 Tahun 2026</a>.</p>
+      <p>30 TWK · 35 TIU · 45 TKP</p>
     </header>
     <nav class="section-nav" id="bagian" aria-label="Bagian Paket {number}" style="margin-top: 1.25rem;">
       <ul>{links}</ul>
@@ -354,29 +354,28 @@ def practice_html(rows):
 <body>
 {masthead_html(root_prefix="", active="latihan")}
   <main class="shell" id="konten-utama" data-practice>
-    <header class="intro">
+    <header class="intro intro-compact">
       <h1>Latihan Soal TIU</h1>
-      <p>{len(selection)} soal dari Paket {DRILL_PACKAGE}: satu untuk tiap tipe TIU. Kerjakan tanpa timer dan catat alasan Anda sebelum memeriksa jawaban.</p>
+      <p>{len(selection)} soal dari Paket {DRILL_PACKAGE}.</p>
     </header>
     <div class="study-content" style="margin-top: 1.25rem;">
       <nav class="section-nav" id="bagian-latihan" aria-label="Bagian latihan TIU"><ul>{''.join(nav)}</ul></nav>
       <div class="practice-progress" hidden>
         <div>
-          <p class="practice-progress-label">Progres latihan</p>
           <p class="practice-score"></p>
           <progress class="practice-meter" max="{len(selection)}" value="0" aria-label="Jumlah soal yang sudah diperiksa"></progress>
         </div>
-        <button class="study-button study-button-secondary practice-reset" type="button" disabled>Ulangi latihan</button>
+        <button class="study-button study-button-secondary practice-reset" type="button" disabled>Ulangi</button>
       </div>
-      <noscript><p class="study-note">Kerjakan sendiri, lalu buka pembahasan per soal. Pemeriksaan otomatis memerlukan JavaScript.</p></noscript>
+      <noscript><p class="study-note">Buka pembahasan per soal untuk memeriksa jawaban.</p></noscript>
 {chr(10).join(sections)}
-      <aside class="study-note practice-end" aria-label="Langkah setelah berlatih">
-        <p><strong>Ingin membahas cara Anda?</strong> Catat nomor latihan dan alasan memilih jawaban. Jika buntu, catat langkah terakhir yang sudah Anda pahami.</p>
-        <p><a href="part42/index.html#tiu">Lanjut ke 35 soal TIU Paket 42</a> · <a href="materi-tiu.html">Kembali ke Materi &amp; Contoh</a> · <a href="#bagian-latihan">Ke atas</a></p>
-      </aside>
+      <div class="section-actions practice-end">
+        <a class="study-button" href="part42/index.html#tiu">Lanjut ke TIU Paket 42</a>
+        <a class="study-button study-button-secondary" href="materi-tiu.html">Materi &amp; Contoh</a>
+      </div>
     </div>
     <footer class="site-footer">
-      <p>Try Out SKD · <a href="materi-tiu.html">Materi &amp; Contoh TIU</a> · <a href="index.html">Daftar Paket SKD</a></p>
+      <p><a href="#bagian-latihan">Ke atas</a> · <a href="index.html">Beranda</a></p>
     </footer>
   </main>
 </body>
@@ -387,8 +386,6 @@ def practice_html(rows):
 def card(number):
     return f"""      <a class="package-card" href="part{number}/index.html">
         <h3>Paket {number}</h3>
-        <p>110 soal · TWK, TIU, dan TKP</p>
-        <span class="card-action">Buka paket</span>
       </a>"""
 
 
