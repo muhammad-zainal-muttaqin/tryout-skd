@@ -2,7 +2,7 @@
 
 from hashlib import sha256
 from struct import pack
-from zlib import compress, crc32
+from zlib import compress, crc32, decompress, error as ZlibError
 
 GAP = 13
 PITCH = 27
@@ -74,11 +74,31 @@ def render_grid(panels, columns, style):
     return image + png_chunk(b"IDAT", compress(raw)) + png_chunk(b"IEND", b""), width, height
 
 
+def image_content(image):
+    # Compare the metadata and pixel stream, not zlib's platform-specific encoding.
+    signature = bytes.fromhex("89504e470d0a1a0a")
+    if not image.startswith(signature):
+        return None
+    chunks = []
+    offset = len(signature)
+    try:
+        while offset + 12 <= len(image):
+            size = int.from_bytes(image[offset:offset+4], "big")
+            kind = image[offset+4:offset+8]
+            payload = image[offset+8:offset+8+size]
+            chunks.append((kind, decompress(payload) if kind == b"IDAT" else payload))
+            offset += size + 12
+    except ZlibError:
+        return None
+    return chunks if offset == len(image) else None
+
+
 def save_image(directory, panels, columns, style="circle"):
     fingerprint = sha256(repr((panels, columns, style)).encode()).hexdigest()[:20]
     destination = directory / f"figural-{fingerprint}.png"
     image, width, height = render_grid(panels, columns, style)
-    if not destination.exists() or destination.read_bytes() != image:
+    existing = destination.read_bytes() if destination.exists() else b""
+    if existing != image and image_content(existing) != image_content(image):
         directory.mkdir(parents=True, exist_ok=True)
         destination.write_bytes(image)
     return f"images/{destination.name}", width, height
